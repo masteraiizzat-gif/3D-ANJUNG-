@@ -1,0 +1,58 @@
+{
+  "T_Kayu_Papan_BC.png": {
+    "lebar_m": 2.1,
+    "tinggi_m": 2.1
+  },
+  "T_Kayu_Papan_H.png": {
+    "lebar_m": 2.1,
+    "tinggi_m": 2.1
+  },
+  "T_Kayu_Ira_BC.png": {
+    "lebar_m": 0.6,
+    "tinggi_m": 0.6
+  },
+  "T_Kayu_Ira_H.png": {
+    "lebar_m": 0.6,
+    "tinggi_m": 0.6
+  },
+  "T_Bata_BC.png": {
+    "lebar_m": 0.9,
+    "tinggi_m": 0.6
+  },
+  "T_Bata_H.png": {
+    "lebar_m": 0.9,
+    "tinggi_m": 0.6
+  },
+  "T_Genting_BC.png": {
+    "lebar_m": 0.6,
+    "tinggi_m": 0.72
+  },
+  "T_Genting_H.png": {
+    "lebar_m": 0.6,
+    "tinggi_m": 0.72
+  },
+  "T_Anyaman_Buluh_BC.png": {
+    "lebar_m": 0.24,
+    "tinggi_m": 0.24
+  },
+  "T_Anyaman_Buluh_H.png": {
+    "lebar_m": 0.24,
+    "tinggi_m": 0.24
+  },
+  "T_Kain_Linen_BC.png": {
+    "lebar_m": 0.1,
+    "tinggi_m": 0.1
+  },
+  "T_Jubin_Kasar_BC.png": {
+    "lebar_m": 0.6,
+    "tinggi_m": 0.6
+  },
+  "T_Jubin_Kasar_H.png": {
+    "lebar_m": 0.6,
+    "tinggi_m": 0.6
+  },
+  "T_Kerawang_A.png": {
+    "lebar_m": 0.51,
+    "tinggi_m": 0.36
+  }
+}
