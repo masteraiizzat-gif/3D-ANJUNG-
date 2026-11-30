@@ -53,4 +53,5 @@ Semakan automatik selepas fail `.blend` dibuka semula ada dalam [`04a_QA_Automat
 - Permukaan potongan dalam pelan dan keratan memaparkan bahan kayu/bata, bukan isian hitam penuh (dinyatakan dalam petunjuk).
 - Tanaman dan pokok ialah geometri prosedur ringkas (latar sahaja). Gantikan dengan aset tumbuhan berkualiti tinggi untuk persembahan akhir.
 - Genting dimodelkan sebagai tekstur dan bump (tiada geometri genting individu).
+- B2 sengaja bernada hangat (lampu 2700 K, imbangan putih 4800 K). Cadar kelihatan krim-jingga, bukan putih. Imbangan putih boleh dilaras dalam `render_views.py`.
 - Ukuran, aras, arah utara dan utiliti masih perlu disahkan (lihat Jadual E).

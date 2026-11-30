@@ -562,9 +562,38 @@ def sheet_table():
     s.save(os.path.join(OUT, "E_Jadual_Kemasan_Keputusan" + ("_anotasi" if PREVIEW else "") + ".png"))
 
 
+def sheet_overview():
+    items = [("A1_Luar_Siang", "A1 Luar — siang"), ("A2_Luar_Senja", "A2 Luar — senja (kamera sama)"),
+             ("B1_Dalam_Lobi", "B1 Lobi dari pintu masuk"), ("B2_Dalam_Bilik_Urut_1", "B2 Bilik Urut 1"),
+             ("C_Aksonometri_Potongan_Bumbung", "C Aksonometri potongan bumbung"), ("D1_Pelan_Lantai", "D1 Pelan lantai"),
+             ("D2_Elevasi_Hadapan", "D2 Elevasi hadapan"), ("D3_Elevasi_Sisi", "D3 Elevasi sisi"),
+             ("D4_Keratan_A_A", "D4 Keratan A–A")]
+    W, cols, pad = 2400, 3, 30
+    cw = (W - pad * (cols + 1)) // cols
+    ch = int(cw * 0.72)
+    rows = math.ceil(len(items) / cols)
+    img = Image.new("RGB", (W, 110 + rows * (ch + 70) + pad), "white")
+    d = ImageDraw.Draw(img)
+    d.text((pad, 30), "ANJUNG DANGAU TERAPI — set visual konsep reka bentuk awal", font=F(40, True), fill=ACC)
+    for i, (n, t) in enumerate(items):
+        p = os.path.join(OUT, n + ".png")
+        if not os.path.exists(p):
+            continue
+        im = Image.open(p).convert("RGB")
+        im.thumbnail((cw, ch))
+        x = pad + (i % cols) * (cw + pad)
+        y = 110 + (i // cols) * (ch + 70)
+        img.paste(im, (x + (cw - im.width) // 2, y + (ch - im.height) // 2))
+        d.rectangle([x, y, x + cw, y + ch], outline=(200, 190, 180), width=2)
+        d.text((x, y + ch + 12), t, font=F(26, True), fill=INK)
+    s = title_block(img, "00", "PAPAN RINGKASAN", "Semua pandangan daripada satu model induk Blender.",
+                    "Ukuran: anggaran konsep — perlu disahkan.")
+    s.save(os.path.join(OUT, "00_Papan_Ringkasan.png"))
+
+
 if __name__ == "__main__":
     os.makedirs(OUT, exist_ok=True)
-    for fn in (sheet_plan, sheet_front, sheet_side, sheet_section, sheet_axo, sheet_table, copy_persp):
+    for fn in (sheet_plan, sheet_front, sheet_side, sheet_section, sheet_axo, sheet_table, copy_persp) + ((sheet_overview,) if not PREVIEW else ()):
         try:
             fn()
             print("ok", fn.__name__)

@@ -10,6 +10,7 @@ Bangunan urut tradisional Melayu di Batu Putih, Batu Pahat, Johor. Reka bentuk b
 |---|---|---|
 | — | [`blend/Anjung_Dangau_Terapi.blend`](blend/Anjung_Dangau_Terapi.blend) | Model induk boleh disunting. Tekstur dan fon dipakej, koleksi dan kamera bernama, scene `ADT_Siang` dan `ADT_Senja` |
 | — | [`blend/Anjung_Dangau_Terapi_blockout.blend`](blend/Anjung_Dangau_Terapi_blockout.blend) | Versi blockout dengan satah rujukan PDF berskala |
+| 00 | [`renders/00_Papan_Ringkasan.png`](renders/00_Papan_Ringkasan.png) | Papan ringkasan semua pandangan |
 | A1 | [`renders/A1_Luar_Siang.png`](renders/A1_Luar_Siang.png) | Luaran ¾ hadapan, aras mata, siang |
 | A2 | [`renders/A2_Luar_Senja.png`](renders/A2_Luar_Senja.png) | Komposisi dan kamera yang sama, senja |
 | B1 | [`renders/B1_Dalam_Lobi.png`](renders/B1_Dalam_Lobi.png) | Lobi dari arah pintu masuk (atas tangga) |
