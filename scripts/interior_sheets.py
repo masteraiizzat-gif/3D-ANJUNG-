@@ -244,9 +244,9 @@ def page2():
     dimline(((bx0 + bx1) / 2, 0.05), ((bx0 + bx1) / 2, by0), f"{by0 - 0.05:.2f} m")
     dimline((-3.4, 2.82), (-3.4, Y1 - TB / 2), f"{Y1 - TB / 2 - 2.82:.2f} m")
     label(d2, Q((bx0 + bx1) / 2, 1.65), "KATIL\n0.75 × 1.90", size=28)
-    d.text((90, yb + im.height + 14), "Ruang kerja terapis — Bilik Urut 1 (Bilik Urut 2 cerminan)", font=F(32, True), fill=INK)
-    wrap(d, (90, yb + im.height + 60), "Sisi katil ≈ 1.1 m, kepala ≈ 0.65 m, zon masuk di belakang langsir ≈ 0.8 m. "
-         "Ukuran: ANGGARAN KONSEP — perlu disahkan.", F(27), GREY, 1100)
+    yy = wrap(d, (90, yb + im.height + 14), "Ruang kerja terapis — Bilik Urut 1 (Bilik Urut 2 cerminan)", F(30, True), INK, 900)
+    wrap(d, (90, yy + 4), "Sisi katil ≈ 1.1 m, kepala ≈ 0.65 m, zon masuk di belakang langsir ≈ 0.8 m. "
+         "Ukuran: ANGGARAN KONSEP — perlu disahkan.", F(26), GREY, 900)
     # perincian
     s02b, mb = frame_img("S02b")
     s03a, ma = frame_img("S03a")

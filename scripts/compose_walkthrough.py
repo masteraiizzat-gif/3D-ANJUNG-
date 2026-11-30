@@ -126,20 +126,20 @@ def draw_bar(img, f, s, title, sub, items, alpha_items, cam=None):
     sn = s["id"][1:3].lstrip("0")
     d.text((20 * K, IH + 12 * K), f"{int(sn):02d} · {s['seg']}   {tc(f)}", font=F(14, True), fill=ACC)
     ts = 24
-    while ts > 14 and d.textlength(title, font=F(ts, True)) > 520 * K:
+    while ts > 14 and d.textlength(title, font=F(ts, True)) > 420 * K:
         ts -= 1
     d.text((20 * K, IH + 34 * K), title, font=F(ts, True), fill=(255, 255, 255))
     if sub:
         ss = 14
-        while ss > 10 and d.textlength(sub, font=F(ss)) > 525 * K:
+        while ss > 10 and d.textlength(sub, font=F(ss)) > 425 * K:
             ss -= 1
         d.text((20 * K, IH + 70 * K), sub, font=F(ss), fill=CREAM)
-    d.text((20 * K, IH + 94 * K), "Konsep reka bentuk awal — perabot, pintu & ukuran: cadangan / anggaran konsep",
+    d.text((20 * K, IH + 94 * K), "Konsep reka bentuk awal — perabot, pintu & ukuran: cadangan",
            font=F(11), fill=(160, 150, 140))
     # senarai item bernombor (2 lajur jika > 4)
     rows = 4 if len(items) <= 4 else 3
-    colw = 330 * K if len(items) <= 4 else 200 * K
-    x0, y0 = 560 * K, IH + 16 * K
+    colw = 400 * K if len(items) <= 4 else 238 * K
+    x0, y0 = 462 * K, IH + 16 * K
     for i, (txt, _) in enumerate(items):
         a = alpha_items[i] if i < len(alpha_items) else 1
         if a <= 0:

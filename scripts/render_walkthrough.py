@@ -87,7 +87,7 @@ def meta(sc, cam, s, f):
         # keterlihatan: ray-cast dari kamera ke anchor
         d = p - mw.translation
         hit, loc, *_ = sc.ray_cast(dg, mw.translation, d.normalized(), distance=d.length)
-        vis = (not hit) or (loc - p).length < 0.25
+        vis = (not hit) or (loc - p).length < 0.5
         m["anchors"][k] = [v.x * W, (1 - v.y) * H, v.z, bool(vis)]
     return m
 
@@ -197,6 +197,29 @@ def main():
         return
     if "--stills" in sys.argv:
         stills()
+        return
+    if "--meta" in sys.argv:   # kira semula unjuran label sahaja (tanpa render) bagi bingkai sedia ada
+        sc = bpy.data.scenes["ADT_Siang"]
+        d = os.path.join(OUT, "frames_final_raw" if FINAL else "frames_raw")
+        for s in SHOTS:
+            if s["scene"] == "still":
+                continue
+            sc.camera = cam_of(s)
+            sc.render.resolution_x, sc.render.resolution_y = RES
+            sc.render.resolution_percentage = 100
+            for f in range(s["f0"], s["f1"] + 1):
+                p = os.path.join(d, f"{f:04d}.json")
+                if os.path.exists(p):
+                    sc.frame_set(f)
+                    with open(p, "w") as fh:
+                        json.dump(meta(sc, sc.camera, s, f), fh)
+            sb = os.path.join(OUT, "storyboard_raw", f"{s['id']}.json")
+            if os.path.exists(sb):
+                f = json.load(open(sb))["frame"]
+                sc.frame_set(f)
+                with open(sb, "w") as fh:
+                    json.dump(meta(sc, sc.camera, s, f), fh)
+            print("META", s["id"], flush=True)
         return
     sc = bpy.data.scenes["ADT_Siang"]
     for ob in bpy.data.objects:

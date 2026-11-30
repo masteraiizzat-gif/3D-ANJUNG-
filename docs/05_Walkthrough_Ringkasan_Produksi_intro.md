@@ -26,6 +26,13 @@
 - **Pelan dan aksonometri (S05)** dan **senja (S07)** disunting daripada render pegun beresolusi tinggi model induk. Teknik yang digunakan: zum perlahan, resapan bumbung → potongan, anak panah laluan beranimasi, dan resapan lampu padam → menyala.
 - **Audio:** pratonton tanpa audio. Video difahami tanpa bunyi. Bunyi suasana taman boleh ditambah semasa render akhir jika diluluskan.
 
+## 2b. Status pratonton (30.11.2026)
+- `renders/walkthrough/ADT_Walkthrough_Pratonton_720p.mp4`: H.264, 1280×720, 25 fps, 2000 bingkai, 80.0 s, ±15 MB, tanpa audio.
+- 1 110 bingkai 3D dirender (Cycles, 6 sampel + OIDN). Syot luaran dirender pada 25 fps; syot dalaman pada 12.5 fps dengan bingkai perantaraan dicampur. Segmen S05 dan S07 disunting daripada render pegun.
+- Storyboard dan helaian dalaman dibina daripada bingkai video yang sama. Label, orientasi kiri/kanan, pintu, katil dan bilik air sepadan.
+- Semakan laluan kamera selepas suntingan akhir: 17/17 syot OK (tiada tembus dinding, ruang bebas ≥ 0.12 m).
+- Had pratonton: hingar dan kehalusan rendah pada sampel 6, sedikit kesan "ghosting" pada syot dalaman 12.5 fps, dan nada jingga pada close-up kayu. Semua ini akan diperbaiki dalam render akhir (48 sampel, 25 fps penuh).
+
 ## 3. Andaian dan cadangan konsep yang dipaparkan
 - Semua pintu, perabot dan ukuran ialah **cadangan konsep / anggaran konsep**. Unit PDF **perlu disahkan** (ditafsir sebagai inci).
 - Pratonton dirender pada 12.5 fps untuk syot dalaman (bingkai perantaraan dicampur) dan 6 sampel. Render akhir akan dibuat pada 25 fps penuh, 1080p dan sampel lebih tinggi.
