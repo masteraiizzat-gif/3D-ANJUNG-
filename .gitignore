@@ -1,3 +1,8 @@
 *.blend1
 __pycache__/
 renders/_mentah/*.png
+renders/walkthrough/frames_raw/
+renders/walkthrough/frames_720/
+renders/walkthrough/frames_final_raw/
+renders/walkthrough/frames_1080/
+renders/walkthrough/storyboard_raw/*.json

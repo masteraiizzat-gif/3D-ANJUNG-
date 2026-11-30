@@ -114,7 +114,7 @@ def lights(c_sun, c_int, c_dusk):
     for i, y in enumerate((1.55, 2.75)):
         light(f"LGT_Dalam_Lobi_Loket_{i + 1}", "POINT", (0, y, 2.53), c_int, 55, warm, 0.05)
     for s in (-1, 1):
-        light(f"LGT_Dalam_Lobi_Dinding_{s:+d}", "POINT", (s * (XL - 0.14), 3.0, ZF + 1.75), c_int, 14, warm, 0.03)
+        light(f"LGT_Dalam_Lobi_Dinding_{s:+d}", "POINT", (s * (XL - 0.14), 2.55, ZF + 1.75), c_int, 14, warm, 0.03)
     for n, s in ((1, -1), (2, 1)):
         xc = s * XC
         light(f"LGT_Dalam_BU{n}_Loket", "POINT", (xc, 1.30, ZW + 0.33), c_int, 70, warm, 0.06)

@@ -24,6 +24,31 @@ Bangunan urut tradisional Melayu di Batu Putih, Batu Pahat, Johor. Reka bentuk b
 
 Pratonton (render awal untuk semakan komposisi dan cahaya) disimpan dalam `renders/pratonton/`, termasuk `BO_Semakan_Tindih_PDF.png` (blockout bertindih dengan lakaran PDF).
 
+## Walkthrough 3D & helaian dalaman (pakej semakan)
+
+**Status: PRATONTON UNTUK SEMAKAN Pak Su Den.** Render akhir 1080p menunggu kelulusan.
+
+| Fail | Kandungan |
+|---|---|
+| [`renders/walkthrough/ADT_Walkthrough_Pratonton_720p.mp4`](renders/walkthrough/ADT_Walkthrough_Pratonton_720p.mp4) | Pratonton video 80 s, 25 fps, 1280×720 |
+| [`renders/walkthrough/Storyboard_Walkthrough.pdf`](renders/walkthrough/Storyboard_Walkthrough.pdf) | Storyboard: gambar pegun bagi setiap syot, masa, kamera, lensa dan label (juga `Storyboard_Halaman_*.png`) |
+| [`renders/walkthrough/Helaian_Reka_Bentuk_Dalaman.pdf`](renders/walkthrough/Helaian_Reka_Bentuk_Dalaman.pdf) | Draf 3 helaian dalaman A4 landskap: susun atur dan laluan; lobi dan bilik urut; bilik air, bahan dan pencahayaan |
+| [`blend/Anjung_Dangau_Terapi_Walkthrough.blend`](blend/Anjung_Dangau_Terapi_Walkthrough.blend) | Salinan model induk dengan kamera beranimasi `CAM_WT_*` + `EMPTY_CamTarget_*`, dan penanda syot pada garis masa (1–2000) |
+| [`docs/05_Walkthrough_Ringkasan_Produksi.md`](docs/05_Walkthrough_Ringkasan_Produksi.md) | Ringkasan produksi dan senarai syot (dijana daripada `scripts/wt_shots.py`) |
+| `renders/walkthrough/semakan_laluan_kamera.txt` | Semakan tembus dinding (ray-cast) bagi setiap syot |
+
+Jana semula:
+```bash
+cd scripts && python build_walkthrough.py && python render_walkthrough.py --check
+```
+```bash
+cd scripts && python render_walkthrough.py --stills && python render_walkthrough.py --storyboard && python render_walkthrough.py --frames
+```
+```bash
+cd scripts && python compose_walkthrough.py --storyboard --video && python interior_sheets.py --draf
+```
+Selepas kelulusan: `render_walkthrough.py --frames --q final` dan `compose_walkthrough.py --video --q final` (1920×1080, 25 fps penuh).
+
 ## Dokumen
 1. [`docs/01_Ringkasan_Produksi.md`](docs/01_Ringkasan_Produksi.md): ringkasan produksi (blender-director), analisis PDF dan foto, palet, kamera, senarai hasil
 2. [`docs/02_Ukuran_dan_Andaian.md`](docs/02_Ukuran_dan_Andaian.md): ukuran disahkan, anggaran konsep, tafsiran, maklumat yang diperlukan

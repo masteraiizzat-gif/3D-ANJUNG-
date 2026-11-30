@@ -172,8 +172,8 @@ def lobby(c):
     zc = 2.55
     pendant("SM_Lampu_Lobi_Loket_1", 0.0, 1.55, zc, c)
     pendant("SM_Lampu_Lobi_Loket_2", 0.0, 2.75, zc, c)
-    sconce("SM_Lampu_Lobi_Dinding_Kiri", -XL + 0.05, 3.00, ZF + 1.75, (1, 0), c)
-    sconce("SM_Lampu_Lobi_Dinding_Kanan", XL - 0.05, 3.00, ZF + 1.75, (-1, 0), c)
+    sconce("SM_Lampu_Lobi_Dinding_Kiri", -XL + 0.05, 2.55, ZF + 1.75, (1, 0), c)
+    sconce("SM_Lampu_Lobi_Dinding_Kanan", XL - 0.05, 2.55, ZF + 1.75, (-1, 0), c)
     # langsir krim diikat pada tiang hadapan (rujukan pavilion taman)
     for s in (-1, 1):
         xa, xb = s * (XL - 0.07), s * (XL - 0.52)
