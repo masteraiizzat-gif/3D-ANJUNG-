@@ -149,8 +149,11 @@ def lights(c_sun, c_int, c_dusk):
     for i, y in enumerate((-3.0, -6.0)):
         for s in (-1, 1):
             light(f"LGT_Senja_Bollard_{s:+d}_{i + 1}", "POINT", (s * 0.70, y, 0.30), c_dusk, 4, warm, 0.03)
-    light("LGT_Senja_Taman_Belakang", "SPOT", (0.6, Y1 + 0.3, 0.2), c_dusk, 20, warm, 0.04, target=(-0.5, 5.3, 2.5),
+    light("LGT_Senja_Taman_Belakang", "SPOT", (0.35, YN + 0.35, 0.10), c_dusk, 14, warm, 0.04, target=(-0.4, 5.3, 2.0),
           spot=(60, 0.8))
+    light("LGT_Senja_Tangga_Belakang", "POINT", (0.0, (Y1 + YN) / 2, 2.55), c_dusk, 10, warm, 0.05)
+    light("LGT_Senja_Tempat_Mandi", "POINT", (TMX - 0.80, TMY - 0.80, 1.95), c_dusk, 14, warm, 0.04)
+    light("LGT_Senja_Tempat_Mandi_Isi", "AREA", (TMX, TMY, 2.25), c_dusk, 18, warm, 1.2, rot=(math.pi, 0, 0))
     for s in (-1, 1):
         light(f"LGT_Senja_Pasu_Tangga_{s:+d}", "SPOT", (s * 1.45, -1.55, 0.08), c_dusk, 10, warm, 0.03,
               target=(s * 1.45, -0.95, 1.0), spot=(50, 0.8))

@@ -204,24 +204,27 @@ def structure(c_str, c_floor):
     zb1 = ZF - 0.025          # bawah papan lantai
     zb0 = zb1 - 0.25          # bawah rasuk
     for x in (-XW, -XL, XL, XW):
-        for y in (Y0, Y1, Y2):
+        for y in (Y0, Y1):            # bilik air kini atas tapak simen: tiada tiang di Y2
             pads.add(x - 0.23, x + 0.23, y - 0.23, y + 0.23, -0.05, 0.20)
             posts.add(x - 0.09, x + 0.09, y - 0.09, y + 0.09, 0.20, zb0)
     sx = STW / 2
     beams.add(-XW - 0.04, -sx, Y0 - 0.04, Y0 + 0.04, zb0, zb1)     # dipotong di lubang tangga; di dalam tebal dinding
     beams.add(sx, XW + 0.04, Y0 - 0.04, Y0 + 0.04, zb0, zb1)
     beams.add(-sx - 0.05, sx + 0.05, 3 * TREAD - 0.05, 3 * TREAD + 0.05, zb0 + 0.10, zb1)   # rasuk kepala tangga
-    for y in (Y1, Y2):
-        beams.add(-XW - 0.04, XW + 0.04, y - 0.04, y + 0.04, zb0, zb1)
+    beams.add(-sx - 0.05, sx + 0.05, YB0 - 0.05, YB0 + 0.05, zb0 + 0.10, zb1)               # kepala tangga belakang
+    beams.add(-XW - 0.04, -sx, Y1 - 0.04, Y1 + 0.04, zb0, zb1)     # dipotong di bukaan tangga belakang
+    beams.add(sx, XW + 0.04, Y1 - 0.04, Y1 + 0.04, zb0, zb1)
     for x in (-XW, -XL, XL, XW):
-        beams.add(x - 0.04, x + 0.04, Y0 - 0.04, Y2 + 0.04, zb0, zb1)
+        beams.add(x - 0.04, x + 0.04, Y0 - 0.04, Y1 + 0.04, zb0, zb1)
     # gelegar (joist) @400 mm sepanjang Y, dalam sayap & lobi
     for x0, x1, y0, y1 in ((-XW, -XL, Y0, Y1), (XL, XW, Y0, Y1), (-XL, XL, Y0, Y1)):
         n = int((x1 - x0) / 0.4)
         for i in range(1, n + 1):
             x = x0 + (x1 - x0) * i / (n + 1)
-            ys = 3 * TREAD + 0.05 if abs(x) < STW / 2 + 0.03 else y0 + 0.05
-            joists.add(x - 0.025, x + 0.025, ys, y1 - 0.05, zb1 - 0.15, zb1)
+            inside = abs(x) < STW / 2 + 0.03 and x0 == -XL
+            ys = 3 * TREAD + 0.05 if inside else y0 + 0.05
+            ye = YB0 - 0.05 if inside else y1 - 0.05
+            joists.add(x - 0.025, x + 0.025, ys, ye, zb1 - 0.15, zb1)
     pads.build("SM_Struktur_Pelapik_Tiang_Konkrit", M["konkrit"], c_str)
     ob = posts.build("SM_Struktur_Tiang_Bawah_Lantai", M["kayu_struktur"], c_str)
     add_bevel(ob, 0.008)
@@ -236,12 +239,12 @@ def structure(c_str, c_floor):
     lob = MultiBox()
     lob.add(-XL, -sx, Y0 - 0.05, Y1, zb1, ZF)
     lob.add(sx, XL, Y0 - 0.05, Y1, zb1, ZF)
-    lob.add(-sx, sx, ly, Y1, zb1, ZF)
+    lob.add(-sx, sx, ly, YB0, zb1, ZF)
     lob.build("SM_Lantai_Lobi", M["kayu_lantai"], c_floor)
-    # bilik air: papak konkrit + jubin kasar, 50 mm lebih rendah
+    # bilik air: binaan simen atas tapak (papak di atas tanah) + jubin kasar
     for s, n in ((-1, 1), (1, 2)):
-        x0, x1 = sorted((s * XW, s * XL))
-        box(f"SM_Lantai_Bilik_Air_{n}_Papak", x0, x1, Y1, Y2, zb0 + 0.05, ZBA - 0.012, M["konkrit"], c_floor)
+        x0, x1 = sorted((s * XW, s * XN))
+        box(f"SM_Lantai_Bilik_Air_{n}_Papak", x0, x1, Y1, Y2, 0.0, ZBA - 0.012, M["konkrit"], c_floor)
         box(f"SM_Lantai_Bilik_Air_{n}_Jubin", x0 + TB / 2, x1 - TB / 2, Y1 + TB / 2, Y2 - TB / 2, ZBA - 0.012, ZBA,
             M["jubin_lantai"], c_floor)
 
@@ -288,18 +291,23 @@ def envelope(c_wall, c_open, c_door):
         ang = 72 if n == 1 else 0
         door(f"SM_Pintu_Lobi_BU{n}", (xi, dy1, ZF + 0.005), dy1 - dy0 - 0.01, 2.04, (0, -1), s, ang, c_door)
         # --- zon bilik air: dinding bata (sisi luar, belakang, sisi taman) + sekatan
-        wall(f"SM_Dinding_Bata_Sisi_Bilik_Air_{n}", "y", xo, Y1, Y2, ZF - 0.30, ZT, TB,
+        xn = s * XN
+        xb0, xb1 = sorted((xo, xn))
+        wall(f"SM_Dinding_Bata_Sisi_Bilik_Air_{n}", "y", xo, Y1, Y2, 0.0, ZT, TB,
              [(4.25, 4.95, ZF + 1.95, ZF + 2.25)], M["bata"], c_wall)
         louvre(f"SM_Bukaan_Sisi_BA{n}_Bilah_Udara", "y", xo, 4.25, 4.95, ZF + 1.95, ZF + 2.25, c_open, outward=s)
         bx0, bx1 = sorted((s * 3.30, s * 2.40))
-        wall(f"SM_Dinding_Bata_Belakang_Bilik_Air_{n}", "x", Y2, x0, x1, ZF - 0.30, ZT, TB,
+        wall(f"SM_Dinding_Bata_Belakang_Bilik_Air_{n}", "x", Y2, xb0, xb1, 0.0, ZT, TB,
              [(bx0, bx1, ZF + 1.85, ZF + 2.25)], M["bata"], c_wall)
         louvre(f"SM_Bukaan_Belakang_BA{n}_Bilah_Udara", "x", Y2, bx0, bx1, ZF + 1.85, ZF + 2.25, c_open, outward=1)
-        wall(f"SM_Dinding_Bata_Taman_Bilik_Air_{n}", "y", xi, Y1, Y2, ZF - 0.30, ZT, TB,
-             [(4.30, 4.90, ZF + 1.95, ZF + 2.25)], M["bata"], c_wall)
-        louvre(f"SM_Bukaan_Taman_BA{n}_Bilah_Udara", "y", xi, 4.30, 4.90, ZF + 1.95, ZF + 2.25, c_open, outward=-s)
+        wall(f"SM_Dinding_Bata_Taman_Bilik_Air_{n}", "y", xn, Y1, Y2, 0.0, ZT, TB,
+             [(4.60, 5.20, ZF + 1.95, ZF + 2.25)], M["bata"], c_wall)
+        louvre(f"SM_Bukaan_Taman_BA{n}_Bilah_Udara", "y", xn, 4.60, 5.20, ZF + 1.95, ZF + 2.25, c_open, outward=-s)
+        # sekatan bata di bawah lantai lobi (bilik air melebar ke dalam hingga XN)
+        xs0, xs1 = sorted((s * XL, xn))
+        box(f"SM_Dinding_Bata_Bawah_Lobi_BA{n}", xs0, xs1, Y1 - TB / 2, Y1 + TB / 2, 0.0, ZF - 0.27, M["bata"], c_wall)
         ux0, ux1 = sorted((s * 4.05, s * 3.30))
-        wall(f"SM_Dinding_Sekatan_BU{n}_BA{n}", "x", Y1, x0, x1, ZBA - 0.01, ZT, TB,
+        wall(f"SM_Dinding_Sekatan_BU{n}_BA{n}", "x", Y1, x0, x1, 0.0, ZT, TB,
              [(ux0, ux1, ZBA - 0.02, ZF + 2.0)], M["bata"], c_wall)
         # lapik papan di muka bilik urut (hangat, bukan bata) & plaster/jubin di muka bilik air
         lx0, lx1 = sorted((s * (XW - TW / 2), s * (XL + TW / 2)))
@@ -321,35 +329,32 @@ def envelope(c_wall, c_open, c_door):
         add_bevel(ob, 0.006)
         al = MultiBox()
         al.add(x0 - 0.08, x1 + 0.08, Y0 - 0.075, Y0 + 0.075, ZT, ZW)
-        al.add(x0 - 0.08, x1 + 0.08, Y2 - 0.075, Y2 + 0.075, ZT, ZW)
+        al.add(xb0 - 0.08, xb1 + 0.08, Y2 - 0.075, Y2 + 0.075, ZT, ZW)
         al.add(x0 - 0.08, x1 + 0.08, Y1 - 0.075, Y1 + 0.075, ZT, ZW)
         al.add(xo - 0.075, xo + 0.075, Y0 - 0.08, Y2 + 0.08, ZT, ZW)
-        al.add(xi - 0.075, xi + 0.075, Y0 - 0.08, Y2 + 0.08, ZT, ZW)
+        al.add(xi - 0.075, xi + 0.075, Y0 - 0.08, Y1 + 0.08, ZT, ZW)
+        al.add(xn - 0.075, xn + 0.075, Y1 - 0.08, Y2 + 0.08, ZT, ZT + 0.12)
         al.build(f"SM_Struktur_Alang_Atas_Sayap_{n}", M["kayu_struktur"], c_wall)
         # kemasan dalam bilik air: plaster & jubin zon mandi
-        ix0, ix1 = sorted((s * (XW - TB / 2), s * (XL + TB / 2)))
+        ix0, ix1 = sorted((s * (XW - TB / 2), s * (XN + TB / 2)))
         iy0, iy1 = Y1 + TB / 2, Y2 - TB / 2
         pl = MultiBox()
         pl.add(ix0, ix1, iy1 - 0.012, iy1, ZBA, ZT)                       # belakang
         pl.add(ix0, ix0 + 0.012, iy0, iy1, ZBA, ZT) if s < 0 else pl.add(ix1 - 0.012, ix1, iy0, iy1, ZBA, ZT)
         pl.build(f"SM_Kemasan_Plaster_Bilik_Air_{n}", M["plaster"], c_wall)
         jb = MultiBox()
-        shx0, shx1 = sorted((s * (XL + TB / 2), s * 2.20))
+        shx0, shx1 = sorted((s * (XN + TB / 2), s * 2.20))
         jb.add(shx0, shx1, iy1 - 0.02, iy1 - 0.008, ZBA, ZBA + 2.1)
-        xi_face = s * (XL + TB / 2)
+        xi_face = s * (XN + TB / 2)
         jb.add(xi_face + 0.012 * s - 0.006, xi_face + 0.012 * s + 0.006, iy0, iy1, ZBA, ZBA + 2.1)
         jb.build(f"SM_Kemasan_Jubin_Zon_Mandi_{n}", M["jubin_dinding"], c_wall)
         box(f"SM_Siling_Bilik_Air_{n}", ix0, ix1, iy0, iy1, ZT - 0.02, ZT, M["plaster"], c_wall)
-    # --- dinding belakang lobi dengan tingkap pandangan ke taman
+    # --- dinding belakang lobi dengan bukaan ke tangga belakang (Plan 2D Versi 1)
     zlb = LINK_TOP_B - 0.10
+    sx = STW / 2
     wall("SM_Dinding_Belakang_Lobi", "x", Y1, -XL, XL, ZF - 0.27, zlb, TW,
-         [(-0.80, 0.80, ZF + 0.55, ZF + 1.95)], M["kayu_dinding"], c_wall)
-    fr = MultiBox()
-    frame(fr, "x", Y1, -0.80, 0.80, ZF + 0.55, ZF + 1.95, fw=0.06, depth=0.11)
-    for u in (-0.27, 0.27):
-        fr.add(u - 0.025, u + 0.025, Y1 - 0.04, Y1 + 0.04, ZF + 0.55, ZF + 1.95)
-    fr.build("SM_Bukaan_Lobi_Tingkap_Taman_Bingkai", M["kayu_struktur"], c_open)
-    box("SM_Bukaan_Lobi_Tingkap_Taman_Kaca", -0.75, 0.75, Y1 - 0.004, Y1 + 0.004, ZF + 0.60, ZF + 1.90, M["kaca"], c_open)
+         [(-sx, sx, ZF - 0.30, ZF + 2.10)], M["kayu_dinding"], c_wall)
+    architrave("SM_Bukaan_Lobi_Belakang_Bingkai", "x", Y1, -sx, sx, ZF, ZF + 2.10, c_door, TW)
 
 
 # ------------------------------------------------------------------ BUMBUNG
@@ -483,7 +488,6 @@ def link_roof(c_roof):
         a, b = sorted((s * LINK_X, s * (XL - 0.05)))
         tg.add(a, b, LINK_Y0, LINK_Y1, LINK_TOP_B - 0.16, LINK_TOP_B - 0.10)
     tg.add(-XL, XL, LINK_Y1, LINK_Y1 + 0.12, LINK_TOP_B - 0.20, LINK_TOP_B - 0.08)
-    tg.add(0.55, 0.60, LINK_Y1 + 0.03, LINK_Y1 + 0.08, 0.45, LINK_TOP_B - 0.12)
     tg.build("SM_Bumbung_Penghubung_Talang_Paip_Turun", M["gangsa"], c_roof)
 
 
@@ -571,3 +575,68 @@ def stair(c_st):
         bpy.ops.object.shade_smooth()
         box(f"SM_Pagar_Tiang_Belakang_{'Kiri' if x < 0 else 'Kanan'}", x - 0.04, x + 0.04, 3 * TREAD - 0.04,
             3 * TREAD + 0.04, ZF - 0.05, ZF + hr + 0.02, M["kayu_struktur"], c_st)
+
+
+# ------------------------------------------------------------------ TANGGA BELAKANG & BUMBUNG BELAKANG (Plan 2D Versi 1)
+def back_stair(c_st):
+    """Tangga belakang lobi: terbenam dalam lantai lobi (seperti tangga hadapan), turun ke takuk belakang
+    menuju halaman & tempat mandi. 5 aras naik x 152 mm, 4 tapak x 270 mm (YB0 -> YN)."""
+    sx = STW / 2
+    tr, rs, sg, led = MultiBox(), MultiBox(), MultiBox(), MultiBox()
+    for i in range(4):
+        zt = ZF - RISER * (i + 1)
+        y0, y1 = YB0 + i * TREAD, YB0 + (i + 1) * TREAD + 0.025
+        tr.add(-sx + 0.05, sx - 0.05, y0, y1, zt - 0.045, zt)
+        rs.add(-sx + 0.05, sx - 0.05, y0 - 0.02, y0 + 0.005, zt, zt + RISER - 0.045)
+        led.add(-sx + 0.10, sx - 0.10, y0 + 0.006, y0 + 0.016, zt + 0.02, zt + 0.035)
+    for x in (-sx, sx):
+        sg.add_oriented((x, YB0 - 0.02, ZF - 0.03), (x, YN + 0.05, 0.0), 0.05, 0.22)
+    ob = tr.build("SM_Tangga_Belakang_Anak_Tangga", M["kayu_lantai"], c_st)
+    add_bevel(ob, 0.006)
+    rs.build("SM_Tangga_Belakang_Penaik", M["kayu_struktur"], c_st)
+    sg.build("SM_Tangga_Belakang_Rasuk_Sisi", M["kayu_struktur"], c_st)
+    led.build("SM_Tangga_Belakang_Lampu_LED", M["lampu_led"], c_st)
+    box("SM_Tangga_Belakang_Tapak_Batu", -sx - 0.05, sx + 0.05, YN, YN + 0.45, -0.02, 0.05, M["batu_laluan"], c_st)
+    # pagar di kiri & kanan bukaan dalam lantai lobi (jeriji + rel, seperti tangga hadapan)
+    rl, bal = MultiBox(), MultiBox()
+    hr = 0.80
+    for x in (-sx - 0.03, sx + 0.03):
+        for z in (ZF + 0.08, ZF + hr - 0.04):
+            rl.add_oriented((x, YB0, z), (x, Y1 - 0.06, z), 0.05, 0.05)
+        rl.add_oriented((x, YB0, ZF + hr), (x, Y1 - 0.06, ZF + hr), 0.08, 0.04)
+        n = int((Y1 - 0.06 - YB0) / 0.10)
+        for i in range(1, n):
+            y = YB0 + (Y1 - 0.06 - YB0) * i / n
+            bal.add(x - 0.016, x + 0.016, y - 0.016, y + 0.016, ZF + 0.08, ZF + hr - 0.04)
+        box(f"SM_Pagar_Belakang_Tiang_{'Kiri' if x < 0 else 'Kanan'}", x - 0.045, x + 0.045, YB0 - 0.045, YB0 + 0.045,
+            ZF - 0.05, ZF + hr + 0.08, M["kayu_struktur"], c_st)
+    ob = rl.build("SM_Pagar_Belakang_Rel", M["kayu_struktur"], c_st)
+    add_bevel(ob, 0.005)
+    bal.build("SM_Pagar_Belakang_Jeriji", M["kayu_bilah"], c_st)
+    # susur tangan pada dinding bata kiri pelantar tangga
+    hx = -XN + TB / 2 + 0.05
+    box("SM_Tangga_Belakang_Susur_Tangan_Pendakap", hx - 0.01, hx + 0.03, Y1 + 0.20, Y1 + 0.24, 0.75, 1.15, M["gangsa"], c_st)
+    rl2 = MultiBox()
+    rl2.add_oriented((hx + 0.03, Y1 + 0.05, ZF + 0.85), (hx + 0.03, YN, 0.90), 0.04, 0.04)
+    rl2.build("SM_Tangga_Belakang_Susur_Tangan", M["kayu_perabot"], c_st)
+
+
+def back_roofs(c_roof):
+    """Bumbung kecil atas pelantar tangga belakang & papak simen atas jalur bilik air yang melebar ke dalam."""
+    xi = XN - TB / 2
+    poly = [(Y1 - 0.02, 2.86), (YN + 0.30, 2.80), (YN + 0.30, 2.72), (Y1 - 0.02, 2.78)]
+    prism_yz("SM_Bumbung_Pelantar_Tangga_Belakang", poly, -xi, xi, M["bumbung_logam"], c_roof)
+    tg = MultiBox()
+    tg.add(-xi, xi, YN + 0.30, YN + 0.40, 2.66, 2.76)
+    tg.add(-xi + 0.04, -xi + 0.10, YN + 0.32, YN + 0.38, 0.55, 2.68)          # paip turun ke tempayan air hujan
+    tg.build("SM_Bumbung_Pelantar_Talang_Paip_Turun", M["gangsa"], c_roof)
+    rb = MultiBox()
+    for y in (Y1 + 0.10, (Y1 + YN) / 2, YN + 0.22):
+        rb.add(-xi, xi, y - 0.035, y + 0.035, 2.64, 2.74)
+    rb.build("SM_Bumbung_Pelantar_Kasau", M["kayu_dalam"], c_roof)
+    for s, n in ((-1, 1), (1, 2)):
+        x0, x1 = sorted((s * (XN - TB / 2 - 0.04), s * (XL - OH_IN + 0.12)))
+        box(f"SM_Bumbung_Papak_Simen_Bilik_Air_{n}", x0, x1, Y1, Y2 + 0.10, ZT + 0.002, ZT + 0.13, M["konkrit"], c_roof)
+        px = s * (XN - TB / 2 - 0.04)
+        box(f"SM_Bumbung_Papak_Simen_Bilik_Air_{n}_Parapet", min(px, px + s * 0.10), max(px, px + s * 0.10), Y1, Y2 + 0.10,
+            ZT + 0.13, ZT + 0.25, M["konkrit"], c_roof)

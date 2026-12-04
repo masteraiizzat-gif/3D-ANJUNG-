@@ -79,8 +79,8 @@ def title_block(img, code, title, subtitle, notes=None, scale=None):
     d.line([(xr - int(20 * k), y0 + int(10 * k)), (xr - int(20 * k), H + th - int(14 * k))], fill=GREY, width=2)
     d.text((xr, y0 + int(16 * k)), "KONSEP REKA BENTUK AWAL", font=F(32 * k, True), fill=ACC)
     d.text((xr, y0 + int(62 * k)), "Ukuran: Anggaran konsep — perlu disahkan", font=F(22 * k), fill=INK)
-    d.text((xr, y0 + int(94 * k)), "Rujukan: Dangau Urut.pdf + 3 foto suasana", font=F(22 * k), fill=INK)
-    d.text((xr, y0 + int(126 * k)), "Tarikh: 30.11.2026   Unit: meter", font=F(22 * k), fill=INK)
+    d.text((xr, y0 + int(94 * k)), "Rujukan: Dangau Urut.pdf, Plan 2D Versi 1, 3 foto", font=F(22 * k), fill=INK)
+    d.text((xr, y0 + int(126 * k)), "Tarikh: 04.12.2026 (Versi 2)   Unit: meter", font=F(22 * k), fill=INK)
     d.text((xr, y0 + int(158 * k)), "Model induk: Anjung_Dangau_Terapi.blend", font=F(20 * k), fill=GREY)
     return sheet
 
@@ -226,17 +226,18 @@ def sheet_plan():
     d = ImageDraw.Draw(img)
     door_arcs(d, m, k)
     # laluan pelanggan
-    for key in ("laluan_kiri", "laluan_kanan", "laluan_kiri_ba", "laluan_kanan_ba"):
+    for key in ("laluan_kiri", "laluan_kanan", "laluan_kiri_ba", "laluan_kanan_ba", "laluan_belakang"):
         dash_poly(d, m["paths"][key], PATH, k, w=4)
+    for key in ("kereta_masuk_1", "kereta_masuk_2"):
+        dash_poly(d, m["paths"][key], (110, 110, 110), k, w=3)
     dash_poly(d, m["paths"]["tanjakan_pilihan"], GREY, k, w=2.5, arrow=False, closed=True)
     dash_poly(d, m["paths"]["tanjakan_pemisah"], GREY, k, w=2.0, arrow=False)
     tp = m["paths"]["tanjakan_pilihan"]
-    tag(d, None, (tp[1][0] + 40 * k, tp[1][1] - 200 * k),
-        "PILIHAN akses tanpa anak tangga:\ntanjakan berbalik 1:12,\n2 larian ±4.6 m + pelantar\n(bergantung ukuran tapak)", k,
-        size=20, color=GREY)
+    tag(d, None, (tp[0][0] + 14 * k, tp[0][1] + 150 * k),
+        "PILIHAN tanjakan OKU 1:12\n2 larian ±4.6 m + pelantar\n(ikut ukuran tapak)", k, size=17, color=GREY)
     rooms = [("Lobi", "LOBI", "≈ 2.45 × 3.66 m"), ("Bilik Urut 1", "BILIK URUT 1", "≈ 3.07 × 3.66 m"),
-             ("Bilik Urut 2", "BILIK URUT 2", "≈ 3.07 × 3.66 m"), ("Bilik Air 1", "BILIK AIR 1", "≈ 3.07 × 1.83 m"),
-             ("Bilik Air 2", "BILIK AIR 2", "≈ 3.07 × 1.83 m")]
+             ("Bilik Urut 2", "BILIK URUT 2", "≈ 3.07 × 3.66 m"), ("Bilik Air 1", "BILIK AIR 1", "≈ 3.55 × 1.83 m · +0.30"),
+             ("Bilik Air 2", "BILIK AIR 2", "≈ 3.55 × 1.83 m · +0.30")]
     for key, name, sub in rooms:
         p = P(m, key)
         off = {"Lobi": (0, -10), "Bilik Urut 1": (0, -150 * k), "Bilik Urut 2": (0, -150 * k), "Bilik Air 1": (0, -20 * k),
@@ -245,8 +246,8 @@ def sheet_plan():
             p = (p[0] + (110 * k if "1" in key else -110 * k), p[1] + off[1] + 120 * k)
         elif key == "Lobi":
             p = (p[0], p[1] - 160 * k)
-        else:
-            p = (p[0] + (230 * k if "1" in key else -230 * k), p[1] - 70 * k)
+        else:   # bilik air: label di luar dinding belakang (bilik air melebar, ruang dalam padat)
+            p = (p[0] + (-60 * k if "1" in key else 60 * k), P(m, "d_y_Y2")[1] - 75 * k)
         room_label(d, p, name, sub, k, size=34)
     small = [("Tangga", "Tangga tengah\n5 aras naik × 152 mm", (60, 120)),
              ("Katil 1", "Katil urut", (-40, 90)), ("Katil 2", "Katil urut", (-110, 90)),
@@ -255,8 +256,11 @@ def sheet_plan():
              ("Penyangkut 1", "Penyangkut &\nbangku", (60, 30)),
              ("Kaunter", "Kaunter\nsambut", (40, 30)), ("Bangku", "Bangku\nmenunggu", (50, 50)),
              ("Rak kasut", "Rak kasut", (60, 110)),
-             ("Tandas 1", "Tandas", (-30, 60)), ("Besen 1", "Besen", (-90, 60)), ("Mandi 1", "Ruang mandi\n+ perangkap lantai", (40, 30)),
-             ("Taman belakang", "Taman belakang\n(pandangan dari lobi)", (-120, 60))]
+             ("Tandas 1", "Tandas", (-30, 60)), ("Besen 1", "Besen", (-90, 60)), ("Mandi 1", "Ruang mandi\n+ perangkap", (-250, 40)),
+             ("Tangga belakang", "Tangga belakang\nlobi → halaman", (70, 60)),
+             ("Tangga BA1", "3 anak tangga naik\nke bilik urut", (-40, 150)),
+             ("Tempat mandi", "TEMPAT MANDI: tempayan besar\n+ paip, bumbung kecil berasingan", (-110, 225)),
+             ("Parking 1", "PARKING 1\n2.5 × 5.0 m", (-110, -40)), ("Parking 2", "PARKING 2\n2.5 × 5.0 m", (-110, -40))]
     for key, text, (dx, dy) in small:
         p = P(m, key)
         tag(d, p, (p[0] + dx * k, p[1] + dy * k), text, k, size=19)
@@ -266,9 +270,10 @@ def sheet_plan():
     dim(d, P(m, "d_x_-XW"), P(m, "d_x_-XL"), 170 * k, "3.07 m (120.83)", k)
     dim(d, P(m, "d_x_-XL"), P(m, "d_x_XL"), 170 * k, "2.45 m (96)", k)
     dim(d, P(m, "d_x_XL"), P(m, "d_x_XW"), 170 * k, "3.07 m (120)", k)
-    dim(d, P(m, "d_y_0"), P(m, "d_y_Y1"), 190 * k, "3.66 m (144)", k, horizontal=False)
-    dim(d, P(m, "d_y_Y1"), P(m, "d_y_Y2"), 190 * k, "1.83 m (72)", k, horizontal=False)
-    dim(d, P(m, "d_y_0"), P(m, "d_y_Y2"), 290 * k, "5.49 m (2?8) perlu disahkan", k, horizontal=False)
+    vo = (3.22 * m["px_per_m"])        # di luar Parking 2
+    dim(d, P(m, "d_y_0"), P(m, "d_y_Y1"), vo, "3.66 m (144)", k, horizontal=False)
+    dim(d, P(m, "d_y_Y1"), P(m, "d_y_Y2"), vo, "1.83 m (72)", k, horizontal=False)
+    dim(d, P(m, "d_y_0"), P(m, "d_y_Y2"), vo + 52 * k, "5.49 m (2?8) perlu disahkan", k, horizontal=False)
     # garis keratan A-A
     a, b = P(m, "sec_cut_a"), P(m, "sec_cut_b")
     dash_line(d, a, b, ACC, k, w=3, dash=40, gap=12)
@@ -277,23 +282,26 @@ def sheet_plan():
         d.text((q[0] - 10 * k, q[1] - 15 * k), "A", font=F(26 * k, True), fill=ACC)
         arrowhead(d, (q[0] + 30 * k, q[1]), (q[0] - 40 * k, q[1]), ACC, k, s=22)
     # legenda & skala
-    lx, ly = int(W * 0.60), int(30 * k)
-    d.rectangle([lx - 20 * k, ly - 14 * k, W - 20 * k, ly + 200 * k], fill="white", outline=GREY, width=max(1, int(2 * k)))
+    lx, ly = int(40 * k), int(30 * k)
+    d.rectangle([lx - 20 * k, ly - 14 * k, lx + 700 * k, ly + 250 * k], fill="white", outline=GREY, width=max(1, int(2 * k)))
     d.text((lx, ly), "PETUNJUK", font=F(26 * k, True), fill=INK)
     dash_line(d, (lx, ly + 55 * k), (lx + 90 * k, ly + 55 * k), PATH, k, w=4)
-    d.text((lx + 110 * k, ly + 40 * k), "Laluan pelanggan: tangga → lobi → bilik urut → bilik air", font=F(21 * k), fill=INK)
+    d.text((lx + 110 * k, ly + 34 * k), "Laluan pelanggan: tangga → lobi → bilik urut →\nbilik air; lobi → tangga belakang → tempat mandi",
+           font=F(18 * k), fill=INK)
     d.line([(lx, ly + 95 * k), (lx + 90 * k, ly + 95 * k)], fill=ACC, width=int(4 * k))
     d.text((lx + 110 * k, ly + 80 * k), "Pintu & ayunan (cadangan)", font=F(21 * k), fill=INK)
     d.rectangle([lx, ly + 122 * k, lx + 42 * k, ly + 142 * k], fill=(150, 90, 55))
     d.rectangle([lx + 48 * k, ly + 122 * k, lx + 90 * k, ly + 142 * k], fill=(170, 80, 55))
-    d.text((lx + 110 * k, ly + 118 * k), "Dinding terpotong pada +1.20 m: kayu (zon kering) / bata (zon basah)", font=F(21 * k), fill=INK)
-    d.text((lx, ly + 160 * k), "Angka dalam ( ) = bacaan PDF tanpa unit; ditafsir inci.", font=F(19 * k), fill=GREY)
-    nx, ny = int(110 * k), int(110 * k)
+    d.text((lx + 110 * k, ly + 118 * k), "Dinding terpotong +1.20 m: kayu / bata", font=F(19 * k), fill=INK)
+    dash_line(d, (lx, ly + 175 * k), (lx + 90 * k, ly + 175 * k), (110, 110, 110), k, w=3)
+    d.text((lx + 110 * k, ly + 162 * k), "Kereta masuk lurus dari hadapan (tafsiran)", font=F(19 * k), fill=INK)
+    d.text((lx, ly + 205 * k), "Angka dalam ( ) = bacaan PDF tanpa unit; ditafsir inci.", font=F(17 * k), fill=GREY)
+    nx, ny = int(W - 90 * k), int(110 * k)
     d.polygon([(nx, ny - 60 * k), (nx - 26 * k, ny + 30 * k), (nx, ny + 12 * k), (nx + 26 * k, ny + 30 * k)], fill=INK)
     d.text((nx - 50 * k, ny + 40 * k), "U (perlu\ndisahkan)", font=F(20 * k, True), fill=INK)
     s = title_block(img, "D1", "PELAN LANTAI — PANDANGAN ATAS",
                     "Potongan pelan pada +1.20 m dari aras lantai; bumbung dibuang. Pintu & laluan ialah cadangan.",
-                    "Lima ruang dan kedudukannya mengikut PDF. Tangga di tengah. Takuk belakang dicadangkan sebagai taman.",
+                    "Dikemas kini ikut Plan 2D Versi 1: parkir 1 & 2, tempat mandi berasingan, tangga belakang, bilik air atas tapak simen.",
                     scale=(m["px_per_m"], 5))
     s.save(os.path.join(OUT, "D1_Pelan_Lantai" + ("_anotasi" if PREVIEW else "") + ".png"))
 
@@ -359,7 +367,8 @@ def sheet_front():
                  ((xl + 0.25 * ppm, fl - 0.45 * ppm), "Pagar berjeriji\n+ tiang berbola", (0.30, 0.60)),
                  (((xl + P(m, 'd_x_XL')[0]) / 2, (g + fl) / 2), "Tangga tengah\n+ tapak batu", (0.54, 0.62)),
                  ((xw + 0.05 * ppm, (g + fl) / 2), "Tiang kayu di atas\npelapik konkrit", (0.03, 0.55)),
-                 ((xr - 0.6 * ppm, fl - 3.0 * ppm), "Cucur atap 0.75 m +\ntalang ke paip turun\ndi belakang", (0.865, 0.45)),
+                 ((xr - 0.6 * ppm, fl - 3.0 * ppm), "Cucur atap 0.75 m +\ntalang ke paip turun\ndi belakang", (0.865, 0.03)),
+                 ((P(m, "d_x_XW")[0] + 2.2 * ppm, fl - 0.1 * ppm), "Tempat mandi berasingan\n(belakang kanan)", (0.80, 0.68)),
                  (((xl + P(m, 'd_x_XL')[0]) / 2, P(m, "lv_penghubung")[1]), "Bumbung penghubung\nlandai (cadangan)", (0.56, 0.18))]
         for a, t, p in items:
             tag(d, a, (p[0] * W, p[1] * H), t, k, size=20)
@@ -382,13 +391,16 @@ def sheet_side():
         items = [((y0 + 0.35 * ppm, fl - 1.0 * ppm), "Panel berbilah condong", (0.17, 0.42)),
                  ((y0 + 1.8 * ppm, fl - 1.0 * ppm), "4 panel penuh berbingkai\n(privasi aras pandangan)", (0.30, 0.13)),
                  ((y0 + 0.6 * ppm, fl - 2.45 * ppm), "Cucur 0.75 m melindungi jalur kerawang\n& bilah udara (dilihat dari bawah cucur)", (0.17, 0.02)),
-                 (((y1 + y2) / 2, fl - 1.0 * ppm), "Dinding bata terdedah\n(zon basah bilik air)", (0.80, 0.32)),
-                 ((y0 + 1.6 * ppm, fl + 0.40 * ppm), "Ruang bawah lantai berudara\n(tiang + pelapik konkrit, kerikil)", (0.40, 0.72))]
+                 (((y1 + y2) / 2, fl - 1.0 * ppm), "Dinding bata terdedah\n(zon basah bilik air)", (0.62, 0.30)),
+                 (((y1 + y2) / 2, fl + 0.35 * ppm), "Bilik air binaan simen atas\ntapak — bata hingga ke tanah", (0.55, 0.70)),
+                 ((y0 + 1.6 * ppm, fl + 0.40 * ppm), "Ruang bawah lantai berudara\n(tiang + pelapik konkrit, kerikil)", (0.22, 0.72)),
+                 ((y2 + 1.8 * ppm, fl - 0.4 * ppm), "Tempat mandi berasingan\n(skrin buluh, bumbung kecil)", (0.83, 0.42))]
         for a, t, p in items:
             tag(d, a, (p[0] * W, p[1] * H), t, k, size=20)
     elevation("D3_Elevasi_Sisi", "D3", "ELEVASI SISI (KANAN)",
               "Mengikut Pandangan Sisi PDF: bukaan bilik urut di hadapan, dinding bata bilik air di belakang.",
-              "Hadapan di kiri helaian. Sisi kiri bangunan adalah cerminan.", [], dims, extra=extra)
+              "Hadapan di kiri helaian. Grid di bawah bilik air dalam Plan 2D Versi 1 ditafsir sebagai binaan simen/bata atas tapak.",
+              [], dims, extra=extra)
 
 
 def sheet_section():
@@ -401,12 +413,12 @@ def sheet_section():
         y0, y1, y2 = P(m, "sec_y0")[0], P(m, "sec_y1")[0], P(m, "sec_y2")[0]
         ppm = m["px_per_m"]
         room_label(d, ((y0 + y1) / 2, fl - 1.85 * ppm), "BILIK URUT 1", "lantai kayu +0.76", k, size=34)
-        room_label(d, ((y1 + y2) / 2, fl - 1.65 * ppm), "BILIK AIR 1", "jubin kasar +0.71", k, size=30)
+        room_label(d, ((y1 + y2) / 2, fl - 1.65 * ppm), "BILIK AIR 1", "jubin kasar +0.30", k, size=30)
         items = [((y0 + 1.6 * ppm, fl - 2.75 * ppm), "Kasau terdedah + lapik anyaman buluh\n(ruang tinggi tanpa siling)", (0.20, 0.03)),
                  ((y0 + 1.6 * ppm, fl - 0.62 * ppm), "Katil urut", (0.30, 0.62)),
                  ((y0 + 2.82 * ppm, fl - 1.4 * ppm), "Langsir privasi", (0.555, 0.44)),
                  ((y1, fl - 1.0 * ppm), "Pintu ke bilik air\n(sekatan bata)", (0.53, 0.55)),
-                 ((y1 + 0.3 * ppm, fl + 0.02 * ppm), "Turun 50 mm\n+ ambang kayu", (0.60, 0.70)),
+                 ((y1 + 0.3 * ppm, fl + 0.02 * ppm), "Naik 3 anak tangga simen\n(±0.46 m) ke bilik urut", (0.60, 0.70)),
                  (((y1 + y2) / 2, fl - 2.36 * ppm), "Siling bilik air +\nkipas ekzos", (0.62, 0.12)),
                  ((y0 + 0.5 * ppm, fl + 0.40 * ppm), "Ruang bawah lantai berudara,\ntiang + pelapik konkrit", (0.17, 0.78)),
                  ((y0 + 0.02 * ppm, fl - 1.0 * ppm), "Fasad hadapan:\nbilah + tingkap", (0.17, 0.42)),
@@ -415,7 +427,7 @@ def sheet_section():
             tag(d, a, (p[0] * W, p[1] * H), t, k, size=20)
     elevation("D4_Keratan_A_A", "D4", "KERATAN A–A",
               "Melalui Bilik Urut 1 dan Bilik Air 1, dari hadapan (kiri) ke belakang (kanan); lihat garis A–A pada pelan.",
-              "Hubungan aras: bilik urut +0.76 → bilik air +0.71 (zon basah). Permukaan gelap = bahagian terpotong.",
+              "Hubungan aras: bilik urut +0.76 (kayu bertiang) → bilik air +0.30 (simen atas tapak), 3 anak tangga.",
               [], dims, extra=extra)
 
 
@@ -471,7 +483,9 @@ def sheet_axo():
              ("Tandas 1", "Tandas"), ("Mandi 1", "Ruang mandi"),
              ("Skrin privasi 1", "Skrin anyaman + langsir"), ("Kaunter", "Kaunter sambut"),
              ("Bangku", "Bangku menunggu"), ("Rak kasut", "Rak kasut"), ("Taman belakang", "Taman belakang"),
-             ("Troli minyak 1", "Troli minyak"), ("Rak tuala 1", "Rak tuala")]
+             ("Troli minyak 1", "Troli minyak"), ("Rak tuala 1", "Rak tuala"),
+             ("Tangga belakang", "Tangga belakang"), ("Tempat mandi", "Tempat mandi (tempayan + paip)"),
+             ("Parking 1", "Parking 1"), ("Parking 2", "Parking 2"), ("Tangga BA1", "Tangga simen bilik air")]
     auto_tags(d, m, small, k, L=260, boxes=boxes)
     s = title_block(img, "C", "AKSONOMETRI — BUMBUNG DIPOTONG",
                     "Bumbung dibuang; dinding dipotong pada +1.15 m dari lantai untuk menunjukkan susun atur dalaman.",

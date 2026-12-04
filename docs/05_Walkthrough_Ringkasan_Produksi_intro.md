@@ -33,6 +33,12 @@
 - Semakan laluan kamera selepas suntingan akhir: 17/17 syot OK (tiada tembus dinding, ruang bebas ≥ 0.12 m).
 - Had pratonton: hingar dan kehalusan rendah pada sampel 6, sedikit kesan "ghosting" pada syot dalaman 12.5 fps, dan nada jingga pada close-up kayu. Semua ini akan diperbaiki dalam render akhir (48 sampel, 25 fps penuh).
 
+## 2c. Kemas kini Versi 2 — Plan 2D Versi 1 (04.12.2026)
+- Model induk dikemas kini: parkir 1 & 2 (2.5 × 5.0 m), tempat mandi berasingan (tempayan besar + paip, bumbung kecil), tangga belakang lobi, bilik air binaan simen atas tapak (+0.30) dengan 3 anak tangga naik ke bilik urut, takuk belakang lebih sempit.
+- Syot baharu **S04e (00:44–00:48)**: lobi → tangga belakang → halaman → tempat mandi. Segmen pelan dipendekkan: S05a 00:48–00:53.2, S05b 00:53.2–00:59; anak panah keenam lobi → tempat mandi.
+- Bingkai dirender semula bagi syot yang terkesan: S01, S02a–c, S03e, S04a, S04d, S04e, S06d. Syot bilik urut lain tidak berubah.
+- Semakan laluan kamera: 18/18 syot OK.
+
 ## 3. Andaian dan cadangan konsep yang dipaparkan
 - Semua pintu, perabot dan ukuran ialah **cadangan konsep / anggaran konsep**. Unit PDF **perlu disahkan** (ditafsir sebagai inci).
 - Pratonton dirender pada 12.5 fps untuk syot dalaman (bingkai perantaraan dicampur) dan 6 sampel. Render akhir akan dibuat pada 25 fps penuh, 1080p dan sampel lebih tinggi.

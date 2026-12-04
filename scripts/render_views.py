@@ -22,10 +22,11 @@ from adt_cameras import CAMS, SEC_X, PLAN_CUT, use_camera
 BLEND = os.path.join(ROOT, "blend", "Anjung_Dangau_Terapi.blend")
 
 BUILDING = ["COL_10_Struktur_Tiang_Rasuk", "COL_11_Lantai", "COL_20_Dinding", "COL_21_Bukaan_Tingkap_Bilah_Kerawang",
-            "COL_22_Pintu", "COL_30_Bumbung", "COL_31_Papan_Tanda", "COL_32_Tangga_Pagar", "COL_40_Perabot_Lobi",
+            "COL_22_Pintu", "COL_30_Bumbung", "COL_31_Papan_Tanda", "COL_32_Tangga_Pagar", "COL_33_Tempat_Mandi",
+            "COL_40_Perabot_Lobi",
             "COL_41_Perabot_Bilik_Urut", "COL_42_Kelengkapan_Bilik_Air"]
 LAND_NEAR = ("Kerikil", "Batu_Hentian", "Batu_Langkah", "Batas", "Paku", "Pandan", "Pasu", "Keladi", "Taman_Belakang",
-             "Sisi", "Bollard")
+             "Sisi", "Bollard", "Parking", "Kereta", "Jalan_Masuk", "Laluan_Belakang")
 
 VIEWS = {
     "A1": dict(out="A1_Luar_Siang", scene="ADT_Siang", cam="CAM_A_Luar_34_Hadapan", samples=(24, 160), exp=0.0),
@@ -46,16 +47,19 @@ VIEWS = {
 ANCHORS = {
     "Lobi": (0, 2.05, ZF), "Bilik Urut 1": (-XC, 1.65, ZF), "Bilik Urut 2": (XC, 1.65, ZF),
     "Bilik Air 1": (-XC, 4.55, ZBA), "Bilik Air 2": (XC, 4.55, ZBA), "Tangga": (0, 0.35, 0.45),
-    "Taman belakang": (0, 4.9, 0.0), "Katil 1": (-2.78, 1.65, ZF + 0.66), "Katil 2": (2.78, 1.65, ZF + 0.66),
+    "Taman belakang": (0, 5.1, 0.0), "Katil 1": (-2.78, 1.65, ZF + 0.66), "Katil 2": (2.78, 1.65, ZF + 0.66),
     "Tandas 1": (-2.75, Y2 - 0.45, ZBA + 0.4), "Tandas 2": (2.75, Y2 - 0.45, ZBA + 0.4),
     "Besen 1": (-3.65, Y2 - 0.3, ZBA + 0.85), "Besen 2": (3.65, Y2 - 0.3, ZBA + 0.85),
-    "Mandi 1": (-1.75, 4.30, ZBA), "Mandi 2": (1.75, 4.30, ZBA),
+    "Mandi 1": (-1.45, 4.40, ZBA), "Mandi 2": (1.45, 4.40, ZBA),
     "Pintu Lobi-BU1": (-XL, 3.14, ZF + 1.0), "Pintu Lobi-BU2": (XL, 3.14, ZF + 1.0),
     "Pintu BU1-BA1": (-3.68, Y1, ZF + 1.0), "Pintu BU2-BA2": (3.68, Y1, ZF + 1.0),
     "Kaunter": (0.93, 1.65, ZF + 0.95), "Bangku": (-0.95, 1.8, ZF + 0.5), "Rak kasut": (-0.92, 0.47, ZF + 0.42),
     "Skrin privasi 1": (-1.70, 2.74, ZF + 1.2), "Langsir privasi 1": (-2.9, 2.82, ZF + 1.5),
     "Skrin privasi 2": (1.70, 2.74, ZF + 1.2), "Troli minyak 1": (-1.95, 0.37, ZF + 0.8),
     "Rak tuala 1": (-4.06, 1.55, ZF + 1.2), "Penyangkut 1": (-2.6, Y1 - 0.08, ZF + 1.6),
+    "Tangga belakang": (0.0, 3.85, 0.45), "Tempat mandi": (TMX - 0.42, TMY + 0.38, 0.95),
+    "Parking 1": (-(XW + PK_GAP + PK_W / 2), PK_Y1 - PK_L / 2, 0.03), "Parking 2": (XW + PK_GAP + PK_W / 2, PK_Y1 - PK_L / 2, 0.03),
+    "Tangga BA1": (-3.68, Y1 + 0.35, 0.55), "Tangga BA2": (3.68, Y1 + 0.35, 0.55),
     "lbl_Lobi": (0.2, 2.5, ZF), "lbl_BU1": (-3.6, 2.2, ZF), "lbl_BU2": (3.6, 2.4, ZF),
     "lbl_BA1": (-3.2, 5.2, ZBA + 1.0), "lbl_BA2": (3.2, 5.2, ZBA + 1.0), "pusat": (0, 2.6, ZF),
 }
@@ -68,19 +72,25 @@ def set_visibility(view, mode):
         for ob in bpy.data.collections[c].all_objects:
             ob.hide_render = True
     land = bpy.data.collections["COL_50_Landskap"].all_objects
+    for ob in land:   # kereta contoh: rujukan skala dalam pelan atas sahaja
+        if "Kereta" in ob.name:
+            ob.hide_render = mode != "plan"
     if mode == "plan":
         for c in ("COL_30_Bumbung", "COL_31_Papan_Tanda"):
             for ob in bpy.data.collections[c].all_objects:
                 ob.hide_render = True
         for ob in land:
             ob.hide_render = not any(k in ob.name for k in ("Kerikil", "Batu_Hentian", "Batu_Langkah", "Pasu_Batu",
-                                                            "Pandan_Pasu", "Taman_Belakang", "Bollard"))
+                                                            "Pandan_Pasu", "Taman_Belakang", "Bollard", "Parking",
+                                                            "Kereta", "Jalan_Masuk", "Laluan_Belakang"))
+        for ob in bpy.data.collections["COL_33_Tempat_Mandi"].all_objects:
+            ob.hide_render = "_Bumbung" in ob.name
     elif mode == "axo":
         for c in ("COL_30_Bumbung", "COL_31_Papan_Tanda"):
             for ob in bpy.data.collections[c].all_objects:
                 ob.hide_render = True
         for ob in land:
-            ob.hide_render = not any(k in ob.name for k in LAND_NEAR) or "Renek" in ob.name
+            ob.hide_render = not any(k in ob.name for k in LAND_NEAR) or "Renek" in ob.name or "Kereta" in ob.name
     if mode in ("elev", "section"):
         for ob in land:
             ob.hide_render = not any(k in ob.name for k in ("Kerikil", "Batu_Hentian", "Taman_Belakang_Tanah"))
@@ -252,8 +262,12 @@ def render(key, final):
         "laluan_kanan": [(0.0, 1.2, ZF), (0.45, 2.6, ZF), (0.95, 3.14, ZF), (1.6, 3.18, ZF), (3.0, 3.18, ZF),
                          (3.95, 3.0, ZF), (3.95, 2.3, ZF), (3.4, 1.8, ZF)],
         "laluan_kanan_ba": [(3.95, 3.18, ZF), (3.68, 3.9, ZBA), (3.68, 4.35, ZBA)],
-        "tanjakan_pilihan": [(XL + 0.25, -0.75, 0), (XL + 0.25, -2.85, 0), (XL + 5.0, -2.85, 0), (XL + 5.0, -0.75, 0)],
-        "tanjakan_pemisah": [(XL + 0.25, -1.80, 0), (XL + 3.5, -1.80, 0)],
+        "tanjakan_pilihan": [(1.35, -0.75, 0), (1.35, -5.35, 0), (3.55, -5.35, 0), (3.55, -0.75, 0)],
+        "tanjakan_pemisah": [(2.45, -0.75, 0), (2.45, -4.35, 0)],
+        "laluan_belakang": [(0.0, 1.2, ZF), (0.0, 2.6, ZF), (0.0, 3.3, ZF), (0.0, YN + 0.2, 0), (0.15, Y2 + 0.4, 0),
+                            (0.9, Y2 + 0.95, 0), (2.4, Y2 + 1.55, 0), (TMX - 1.05, TMY - 0.45, 0)],
+        "kereta_masuk_1": [(-(XW + PK_GAP + PK_W / 2), -6.8, 0), (-(XW + PK_GAP + PK_W / 2), PK_Y1 - 1.2, 0)],
+        "kereta_masuk_2": [(XW + PK_GAP + PK_W / 2, -6.8, 0), (XW + PK_GAP + PK_W / 2, PK_Y1 - 1.2, 0)],
         "aliran_hujan_kiri": [(-XC - 0.5, 2.0, ZR), (-XC - HW - OH_OUT, 2.0, 2.9)],
         "aliran_hujan_kanan": [(XC + 0.5, 2.0, ZR), (XC + HW + OH_OUT, 2.0, 2.9)],
         "aliran_hujan_penghubung": [(0, 0.4, LINK_TOP_F), (0, LINK_Y1, LINK_TOP_B)],

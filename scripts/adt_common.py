@@ -38,13 +38,20 @@ OH_FRONT, OH_OUT, OH_IN, OH_BACK = 0.75, 0.75, 0.15, 0.30
 
 TW = 0.10                       # tebal dinding kayu
 TB = 0.115                      # tebal dinding bata (zon basah)
-ZBA = ZF - 0.05                 # aras lantai bilik air (turun 50 mm)
+ZBA = 0.30                      # aras lantai bilik air: binaan simen atas tapak (Plan 2D Versi 1), naik 3 anak tangga ke bilik urut
+XN = 0.74                       # garis tengah dinding dalam bilik air (takuk belakang lebih sempit, Plan 2D Versi 1)
+YN = 4.37                       # kaki tangga belakang / dasar takuk (anggaran daripada lakaran)
 
 RISER = ZF / 5                  # 5 aras naik x 152 mm
 TREAD = 0.27
 LINK_TOP_F, LINK_TOP_B = 3.10, 3.04   # bumbung penghubung (cadangan)
 LINK_X = XL - 0.20
-LINK_Y0, LINK_Y1 = -0.30, Y1 + 0.30
+LINK_Y0, LINK_Y1 = -0.30, Y1 + 0.02
+YB0 = YN - 4 * TREAD            # 3.29: tangga belakang bermula di dalam lantai lobi (terbenam, 5 aras naik)
+# Parkir (saiz kereta 2.5 x 5.0 m, kereta masuk lurus dari hadapan) & Tempat Mandi (pondok berasingan)
+PK_W, PK_L, PK_GAP = 2.5, 5.0, 0.60
+PK_Y1 = Y1                      # hujung belakang petak sejajar dengan belakang bilik urut
+TMX, TMY, TM_HALF = 5.45, 7.25, 1.0   # pusat & separuh saiz pelantar tempat mandi (anjak ke belakang elak cucur)
 
 def roof_top_z(d):
     """Aras permukaan atas genting pada jarak mendatar d dari paksi rabung."""

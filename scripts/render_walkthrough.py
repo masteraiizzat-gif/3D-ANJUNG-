@@ -69,7 +69,7 @@ def setup(sc, s, f, samples):
     far = ("Pokok_Latar", "Kelapa", "Renek")
     for ob in bpy.data.objects:
         if ob.name.startswith("SM_Landskap_") and any(k in ob.name for k in far):
-            ob.hide_render = interior
+            ob.hide_render = interior and not s.get("bg", False)
     sc.camera = cam_of(s)
     sc.frame_set(f)
 
@@ -142,6 +142,8 @@ def stills():
     for c in ("COL_30_Bumbung", "COL_31_Papan_Tanda"):
         for ob in bpy.data.collections[c].all_objects:
             ob.hide_render = ob.name.startswith("LBL_")
+    for ob in bpy.data.collections["COL_33_Tempat_Mandi"].all_objects:
+        ob.hide_render = False
     rv.use_camera(sc, "CAM_C_Aksonometri_Potongan")
     sc.render.resolution_percentage = 100
     sc.cycles.samples = 48

@@ -40,7 +40,7 @@ def page_base(num, title, sub):
     d.text((90, PH - 128), "KONSEP REKA BENTUK AWAL" + ("  —  DRAF UNTUK SEMAKAN" if DRAF else ""), font=F(40, True), fill=ACC)
     d.text((90, PH - 72), "Perabot, pintu & ukuran ialah cadangan / anggaran konsep — perlu disahkan. Rujukan: Dangau Urut.pdf; "
            "model: Anjung_Dangau_Terapi.blend; video: ADT_Walkthrough (label & orientasi sepadan).", font=F(27), fill=GREY)
-    d.text((PW - 520, PH - 128), f"Halaman {num} / 3   ·   30.11.2026", font=F(30), fill=INK)
+    d.text((PW - 760, PH - 128), f"Halaman {num} / 3   ·   04.12.2026 (Versi 2)", font=F(30), fill=INK)
     return pg, d
 
 
@@ -142,7 +142,7 @@ def draw_doors(d, P, ppm):
 def page1():
     pg, d = page_base(1, "SUSUN ATUR & LALUAN PELANGGAN",
                       "Pelan lantai berperabot · arah bukaan pintu · lima ruang · arah pandangan kamera video · laluan ke setiap sayap")
-    im, P, ppm = plan_img(-5.2, 5.2, -2.8, 6.4, 2250)
+    im, P, ppm = plan_img(-7.7, 7.7, -2.0, 8.7, 2250)
     pg.paste(im, (90, 260))
     d2 = ImageDraw.Draw(pg)
     Q = lambda x, y: (P(x, y)[0] + 90, P(x, y)[1] + 260)
@@ -151,12 +151,13 @@ def page1():
         pp = [Q(*p) for p in pts]
         d2.line(pp, fill=TEAL, width=10, joint="curve")
         arrow(d2, pp[-2], pp[-1], TEAL, 10, 40)
-    for t, (x, y), sub in (("LOBI", (0, 3.42), "≈ 2.45 × 3.66 m"), ("BILIK URUT 1", (-3.35, 0.42), "≈ 3.07 × 3.66 m"),
-                           ("BILIK URUT 2", (3.35, 0.42), "≈ 3.07 × 3.66 m"), ("TAMAN BELAKANG", (0, 5.75), "cadangan"), ("BILIK AIR 1", (-2.3, 4.85), "≈ 3.07 × 1.83 m"),
-                           ("BILIK AIR 2", (2.3, 4.85), "≈ 3.07 × 1.83 m")):
-        label(d2, Q(x, y), f"{t}\n{sub}", size=34)
+    for t, (x, y), sub in (("LOBI", (0, 2.95), "≈ 2.45 × 3.66 m"), ("BILIK URUT 1", (-3.35, 0.42), "≈ 3.07 × 3.66 m"),
+                           ("BILIK URUT 2", (3.35, 0.42), "≈ 3.07 × 3.66 m"), ("BILIK AIR 1", (-2.3, 4.85), "≈ 3.55 × 1.83 m, +0.30"),
+                           ("BILIK AIR 2", (2.3, 4.85), "≈ 3.55 × 1.83 m, +0.30"), ("TEMPAT MANDI", (5.45, 8.62), "tempayan + paip"),
+                           ("PARKING 1", (-6.14, 0.3), "2.5 × 5.0 m"), ("PARKING 2", (6.14, 0.3), "2.5 × 5.0 m")):
+        label(d2, Q(x, y), f"{t}\n{sub}", size=30)
     # arah pandangan kamera video
-    cams = ["S02a", "S02b", "S03b", "S03e", "S04a", "S04c", "S04d", "S06c"]
+    cams = ["S02a", "S02b", "S03b", "S03e", "S04a", "S04c", "S04d", "S04e", "S06c"]
     for sid in cams:
         s = next(x for x in SHOTS if x["id"] == sid)
         f, p, t = s["keys"][-1]
@@ -180,7 +181,7 @@ def page1():
     d.text((x0, y), "PETUNJUK", font=F(44, True), fill=INK)
     y += 80
     d.line([(x0, y + 18), (x0 + 120, y + 18)], fill=TEAL, width=10)
-    y = wrap(d, (x0 + 150, y), "Laluan pelanggan: tangga → lobi → bilik urut → bilik air (sama seperti video 00:08–00:44)",
+    y = wrap(d, (x0 + 150, y), "Laluan pelanggan: tangga → lobi → bilik urut → bilik air (sama seperti video 00:08–00:48, termasuk laluan belakang ke tempat mandi)",
              F(30), INK, w - 150) + 20
     d.line([(x0, y + 18), (x0 + 120, y + 18)], fill=ACC, width=9)
     y = wrap(d, (x0 + 150, y), "Pintu & ayunan 90° (cadangan konsep)", F(30), INK, w - 150) + 20
@@ -190,7 +191,10 @@ def page1():
     d.text((x0, y), "RUANG (kiri/kanan dari hadapan)", font=F(38, True), fill=INK)
     y += 66
     rows = ["Lobi — tengah, tangga 5 aras naik × 152 mm terbenam", "Bilik Urut 1 — kiri; 1 katil", "Bilik Urut 2 — kanan; 1 katil",
-            "Bilik Air 1 — di belakang Bilik Urut 1", "Bilik Air 2 — di belakang Bilik Urut 2", "Taman belakang — antara bilik air"]
+            "Bilik Air 1/2 — di belakang bilik urut; simen atas tapak (+0.30), 3 anak tangga naik ke bilik urut",
+            "Tangga belakang lobi → takuk → halaman belakang",
+            "Tempat Mandi — pondok berasingan, tempayan besar + paip, bumbung kecil",
+            "Parking 1 (kiri) & 2 (kanan) — 2.5 × 5.0 m, kereta masuk lurus dari hadapan"]
     for r in rows:
         y = wrap(d, (x0, y), "• " + r, F(30), INK, w) + 6
     y += 30
@@ -274,18 +278,19 @@ def page3():
     boxed(pg, d, ba1, 90, 250, 1240, 560, "BILIK AIR 1 (kiri)")
     boxed(pg, d, ba2, 1360, 250, 1240, 560, "BILIK AIR 2 (kanan)")
     # pelan bilik air 1 diperbesar dengan label & pengudaraan
-    im, P, ppm = plan_img(-4.45, -1.05, 3.35, 5.75, 790)
+    im, P, ppm = plan_img(-4.45, -0.45, 3.35, 5.75, 790)
     pg.paste(im, (2628, 250))
     d2 = ImageDraw.Draw(pg)
     Q = lambda x, y: (P(x, y)[0] + 2628, P(x, y)[1] + 250)
-    for t, (x, y) in (("Besen", (-3.65, 5.05)), ("Tandas", (-2.75, 4.85)), ("Ruang\nmandi", (-1.75, 4.45)),
-                      ("Pintu", (-3.68, 3.85)), ("Perangkap", (-1.74, 3.95))):
+    for t, (x, y) in (("Besen", (-3.65, 5.05)), ("Tandas", (-2.75, 4.85)), ("Ruang\nmandi", (-1.45, 4.65)),
+                      ("Pintu + 3 anak\ntangga simen", (-3.68, 4.10)), ("Perangkap", (-1.50, 3.90))):
         label(d2, Q(x, y), t, size=24)
-    for (a, b) in (((-2.85, Y2 - 0.25), (-2.85, Y2 + 0.25)), ((-4.0, 4.6), (-4.55, 4.6)), ((-1.45, 4.6), (-1.0, 4.6))):
+    for (a, b) in (((-2.85, Y2 - 0.25), (-2.85, Y2 + 0.25)), ((-4.0, 4.6), (-4.55, 4.6)), ((-1.05, 4.9), (-0.55, 4.9))):
         arrow(d2, Q(*a), Q(*b), (40, 120, 200), 6, 24)
     d.text((2628, 250 + im.height + 10), "Pelan Bilik Air 1 (Bilik Air 2 cerminan)", font=F(26, True), fill=INK)
     wrap(d, (2628, 250 + im.height + 48), "Biru: bilah udara silang (belakang, sisi luar, sisi taman) + kipas ekzos siling. "
-         "Lantai jubin kasar turun 50 mm, perangkap di ruang mandi. Susun atur cadangan — perlu disahkan.", F(22), GREY, 790)
+         "Binaan simen atas tapak (+0.30), naik 3 anak tangga ke bilik urut (+0.76). Jubin kasar, perangkap di ruang mandi. "
+         "Susun atur cadangan — perlu disahkan.", F(22), GREY, 790)
     # palet kemasan
     y0 = 1060
     d.text((90, y0), "PALET KEMASAN (cadangan)", font=F(40, True), fill=INK)
@@ -369,7 +374,8 @@ def page3():
              "Kedudukan paip, pembetungan, tangki septik", "Pengudaraan bilik air: bilah + kipas ekzos",
              "Kemasan lantai basah: gred anti-gelincir", "Spesies kayu, rawatan anai-anai, kemasan",
              "Bahan skrin & langsir (kalis api?)", "Suhu warna & pemalap lampu, kedudukan suis",
-             "Bumbung penghubung: aras ±3.1 m vs lakaran ±2.9 m", "Akses OKU: tanjakan 1:12 (±9.2 m)"]
+             "Bumbung penghubung: aras ±3.1 m vs lakaran ±2.9 m", "Akses OKU: tanjakan 1:12 (±9.2 m)",
+             "Tempat mandi: saiz, saliran & sumber air", "Parkir: arah masuk kenderaan & jalan masuk tapak"]
     y = y0 + 80
     for it in items:
         d.rectangle([vx, y + 6, vx + 26, y + 32], outline=INK, width=3)

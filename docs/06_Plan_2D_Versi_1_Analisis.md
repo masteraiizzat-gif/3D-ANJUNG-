@@ -1,7 +1,7 @@
 # Analisis "Plan 2D Versi 1.pdf" (Drive, 04.12.2026)
 
 **Fail:** `reference/Plan 2D Versi 1.pdf`, imbasan CamScanner satu halaman. Halaman diimbas secara melintang. Pelan yang sudah dipusingkan: `reference/plan2d_v1_pelan_dipusing.png`. Tafsiran di atas model semasa: `reference/plan2d_v1_tafsiran_atas_model.png`.
-**Status:** Analisis sahaja. Model, video dan helaian **belum diubah** dan menunggu pengesahan.
+**Status:** Dilaksanakan dalam model induk, lukisan A–E, helaian dalaman dan pratonton walkthrough (lihat bahagian 6). Untuk dibincangkan semula.
 
 ## 1. Kandungan
 - **Pelan:** lukisan tangan berlabel PLAN, BILIK URUT 1/2, BILIK AIR 1/2, LOBI, PARKING 1, PARKING 2 dan TEMPAT MANDI. Tiada angka ukuran.
@@ -39,3 +39,14 @@ Anggaran ukuran diskala daripada lebar bangunan 8.59 m. **Semuanya anggaran, per
 4. **Grid di bawah bilik air** pada elevasi sisi: kekisi kayu, dinding blok berongga, atau penutup lain?
 5. Tanda kecil di dalam Bilik Urut 2: adakah ia bermaksud sesuatu?
 6. Ukuran keseluruhan masih tanpa unit. Adakah angka pelan lama (338 × 216, dibaca sebagai inci) masih terpakai?
+
+## 6. Jawapan pemilik dan pelaksanaan (04.12.2026)
+| # | Jawapan | Dilaksanakan dalam model |
+|---|---|---|
+| 1 | Tempat mandi: tempayan besar dan paip untuk mandi, di bawah bumbung kecil berasingan | Pondok 2.0 × 2.0 m: pelantar simen berjubin +0.15, 4 tiang kayu, bumbung pelana genting, tempayan besar + gayung, paip pili ke tempayan, pancuran, bangku kecil, penyangkut tuala, skrin buluh di sisi belakang & luar, lampu kecil. Laluan batu langkah dari kaki tangga belakang. |
+| 2 | Tangga belakang: betul (lobi → halaman → tempat mandi) | Bukaan 1.22 m di dinding belakang lobi; tangga kayu terbenam 5 aras naik turun ke takuk; pagar di sisi bukaan; susur tangan; bumbung pelantar kecil + talang ke tempayan air hujan. |
+| 3 | Parking ikut saiz kereta; kereta masuk terus ke kiri sebab bangunan di kiri | Petak 2.5 × 5.0 m di kiri (Parking 1) dan kanan (Parking 2), turapan konkrit, garis, hentian roda, jalan masuk kerikil lurus dari hadapan. Kereta contoh dalam pelan sebagai rujukan skala. **Tafsiran arah masuk perlu dibincangkan.** |
+| 4 | Bilik air dari simen; naik tangga sikit ke ruang urut | Bilik air atas tapak simen (lantai +0.30), dinding bata hingga ke tanah (tiada tiang di bawah), 3 anak tangga simen berbucu kayu dari bilik air naik ke ambang pintu bilik urut (+0.76), pemegang tangan. |
+| 5 | (Takuk lebih sempit) | Bilik air melebar ke dalam hingga ±0.74 m; papak simen rata di atas jalur yang melebar. |
+
+Kesan sampingan: tempat mandi dianjak ±0.9 m ke belakang daripada lakaran (elak cucur atap). Kamera lukisan diperbesar untuk memuatkan parkir dan tempat mandi. Satu syot walkthrough baharu (S04e, 00:44–00:48) ditambah, jadi segmen pelan dipendekkan dari 15 s kepada 11 s.

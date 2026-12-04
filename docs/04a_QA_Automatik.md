@@ -1,6 +1,6 @@
 # QA Automatik — fail .blend dibuka semula
 
-Fail: `blend/Anjung_Dangau_Terapi.blend` (11.3 MB), Blender 5.3.0
+Fail: `blend/Anjung_Dangau_Terapi.blend` (11.2 MB), Blender 5.3.0
 
 ## Unit & scene
 - ✅ Unit metrik, skala 1.0 (meter)
@@ -32,10 +32,10 @@ Fail: `blend/Anjung_Dangau_Terapi.blend` (11.3 MB), Blender 5.3.0
 | `CAM_A_Luar_34_Hadapan` | PERSP | 28 mm | (1920, 1280) |
 | `CAM_B1_Dalam_Lobi` | PERSP | 16 mm | (1600, 1200) |
 | `CAM_B2_Dalam_Bilik_Urut_1` | PERSP | 14 mm | (1600, 1200) |
-| `CAM_C_Aksonometri_Potongan` | ORTHO | orto 12.8 m | (2400, 1800) |
-| `CAM_D1_Pelan_Lantai` | ORTHO | orto 13.2 m | (2400, 1800) |
-| `CAM_D2_Elevasi_Hadapan` | ORTHO | orto 12.6 m | (2400, 1200) |
-| `CAM_D3_Elevasi_Sisi` | ORTHO | orto 10.4 m | (2400, 1200) |
+| `CAM_C_Aksonometri_Potongan` | ORTHO | orto 16.5 m | (2400, 1800) |
+| `CAM_D1_Pelan_Lantai` | ORTHO | orto 16.2 m | (2400, 1800) |
+| `CAM_D2_Elevasi_Hadapan` | ORTHO | orto 16.4 m | (2400, 1200) |
+| `CAM_D3_Elevasi_Sisi` | ORTHO | orto 12.8 m | (2400, 1200) |
 | `CAM_D4_Keratan_A_A` | ORTHO | orto 10.4 m | (2400, 1200) |
 - ✅ Semua 8 kamera wujud dan bernama jelas
 - ✅ Pelan, elevasi, keratan & aksonometri = ortografik
@@ -45,18 +45,19 @@ Fail: `blend/Anjung_Dangau_Terapi.blend` (11.3 MB), Blender 5.3.0
 - `COL_01_Blockout` — 29 objek
 - `COL_10_Struktur_Tiang_Rasuk` — 4 objek
 - `COL_11_Lantai` — 7 objek
-- `COL_20_Dinding` — 27 objek
-- `COL_21_Bukaan_Tingkap_Bilah_Kerawang` — 70 objek
-- `COL_22_Pintu` — 16 objek
-- `COL_30_Bumbung` — 56 objek
+- `COL_20_Dinding` — 29 objek
+- `COL_21_Bukaan_Tingkap_Bilah_Kerawang` — 68 objek
+- `COL_22_Pintu` — 17 objek
+- `COL_30_Bumbung` — 63 objek
 - `COL_31_Papan_Tanda` — 15 objek
-- `COL_32_Tangga_Pagar` — 13 objek
+- `COL_32_Tangga_Pagar` — 24 objek
+- `COL_33_Tempat_Mandi` — 29 objek
 - `COL_40_Perabot_Lobi` — 40 objek
 - `COL_41_Perabot_Bilik_Urut` — 132 objek
-- `COL_42_Kelengkapan_Bilik_Air` — 46 objek
-- `COL_50_Landskap` — 243 objek
+- `COL_42_Kelengkapan_Bilik_Air` — 60 objek
+- `COL_50_Landskap` — 259 objek
 - `COL_70_Lampu_Dalaman` — 19 objek
-- `COL_71_Lampu_Luar_Senja` — 19 objek
+- `COL_71_Lampu_Luar_Senja` — 22 objek
 - `COL_72_Matahari_Siang` — 1 objek
 - `COL_80_Kamera` — 8 objek
 - `COL_90_Label_Ruang` — 5 objek
@@ -78,6 +79,6 @@ Fail: `blend/Anjung_Dangau_Terapi.blend` (11.3 MB), Blender 5.3.0
 - ✅ Label 5 ruang (Lobi, Bilik Urut 1/2, Bilik Air 1/2) dalam COL_90_Label_Ruang
 - ✅ Tangga tengah + tapak batu
 - ✅ Semua nod tekstur imej merujuk imej yang dipakej
-- Jumlah objek: 753, poligon mesh: 104,532, bahan: 63
+- Jumlah objek: 834, poligon mesh: 105,620, bahan: 68
 
 **Keputusan automatik: LULUS**

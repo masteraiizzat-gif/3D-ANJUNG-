@@ -85,8 +85,8 @@ Lihat `docs/02_Ukuran_dan_Andaian.md` untuk jadual penuh. Ringkasan:
 1. **Bumbung penghubung lobi** *(cadangan)*: Bumbung landai (≈2.5°) di antara dua sayap, pada aras atas dinding, menyorok di bawah cucur dalam bumbung pelana. Air hujan mengalir ke belakang, ke talang dan paip turun di taman belakang.
 2. **Tangga tengah terbenam** *(tafsiran plan)*: Plan menunjukkan anak tangga di dalam garisan hadapan lobi. Jadi tangga dimodelkan terbenam ke dalam lantai lobi dan dikelilingi pagar bertiang bola.
 3. **Pintu**: Lobi → setiap bilik urut melalui dinding sisi lobi, di bahagian **belakang** (jauh dari tangga). Bilik urut → bilik air melalui dinding belakang, di bucu luar.
-4. **Bilik air**: Dinding bata (zon basah). Lantai jubin kasar, 50 mm lebih rendah daripada bilik urut, dengan perangkap lantai. Siling rata dan blok roster untuk pengudaraan.
-5. **Taman belakang** di takuk antara dua bilik air, dilihat dari tingkap belakang lobi.
+4. **Bilik air** *(dikemas kini ikut Plan 2D Versi 1)*: binaan simen/bata atas tapak, lantai jubin kasar +0.30, naik 3 anak tangga ke bilik urut, dengan perangkap lantai. Siling rata dan blok roster untuk pengudaraan.
+5. **Taman belakang** di takuk antara dua bilik air. Dalam Plan 2D Versi 1 ia dicapai melalui tangga belakang lobi, dan terus ke Tempat Mandi.
 6. **Akses tanpa anak tangga** *(pilihan)*: Tanjakan 1:12 memerlukan ±9.2 m panjang untuk aras 0.76 m. Ia ditunjukkan sebagai pilihan bergaris putus pada pelan tapak dan bergantung pada ukuran tapak.
 
 ## 5. Kamera dan senarai hasil

@@ -5,7 +5,9 @@ E = aras mata dalam bangunan (lantai +0.762 + 1.55 m).
 """
 ZF = 0.762
 E = ZF + 1.55
-ZBA = ZF - 0.05
+ZBA = 0.30          # bilik air atas tapak simen (Plan 2D Versi 1)
+XN, YB0, YN = 0.74, 3.29, 4.37
+TMX, TMY = 5.45, 7.25
 Y1, Y2 = 3.6576, 5.4864
 FPS = 25
 TOTAL = 2000
@@ -28,10 +30,13 @@ A = {
     "pintu_ba1": (-3.68, 3.66, ZF + 1.95), "pintu_ba2": (3.68, 3.66, ZF + 1.95),
     "besen_ba1": (-3.65, Y2 - 0.42, ZBA + 1.10), "besen_ba2": (3.65, Y2 - 0.42, ZBA + 1.10),
     "tandas_ba1": (-2.75, Y2 - 0.55, ZBA + 0.55), "tandas_ba2": (2.75, Y2 - 0.55, ZBA + 0.55),
-    "mandi_ba1": (-2.0, 5.05, ZBA + 1.20), "mandi_ba2": (2.0, 5.05, ZBA + 1.20),
+    "mandi_ba1": (-1.45, 4.95, ZBA + 1.20), "mandi_ba2": (1.45, 4.95, ZBA + 1.20),
     "udara_ba1": (-2.85, Y2, ZF + 2.05), "udara_ba2": (2.85, Y2, ZF + 2.05),
-    "lantai_ba2": (2.3, 4.45, ZBA + 0.01), "papan_mandi_ba2": (1.74, 4.75, ZBA + 0.03),
-    "perangkap_ba2": (1.74, 3.96, ZBA + 0.01),
+    "lantai_ba2": (2.3, 4.55, ZBA + 0.01), "papan_mandi_ba2": (1.49, 4.75, ZBA + 0.03),
+    "perangkap_ba2": (1.50, 3.96, ZBA + 0.01),
+    "tangga_ba1": (-3.68, 3.95, 0.62), "tangga_ba2": (3.68, 3.95, 0.62),
+    "tangga_belakang": (0.0, 3.95, 0.50), "tempat_mandi": (TMX - 0.42, TMY + 0.38, 0.95),
+    "tm_bumbung": (TMX + 0.4, TMY - 1.2, 2.55), "tm_paip": (TMX - 0.42, TMY + 0.95, 1.20),
     "kasau_bu1": (-2.76, 2.0, 3.70), "anyaman_bu1": (-3.35, 2.6, 3.62), "loket_bu1": (-2.76, 1.30, 3.45),
 }
 
@@ -97,8 +102,8 @@ SHOTS = [
          keys=[(706, (-3.70, 3.20, E), (-2.5, 5.0, 1.10)), (775, (-3.68, 3.60, E), (-2.4, 5.0, 1.05))],
          cap=[(706, 775, "BILIK AIR 1", "Susun atur cadangan — perlu disahkan",
                [("Besen", "besen_ba1"), ("Tandas", "tandas_ba1"), ("Ruang mandi + skrin kaca", "mandi_ba1"),
-                ("Bilah pengudaraan", "udara_ba1")])],
-         desc="Dari bukaan pintu Bilik Air 1: besen di hadapan, tandas & ruang mandi; lantai turun 50 mm."),
+                ("3 anak tangga simen (naik ke bilik urut)", "tangga_ba1"), ("Bilah pengudaraan", "udara_ba1")])],
+         desc="Dari bukaan pintu Bilik Air 1: bilik air binaan simen atas tapak (+0.30), 3 anak tangga; besen, tandas & ruang mandi."),
     dict(id="S04a", seg="LOBI", title="Orientasi pintu di lobi", f0=776, f1=840, scene="ADT_Siang", lens=20, step=2,
          exp=[(776, 1.95)], wb=5400, minimap=True,
          keys=[(776, (-0.95, 2.30, E), (1.4, 2.75, 2.15)), (840, (-0.90, 2.40, E), (1.4, 3.20, 2.15))], shift=-0.12,
@@ -120,14 +125,23 @@ SHOTS = [
          desc="Syot luas Bilik Urut 2: katil, troli, rak tuala & kemasan."),
     dict(id="S04d", seg="BILIK AIR 2", title="Laluan ke Bilik Air 2", f0=1021, f1=1100, scene="ADT_Siang", lens=20, step=2,
          exp=[(1021, 1.70)], wb=5000, minimap=True,
-         keys=[(1021, (3.70, 3.20, E), (2.5, 5.0, 1.10)), (1100, (3.68, 3.60, E), (2.4, 5.0, 1.05))],
+         keys=[(1021, (3.70, 3.20, E), (2.6, 5.0, 0.95)), (1100, (3.68, 3.55, E), (2.95, 4.75, 0.42))],
          cap=[(1021, 1100, "BILIK AIR 2", "Akses dalaman dari Bilik Urut 2 — cadangan konsep",
-               [("Besen", "besen_ba2"), ("Tandas", "tandas_ba2"), ("Ruang mandi", "mandi_ba2")])],
+               [("Besen", "besen_ba2"), ("Tandas", "tandas_ba2"), ("Ruang mandi", "mandi_ba2"),
+                ("3 anak tangga simen", "tangga_ba2")])],
          desc="Dari zon masuk Bilik Urut 2 ke bukaan Bilik Air 2."),
-    dict(id="S05a", seg="PELAN 3D", title="Aksonometri — bumbung disembunyikan", f0=1101, f1=1280, scene="still", step=0,
+    dict(id="S04e", seg="LALUAN BELAKANG", title="Tangga belakang ke Tempat Mandi", f0=1101, f1=1200, scene="ADT_Siang",
+         lens=20, step=2, exp=[(1101, 1.60), (1165, 0.35), (1200, 0.25)], wb=5400, minimap=True, bg=True,
+         keys=[(1101, (0.0, 2.45, 2.12), (0.0, 6.0, 1.30)), (1150, (0.0, 3.95, 1.75), (0.5, 6.8, 1.15)),
+               (1200, (0.30, 6.05, 1.60), (5.2, 7.5, 1.05))],
+         cap=[(1101, 1200, "LALUAN BELAKANG — ke Tempat Mandi", "Plan 2D Versi 1: tangga belakang lobi & pondok mandi berasingan",
+               [("Tangga belakang lobi (5 aras naik)", "tangga_belakang"), ("Tempayan besar + gayung", "tempat_mandi"),
+                ("Paip pili & pancuran", "tm_paip"), ("Bumbung kecil berasingan", "tm_bumbung")])],
+         desc="Dari lobi menuruni tangga belakang ke takuk & halaman belakang, menuju pondok tempat mandi (tempayan & paip)."),
+    dict(id="S05a", seg="PELAN 3D", title="Aksonometri — bumbung disembunyikan", f0=1201, f1=1330, scene="still", step=0,
          minimap=False, cap=[], desc="Aksonometri berbumbung → bumbung disembunyikan; label lima ruang muncul satu-satu."),
-    dict(id="S05b", seg="PELAN", title="Pelan atas & laluan pelanggan", f0=1281, f1=1475, scene="still", step=0,
-         minimap=False, cap=[], desc="Pelan atas; anak panah tangga → lobi → bilik urut → bilik air; ditahan untuk dibaca."),
+    dict(id="S05b", seg="PELAN", title="Pelan atas & laluan pelanggan", f0=1331, f1=1475, scene="still", step=0,
+         minimap=False, cap=[], desc="Pelan atas; anak panah tangga → lobi → bilik urut → bilik air, dan lobi → tempat mandi; ditahan untuk dibaca."),
     dict(id="S06a", seg="KEMASAN", title="Kasau & anyaman buluh", f0=1476, f1=1550, scene="ADT_Siang", lens=24, step=2,
          exp=[(1476, 1.95)], wb=5000, minimap=True,
          keys=[(1476, (-2.30, 1.30, 2.00), (-2.76, 2.20, 3.95)), (1550, (-2.40, 1.25, 2.00), (-3.20, 2.90, 3.60))],

@@ -240,7 +240,7 @@ def tree(name, base, h, crown, c, n_leaves=2600):
 
 def landscape(c):
     box("SM_Landskap_Tanah_Rumput", -40, 40, -30, 50, -0.10, 0.0, M["rumput"], c)
-    box("SM_Landskap_Kerikil_Bawah_Rumah", -XW - 0.95, XW + 0.95, -0.95, Y2 + 0.60, 0.0, 0.018, M["kerikil"], c)
+    box("SM_Landskap_Kerikil_Bawah_Rumah", -XW - 0.45, XW + 0.45, -0.95, Y2 + 0.60, 0.0, 0.018, M["kerikil"], c)
     box("SM_Landskap_Batu_Hentian_Tangga", -0.95, 0.95, -1.40, -0.62, 0.0, 0.05, M["batu_laluan"], c)
     # laluan masuk: batu langkah dari pintu pagar ke tangga
     for i in range(12):
@@ -252,45 +252,44 @@ def landscape(c):
     pand = mesh_pandan("ME_Pandan_Hiasan")
     broad = mesh_broadleaf("ME_Keladi_Hiasan")
     for s in (-1, 1):
-        box(f"SM_Landskap_Batas_Tanah_{'Kiri' if s < 0 else 'Kanan'}", *sorted((s * 1.55, s * (XW + 0.85))), -1.75, -0.95,
+        box(f"SM_Landskap_Batas_Tanah_{'Kiri' if s < 0 else 'Kanan'}", *sorted((s * 1.55, s * (XW + 0.30))), -1.75, -0.95,
             0.0, 0.06, M["tanah"], c)
-        for i in range(7):
+        for i in range(6):
             x = s * (1.75 + i * 0.47) + R.uniform(-0.08, 0.08)
             place(fern, f"SM_Landskap_Paku_Pakis_{s:+d}_{i}", (x, -1.35 + R.uniform(-0.15, 0.15), 0.05), c,
                   R.random() * 6.28, 0.75 + R.random() * 0.25)
         for x in (s * 1.95, s * 4.40):
             place(pand, f"SM_Landskap_Pandan_{s:+d}_{x:.1f}", (x, -1.05, 0.05), c, R.random() * 6.28, 0.9)
-        place(broad, f"SM_Landskap_Keladi_Bucu_{s:+d}", (s * (XW + 0.55), -0.65, 0.0), c, R.random() * 6.28, 1.2)
+        place(broad, f"SM_Landskap_Keladi_Bucu_{s:+d}", (s * (XW + 0.05), -0.62, 0.0), c, R.random() * 6.28, 1.0)
         # pasu batu besar mengapit tangga (rujukan foto rumah kayu)
         lathe(f"SM_Landskap_Pasu_Batu_Tangga_{s:+d}", [(0.16, 0), (0.30, 0.25), (0.32, 0.45), (0.26, 0.62), (0.28, 0.66),
                                                      (0.24, 0.66)], (s * 1.45, -0.95, 0.0), M["pasu"], c, seg=28)
         place(pand, f"SM_Landskap_Pandan_Pasu_{s:+d}", (s * 1.45, -0.95, 0.55), c, R.random() * 6.28, 0.75)
-        # tanaman sisi bangunan
-        for i in range(5):
-            y = 0.3 + i * 1.15
-            place(fern if i % 2 else broad, f"SM_Landskap_Sisi_{s:+d}_{i}", (s * (XW + 1.25), y, 0.0), c,
-                  R.random() * 6.28, 0.9 + R.random() * 0.3)
-    # taman belakang (takuk antara dua bilik air)
-    box("SM_Taman_Belakang_Tanah", -XL + TB / 2, XL - TB / 2, Y1 + 0.05, Y2 + 0.5, 0.0, 0.03, M["tanah"], c)
-    for i, (x, y) in enumerate(((-0.70, 4.45), (0.75, 4.95), (-0.20, 5.25), (0.10, 4.60))):
-        place(fern, f"SM_Taman_Belakang_Paku_Pakis_{i}", (x, y, 0.03), c, R.random() * 6.28, 0.9)
-    bamboo("SM_Taman_Belakang_Buluh", (-0.55, 5.35), c, n=9)
-    pg = MultiBox()
-    for i in range(int(2 * XL / 0.07)):
-        x = -XL + 0.04 + i * 0.07
-        pg.add(x - 0.03, x + 0.03, Y2 + 0.66, Y2 + 0.72, 0.0, 1.85 + 0.05 * math.sin(i))
-    for z in (0.35, 1.45):
-        pg.add(-XL, XL, Y2 + 0.62, Y2 + 0.66, z, z + 0.05)
-    pg.build("SM_Taman_Belakang_Pagar_Buluh_Privasi", M["buluh"], c)
-    lathe("SM_Taman_Belakang_Tempayan_Air_Hujan", [(0.14, 0), (0.30, 0.22), (0.30, 0.42), (0.20, 0.58), (0.22, 0.62),
-                                                    (0.19, 0.62)], (0.58, 4.03, 0.03), M["tempayan"], c, seg=28)
-    lathe("SM_Taman_Belakang_Tempayan_Air", [(0.0, 0), (0.19, 0)], (0.58, 4.03, 0.62), M["air"], c, seg=20)
-    for i in range(14):
-        x, y = R.uniform(-0.9, 0.9), R.uniform(Y1 + 0.2, Y2 + 0.4)
-        r = R.uniform(0.05, 0.12)
+        # tanaman sisi: jalur sempit antara dinding & petak parkir, dan di belakang petak
+        for i in range(4):
+            y = 0.5 + i * 0.95
+            place(fern, f"SM_Landskap_Sisi_{s:+d}_{i}", (s * (XW + 0.32), y, 0.0), c, R.random() * 6.28, 0.55)
+        place(broad, f"SM_Landskap_Sisi_{s:+d}_Belakang", (s * (XW + 1.2), Y1 + 0.9, 0.0), c, R.random() * 6.28, 1.0)
+    # taman belakang (takuk antara dua bilik air — lebih sempit dalam Plan 2D Versi 1)
+    box("SM_Taman_Belakang_Tanah", -XN + TB / 2, XN - TB / 2, YN + 0.45, Y2 + 0.5, 0.0, 0.03, M["tanah"], c)
+    for i, (x, y, sc) in enumerate(((-0.42, 5.05, 0.55), (0.48, 5.35, 0.5), (-0.95, 6.15, 0.8), (1.25, 6.05, 0.7))):
+        place(fern, f"SM_Taman_Belakang_Paku_Pakis_{i}", (x, y, 0.03), c, R.random() * 6.28, sc)
+    bamboo("SM_Taman_Belakang_Buluh", (-1.5, 6.5), c, n=9)
+    lathe("SM_Taman_Belakang_Tempayan_Air_Hujan", [(0.12, 0), (0.24, 0.18), (0.24, 0.36), (0.16, 0.50), (0.18, 0.53),
+                                                    (0.15, 0.53)], (-0.43, YN + 0.68, 0.03), M["tempayan"], c, seg=28)
+    lathe("SM_Taman_Belakang_Tempayan_Air", [(0.0, 0), (0.15, 0)], (-0.43, YN + 0.68, 0.53), M["air"], c, seg=20)
+    for i in range(8):
+        x, y = R.choice((R.uniform(-0.62, -0.25), R.uniform(0.40, 0.62))), R.uniform(YN + 0.5, Y2 + 0.3)
+        r = R.uniform(0.05, 0.11)
         ob = lathe(f"SM_Taman_Belakang_Batu_Sungai_{i}", [(0, 0), (r, r * 0.3), (r * 0.8, r * 0.7), (0, r * 0.8)],
                    (x, y, 0.02), M["batu_sungai"], c, seg=12)
         ob.scale = (1.0, 0.7 + R.random() * 0.5, 1.0)
+    # laluan batu langkah: kaki tangga belakang -> takuk -> halaman belakang -> tempat mandi
+    pts = [(0.10, YN + 0.75), (0.14, YN + 1.25), (0.25, Y2 + 0.35), (0.80, Y2 + 0.90), (1.55, Y2 + 1.30),
+           (2.40, Y2 + 1.55), (3.25, Y2 + 1.70), (4.05, Y2 + 1.78)]
+    for i, (x, y) in enumerate(pts):
+        box(f"SM_Landskap_Laluan_Belakang_Batu_{i + 1:02d}", x - 0.22, x + 0.22, y - 0.20, y + 0.20, 0.0, 0.04,
+            M["batu_laluan"], c)
     # kelapa & pokok latar
     palm("SM_Landskap_Kelapa_1", (-7.2, 5.8), 8.5, 1.4, c)
     palm("SM_Landskap_Kelapa_2", (-11.5, 4.5), 7.6, 1.1, c)

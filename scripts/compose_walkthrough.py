@@ -87,13 +87,13 @@ _MINI = {}
 def minimap(size_h):
     if size_h in _MINI:
         return _MINI[size_h]
-    im, ext = plan_crop(-4.9, 4.9, -0.9, 6.1)
+    im, ext = plan_crop(-7.7, 7.7, -1.6, 8.6)
     s = size_h / im.height
     im = im.resize((int(im.width * s), size_h), Image.LANCZOS)
     d = ImageDraw.Draw(im)
     f = ImageFont.truetype(FB, max(9, int(10 * K)))
     for t, (x, y) in (("BU1", (-2.76, 1.7)), ("BU2", (2.76, 1.7)), ("LOBI", (0, 2.2)), ("BA1", (-2.76, 4.6)),
-                      ("BA2", (2.76, 4.6))):
+                      ("BA2", (2.76, 4.6)), ("MANDI", (5.45, 7.25))):
         px = (x - ext[0]) / (ext[1] - ext[0]) * im.width
         py = (ext[3] - y) / (ext[3] - ext[2]) * im.height
         tw = d.textlength(t, font=f)
@@ -107,7 +107,11 @@ def where(cam):
     x, y = cam[0], cam[1]
     if abs(y - Y1) < 0.35 and 3.2 < abs(x) < 4.1:
         return f"Bukaan Bilik Air {1 if x < 0 else 2}"
-    if y >= Y1 and abs(x) > XL:
+    if 3.29 <= y <= 4.6 and abs(x) < 0.74:
+        return "Tangga belakang"
+    if (y > 4.6 and abs(x) < 0.74) or y > Y2:
+        return "Halaman belakang"
+    if y >= Y1 and abs(x) > 0.74:
         return f"Bilik Air {1 if x < 0 else 2}"
     if 0 <= y < Y1 and abs(x) > XL:
         return f"Bilik Urut {1 if x < 0 else 2}"
@@ -280,10 +284,11 @@ def seg_axo(f, s):
         pc = os.path.join(ROOT, "renders", "_mentah", "C_Aksonometri_Potongan_Bumbung.png")
         _ST["axo"] = load_rgba_white(pc)
         _ST["axo_m"] = json.load(open(pc.replace(".png", ".json")))
-    z = 1.0 + 0.10 * smooth((f - 1101) / 180)
+    A0, A1 = s["f0"], s["f1"]
+    z = 1.0 + 0.10 * smooth((f - A0) / (A1 - A0))
     a, tr = fit(_ST["axo_roof"], z, 0.5, 0.48)
     b, _ = fit(_ST["axo"], z, 0.5, 0.48)
-    t = smooth((f - 1141) / 20)
+    t = smooth((f - A0 - 30) / 20)
     img = Image.blend(a, b, t) if t > 0 else a
     rooms = [("lbl_Lobi", "LOBI"), ("lbl_BU1", "BILIK URUT 1"), ("lbl_BU2", "BILIK URUT 2"), ("lbl_BA1", "BILIK AIR 1"),
              ("lbl_BA2", "BILIK AIR 2")]
@@ -292,34 +297,35 @@ def seg_axo(f, s):
     al = []
     sc, ox, oy = tr
     for i, (k, txt) in enumerate(rooms):
-        aa = smooth((f - 1165 - 14 * i) / 8)
+        aa = smooth((f - A0 - 55 - 12 * i) / 8)
         al.append(aa)
         if aa > 0.05:
             px, py = _ST["axo_m"]["pts"][k][:2]
             label_box(d, ox + px * sc, oy + py * sc - 18 * K, f"{i + 1}  {txt}", size=17)
-    if f >= 1261:  # resapan ke pelan
-        p = seg_plan(1281, s, base_only=True)
-        img = Image.blend(img, p, smooth((f - 1261) / 19))
+    if f >= A1 - 17:  # resapan ke pelan
+        p = seg_plan(A1 + 1, s, base_only=True)
+        img = Image.blend(img, p, smooth((f - (A1 - 17)) / 17))
     canvas = Image.new("RGB", (W, H), BAR)
     canvas.paste(img, (0, 0))
-    title = "PELAN 3D — aksonometri" if f < 1161 else "PELAN 3D — bumbung disembunyikan sementara"
+    title = "PELAN 3D — aksonometri" if f < A0 + 40 else "PELAN 3D — bumbung disembunyikan sementara"
     draw_bar(canvas, f, s, title, "Lima ruang mengikut PDF: lobi & tangga di tengah, bilik air di belakang bilik urut",
              items, al)
     return canvas
 
 
-PATHS = [  # laluan pelanggan (dunia) — sama seperti pelan D1
-    (1290, 1318, [(0.0, -2.4), (0.0, 0.2), (0.0, 1.2)]),
-    (1318, 1346, [(0.0, 1.2), (-0.45, 2.6), (-0.95, 3.14), (-1.6, 3.18), (-3.0, 3.18), (-3.95, 3.0), (-3.95, 2.3), (-3.4, 1.8)]),
-    (1346, 1362, [(-3.95, 3.18), (-3.68, 3.9), (-3.68, 4.35)]),
-    (1362, 1390, [(0.0, 1.2), (0.45, 2.6), (0.95, 3.14), (1.6, 3.18), (3.0, 3.18), (3.95, 3.0), (3.95, 2.3), (3.4, 1.8)]),
-    (1390, 1406, [(3.95, 3.18), (3.68, 3.9), (3.68, 4.35)]),
+PATHS = [  # laluan pelanggan (dunia) — sama seperti pelan D1 (S05b bermula 1331)
+    (1337, 1357, [(0.0, -2.4), (0.0, 0.2), (0.0, 1.2)]),
+    (1357, 1377, [(0.0, 1.2), (-0.45, 2.6), (-0.95, 3.14), (-1.6, 3.18), (-3.0, 3.18), (-3.95, 3.0), (-3.95, 2.3), (-3.4, 1.8)]),
+    (1377, 1389, [(-3.95, 3.18), (-3.68, 3.9), (-3.68, 4.35)]),
+    (1389, 1409, [(0.0, 1.2), (0.45, 2.6), (0.95, 3.14), (1.6, 3.18), (3.0, 3.18), (3.95, 3.0), (3.95, 2.3), (3.4, 1.8)]),
+    (1409, 1421, [(3.95, 3.18), (3.68, 3.9), (3.68, 4.35)]),
+    (1421, 1443, [(0.0, 1.2), (0.0, 2.6), (0.0, 3.3), (0.0, 4.6), (0.15, 5.9), (0.9, 6.4), (2.4, 7.0), (4.4, 7.05)]),
 ]
 
 
 def seg_plan(f, s, base_only=False):
     if "plan" not in _ST:
-        im, ext = plan_crop(-5.3, 5.3, -2.7, 6.5)
+        im, ext = plan_crop(-7.8, 7.8, -2.2, 8.6)
         _ST["plan"], _ST["plan_ext"] = im, ext
     im, ext = _ST["plan"], _ST["plan_ext"]
     img, (sc, ox, oy) = fit(im, 1.0)
@@ -328,7 +334,8 @@ def seg_plan(f, s, base_only=False):
     def P(x, y):
         return (ox + (x - ext[0]) / (ext[1] - ext[0]) * im.width * sc, oy + (ext[3] - y) / (ext[3] - ext[2]) * im.height * sc)
     for t, (x, y) in (("LOBI", (0, 3.30)), ("BILIK URUT 1", (-2.76, 2.25)), ("BILIK URUT 2", (2.76, 2.25)),
-                      ("BILIK AIR 1", (-2.3, 4.85)), ("BILIK AIR 2", (2.3, 4.85))):
+                      ("BILIK AIR 1", (-2.3, 4.85)), ("BILIK AIR 2", (2.3, 4.85)), ("TEMPAT MANDI", (5.45, 5.95)),
+                      ("PARKING 1", (-6.14, 1.9)), ("PARKING 2", (6.14, 1.9))):
         label_box(d, *P(x, y), t, size=16)
     d.text((14 * K, 10 * K), "PELAN LANTAI — Konsep reka bentuk awal", font=F(16, True), fill=(150, 62, 36))
     d.text((14 * K, 32 * K), "Ukuran: anggaran konsep — perlu disahkan", font=F(12), fill=(110, 110, 110))
@@ -360,8 +367,9 @@ def seg_plan(f, s, base_only=False):
                        (x2 + L * math.cos(ang - 2.5), y2 + L * math.sin(ang - 2.5))], fill=(0, 140, 140))
     canvas = Image.new("RGB", (W, H), BAR)
     canvas.paste(img, (0, 0))
-    steps = [("Tangga → Lobi", 1290), ("Lobi → Bilik Urut 1 (kiri)", 1318), ("Bilik Urut 1 → Bilik Air 1", 1346),
-             ("Lobi → Bilik Urut 2 (kanan)", 1362), ("Bilik Urut 2 → Bilik Air 2", 1390)]
+    steps = [("Tangga → Lobi", 1337), ("Lobi → Bilik Urut 1 (kiri)", 1357), ("Bilik Urut 1 → Bilik Air 1", 1377),
+             ("Lobi → Bilik Urut 2 (kanan)", 1389), ("Bilik Urut 2 → Bilik Air 2", 1409),
+             ("Lobi → tangga belakang → Tempat Mandi", 1421)]
     al = [smooth((f - fa) / 8) for _, fa in steps]
     draw_bar(canvas, f, s, "PELAN ATAS — laluan pelanggan", "Anak panah: laluan cadangan dari tangga ke setiap sayap",
              [(t, None) for t, _ in steps], al)
@@ -442,7 +450,7 @@ def storyboard():
     panels = []
     for s in SHOTS:
         if s["scene"] == "still":
-            f = {"S05a": 1230, "S05b": 1440, "S07": 1990}[s["id"]]
+            f = {"S05a": 1312, "S05b": 1460, "S07": 1990}[s["id"]]
             im = frame(f, {})
         else:
             p = os.path.join(sbraw, f"{s['id']}.png")

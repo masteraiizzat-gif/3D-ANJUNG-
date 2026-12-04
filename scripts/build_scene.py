@@ -20,6 +20,7 @@ import adt_envelope as env
 import adt_interior as itr
 import adt_landscape as land
 import adt_lighting as lit
+import adt_site as site
 import build_blockout as bo
 
 FONT = "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"
@@ -45,7 +46,7 @@ def main():
     C = {k: coll(k, top) for k in (
         "COL_00_Rujukan_PDF", "COL_01_Blockout", "COL_10_Struktur_Tiang_Rasuk", "COL_11_Lantai", "COL_20_Dinding",
         "COL_21_Bukaan_Tingkap_Bilah_Kerawang", "COL_22_Pintu", "COL_30_Bumbung", "COL_31_Papan_Tanda",
-        "COL_32_Tangga_Pagar", "COL_40_Perabot_Lobi", "COL_41_Perabot_Bilik_Urut", "COL_42_Kelengkapan_Bilik_Air",
+        "COL_32_Tangga_Pagar", "COL_33_Tempat_Mandi", "COL_40_Perabot_Lobi", "COL_41_Perabot_Bilik_Urut", "COL_42_Kelengkapan_Bilik_Air",
         "COL_50_Landskap", "COL_70_Lampu_Dalaman", "COL_71_Lampu_Luar_Senja", "COL_72_Matahari_Siang",
         "COL_80_Kamera", "COL_90_Label_Ruang")}
     # rujukan + blockout (disimpan, disembunyikan) supaya perbandingan boleh dibuat dalam fail yang sama
@@ -61,8 +62,12 @@ def main():
     env.link_roof(C["COL_30_Bumbung"])
     env.signboard(C["COL_31_Papan_Tanda"], font)
     env.stair(C["COL_32_Tangga_Pagar"])
+    env.back_stair(C["COL_32_Tangga_Pagar"])
+    env.back_roofs(C["COL_30_Bumbung"])
+    site.tempat_mandi(C["COL_33_Tempat_Mandi"])
     itr.interiors(C["COL_40_Perabot_Lobi"], C["COL_41_Perabot_Bilik_Urut"], C["COL_42_Kelengkapan_Bilik_Air"])
     land.landscape(C["COL_50_Landskap"])
+    site.parking(C["COL_50_Landskap"])
     lit.lights(C["COL_72_Matahari_Siang"], C["COL_70_Lampu_Dalaman"], C["COL_71_Lampu_Luar_Senja"])
     make_cameras(C["COL_80_Kamera"])
     labels(C["COL_90_Label_Ruang"], font_l)

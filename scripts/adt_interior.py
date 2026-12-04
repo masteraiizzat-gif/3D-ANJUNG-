@@ -315,7 +315,7 @@ def massage_room(n, s, c):
 def bathroom(n, s, c):
     pfx = f"SM_Kelengkapan_BA{n}"
     iy0, iy1 = Y1 + TB / 2, Y2 - TB / 2
-    xo_i, xi_i = s * (XW - TB / 2), s * (XL + TB / 2)
+    xo_i, xi_i = s * (XW - TB / 2), s * (XN + TB / 2)
     # tandas (WC) menghadap hadapan di dinding belakang
     wx = s * 2.75
     lathe(pfx + "_Tandas_Pedestal", [(0.12, 0), (0.11, 0.25), (0.17, 0.40), (0.0, 0.40)], (wx, iy1 - 0.42, ZBA), M["seramik"], c, seg=24)
@@ -342,25 +342,36 @@ def bathroom(n, s, c):
     box(pfx + "_Mandi_Skrin_Kaca", gx - 0.005, gx + 0.005, iy0 + 0.05, iy0 + 1.05, ZBA + 0.02, ZBA + 2.00, M["kaca"], c)
     box(pfx + "_Mandi_Skrin_Profil", gx - 0.012, gx + 0.012, iy0 + 0.04, iy0 + 0.07, ZBA, ZBA + 2.02, M["krom"], c)
     shx = xi_i + s * (-0.0)
-    hx = s * 1.65
+    hx = s * 1.45
     cyl(pfx + "_Mandi_Kepala_Pancuran", (hx, iy0 + 0.95, ZBA + 2.15), 0.12, 0.015, M["krom"], c, seg=28)
     box(pfx + "_Mandi_Lengan_Pancuran", *sorted((hx, xi_i + s * 0.02)), iy0 + 0.94, iy0 + 0.96, ZBA + 2.16, ZBA + 2.18, M["krom"], c)
     box(pfx + "_Mandi_Pengadun", *sorted((xi_i + s * 0.02, xi_i + s * 0.07)), iy0 + 0.90, iy0 + 1.00, ZBA + 1.05, ZBA + 1.15, M["krom"], c)
     dk = MultiBox()
-    dx0, dx1 = sorted((s * 1.36, s * 2.12))
+    dx0, dx1 = sorted((s * 0.86, s * 2.12))
     for k in range(9):
         yy = iy0 + 0.35 + k * 0.10
         dk.add(dx0, dx1, yy, yy + 0.07, ZBA + 0.005, ZBA + 0.03)
     dk.build(pfx + "_Mandi_Papan_Kayu_Berjalur", M["kayu_perabot"], c)
-    box(pfx + "_Mandi_Perangkap_Lantai", s * 1.74 - 0.06, s * 1.74 + 0.06, iy0 + 0.18, iy0 + 0.30, ZBA, ZBA + 0.004, M["krom"], c)
+    box(pfx + "_Mandi_Perangkap_Lantai", s * 1.50 - 0.06, s * 1.50 + 0.06, iy0 + 0.18, iy0 + 0.30, ZBA, ZBA + 0.004, M["krom"], c)
     box(pfx + "_Mandi_Rel_Tuala", *sorted((s * 2.30, s * 2.90)), iy1 - 0.08, iy1 - 0.05, ZBA + 1.40, ZBA + 1.42, M["krom"], c)
     box(pfx + "_Mandi_Tuala_Tergantung", *sorted((s * 2.35, s * 2.75)), iy1 - 0.10, iy1 - 0.07, ZBA + 0.95, ZBA + 1.41, M["kain_tuala"], c)
     # pengudaraan: kipas ekzos siling + lampu siling
     cyl(pfx + "_Kipas_Ekzos_Gril", (s * 2.75, Y1 + 0.95, ZT - 0.03), 0.13, 0.02, M["plaster"], c, seg=24)
     cyl(pfx + "_Lampu_Siling", (s * 3.30, Y1 + 0.70, ZT - 0.03), 0.08, 0.015, M["lampu"], c, seg=20)
-    # tanda zon basah: jalur pemisah lantai (aras turun 50 mm) di pintu
+    # bilik air atas tapak simen: 3 anak tangga simen dari bilik air NAIK ke ambang pintu bilik urut
     ux0, ux1 = sorted((s * 4.05, s * 3.30))
     box(pfx + "_Ambang_Pintu", ux0, ux1, Y1 - TB / 2, Y1 + TB / 2, ZBA, ZF, M["kayu_struktur"], c)
+    rz = (ZF - ZBA) / 3
+    for i in range(2):
+        ya = Y1 + TB / 2 + i * 0.28
+        zt = ZF - rz * (i + 1)
+        box(f"{pfx}_Tangga_Simen_{i + 1}", ux0, ux1, ya, ya + 0.28, ZBA, zt - 0.012, M["konkrit"], c)
+        box(f"{pfx}_Tangga_Simen_{i + 1}_Jubin", ux0, ux1, ya, ya + 0.28, zt - 0.012, zt, M["jubin_lantai"], c)
+        box(f"{pfx}_Tangga_Simen_{i + 1}_Bucu_Anti_Gelincir", ux0, ux1, ya + 0.235, ya + 0.285, zt - 0.03, zt + 0.004,
+            M["kayu_struktur"], c)
+    gx = s * (XW - TB / 2 - 0.05)
+    box(pfx + "_Tangga_Pemegang", min(gx, gx + s * 0.03), max(gx, gx + s * 0.03), Y1 + 0.15, Y1 + 0.75, ZF + 0.30, ZF + 0.33,
+        M["krom"], c)
 
 
 def interiors(c_lobi, c_bu, c_ba):

@@ -14,7 +14,7 @@ Semakan automatik selepas fail `.blend` dibuka semula ada dalam [`04a_QA_Automat
 | Bilik Air 1 di belakang BU1 / Bilik Air 2 di belakang BU2 | Ya | Ya (D1, C, D4) | ✅ |
 | Fasad hadapan: bilah, tingkap tengah di atas panel rendah, jalur atas | Ya | Ya (D2 mengikut lakaran 1:2:1) | ✅ |
 | Fasad sisi: bilah, 4 panel, bilah, jalur atas, bata di zon bilik air | Ya | Ya (D3) | ✅ |
-| Takuk belakang antara bilik air | Ya | Taman belakang + tempayan air hujan (cadangan) | ✅ |
+| Takuk belakang antara bilik air | Ya | Taman belakang + tangga belakang + tempayan air hujan (Plan 2D Versi 1) | ✅ |
 | Aras bumbung penghubung | ±2.9 m (lakaran) | ±3.1 m (**tafsiran** untuk ruang bersih lobi) | ⚠️ Nota |
 | Jalur kerawang pada elevasi sisi | Kelihatan dalam lakaran | Terlindung oleh cucur 0.75 m dalam pandangan ortografik (kelihatan dalam A1/A2) | ⚠️ Nota |
 
