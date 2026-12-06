@@ -25,6 +25,10 @@ CAMS = {
                                    shift=(0, 0), res=(2400, 1200)),
     "CAM_D3_Elevasi_Sisi": dict(kind="ORTHO", loc=(30.0, 3.3, 2.50), rot=(math.pi / 2, 0, math.pi / 2), scale=12.8,
                                 shift=(0, 0), res=(2400, 1200)),
+    "CAM_D5_Elevasi_Kiri": dict(kind="ORTHO", loc=(-30.0, 3.3, 2.50), rot=(math.pi / 2, 0, -math.pi / 2), scale=12.8,
+                                shift=(0, 0), res=(2400, 1200)),
+    "CAM_D6_Elevasi_Belakang": dict(kind="ORTHO", loc=(1.2, 40.0, 2.95), rot=(math.pi / 2, 0, math.pi), scale=16.4,
+                                    shift=(0, 0), res=(2400, 1200)),
     "CAM_D4_Keratan_A_A": dict(kind="ORTHO", loc=(30.0, 2.55, 2.10), rot=(math.pi / 2, 0, math.pi / 2), scale=10.4,
                                shift=(0, 0), res=(2400, 1200), clip=(30.0 - SEC_X - 0.001, 80.0)),
 }

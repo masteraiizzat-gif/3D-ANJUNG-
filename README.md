@@ -49,6 +49,18 @@ cd scripts && python compose_walkthrough.py --storyboard --video && python inter
 ```
 Selepas kelulusan: `render_walkthrough.py --frames --q final` dan `compose_walkthrough.py --video --q final` (1920×1080, 25 fps penuh).
 
+## Set pelan rumah (meter)
+`renders/pelan_rumah/Set_Pelan_Rumah_ADT.pdf` (4 helaian A3):
+- HP-01 Pelan Lantai, 1:50
+- HP-02 Pelan Bumbung (genting), 1:50
+- HP-03 Elevasi Hadapan & Belakang, 1:75
+- HP-04 Elevasi Sisi Kiri & Kanan, 1:75
+
+Jana semula:
+```bash
+cd scripts && python hp_render_elev.py && python house_plans.py
+```
+
 ## Dokumen
 1. [`docs/01_Ringkasan_Produksi.md`](docs/01_Ringkasan_Produksi.md): ringkasan produksi (blender-director), analisis PDF dan foto, palet, kamera, senarai hasil
 2. [`docs/02_Ukuran_dan_Andaian.md`](docs/02_Ukuran_dan_Andaian.md): ukuran disahkan, anggaran konsep, tafsiran, maklumat yang diperlukan
