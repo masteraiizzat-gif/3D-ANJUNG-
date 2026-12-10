@@ -9,7 +9,7 @@ from openpyxl.utils import get_column_letter
 
 from td_model import (AJ_D, EAVE, POST, FT, FT2_M2, schedule, ft, TE, TI, DW, BED, REF, W, H, A0, A1, A2, A3, A4, A5,
                       B1, B2, C0, C1, C2, C3, C4, C5, TM, ST_R, ST_L, RAMP, LOT_W, LOT_D,
-                      SITE_X0, SITE_Y0, BAY, AISLE)
+                      SITE_X0, SITE_Y0, BAY, AISLE, SITE_ANG, SITE_CLR_L, SITE_FRONT, site_schedule)
 from td_sheets import DISCREPANCIES, QC, OUT, PROJECT, CLIENT, PREPARED_FOR, DATE, REV, STATUS, REV_TAG
 
 HDR = PatternFill("solid", fgColor="1F2F6E")
@@ -97,7 +97,7 @@ def main():
            ("A06", "Kerusi refleksologi – lebar", REF[0]), ("A07", "Kerusi refleksologi – panjang", REF[1]),
            ("A08", "Lebar laluan tangga + landai", RAMP[2] - RAMP[0]), ("A09", "Petak kereta – lebar", BAY[0]),
            ("A10", "Petak kereta – panjang", BAY[1]), ("A11", "Lorong pemanduan", AISLE),
-           ("A12", "Anjakan hadapan bangunan (skematik)", SITE_Y0), ("A13", "Anjakan kiri bangunan (skematik)", SITE_X0),
+           ("A12", "Anjakan hadapan → bucu D1 (Rev. 03)", SITE_FRONT), ("A13", "Jarak sisi kiri min. (Rev. 03)", SITE_CLR_L),
            ("A14", "Dalam anjung belakang berbumbung (Rev. 02)", AJ_D), ("A15", "Unjuran cucur atap anjung", EAVE),
            ("A16", "Tiang anjung (segi empat)", POST)]
     for code, name, v in AND:
@@ -202,7 +202,7 @@ def main():
         ("Anjung belakang berbumbung (luar GFA) – ANDAIAN", f"={AJ_D:.6f}*{H:.6f}", True),
         ("Luas bumbung anjung termasuk cucur – ANDAIAN", f"=({AJ_D:.6f}+{EAVE:.6f})*{H:.6f}", True),
         ("Kawasan lot di luar bangunan – TBC", round(land - summ["gfa"], 6), True),
-        ("Landskap / hardscape / parkir – TBC (tiada ukur tapak)", None, True),
+        *[(f"Tapak (ANDAIAN): {n.strip()}", round(a, 6), True) for n, a, st in site_schedule()[0]],
     ]
     for name, val, tb in summary:
         ws.cell(row=r, column=3, value=name).font = RED if tb else Font()

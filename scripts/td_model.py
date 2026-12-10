@@ -18,6 +18,7 @@ KAEDAH (semua ukuran = TERBITAN, perlu pengesahan):
 Unit: model dalam METER. 1 ft = 0.3048 m (tepat). Kira daripada nilai penuh,
 bundar hanya semasa paparan (m 3 t.p., ft 2 t.p. jika bukan bulat, luas 2 t.p.).
 """
+import math
 from dataclasses import dataclass, field
 
 FT = 0.3048                 # m / ft (tepat)
@@ -444,18 +445,92 @@ def schedule():
 # -------------------------------------------------------------- data tapak
 LOT_W = ft(95)          # 95 kaki - TBC (unit diandaikan kaki; dari bahan tapak terdahulu)
 LOT_D = ft(970)         # 970 kaki - TBC
-SITE_X0 = 3.000         # anjakan kiri bangunan  - ANDAIAN skematik TBC
-SITE_Y0 = 14.000        # anjakan hadapan bangunan - ANDAIAN skematik TBC
 GATE = (12.500, 16.500) # bukaan pintu pagar (lakaran tapak: hampir tengah) - TBC
 BAY = (2.500, 5.000)    # petak kereta (saiz kereta - arahan pemilik terdahulu)
 AISLE = 6.000           # lorong pemanduan - ANDAIAN
+AY1 = 5.500 + AISLE     # tepi belakang lorong/parkir hadapan
+
+# ---- kedudukan bangunan (Rev. 03, 'PLAN tapak 1.png'): SERONG & lebih ke dalam lot
+# Lakaran pemilik: pelan A-002.1 diletak serong, pintu masuk D1 di bucu bawah,
+# anjung belakang menghadap belakang lot. Sudut diukur pada lakaran = 29.4 darjah.
+SITE_ANG = 30.0         # sudut serong paksi-x bangunan dari sempadan sisi lot - ANDAIAN (lakaran 29.4)
+SITE_CLR_L = 2.000      # jarak bersih min. bucu bangunan ke sempadan kiri  - ANDAIAN
+SITE_FRONT = 25.000     # sempadan hadapan -> bucu bangunan terdekat (bucu D1) - ANDAIAN
+SITE_DEPTH = 60.000     # kedalaman lot yang dilukis pada A-001/A-007
+_sa, _ca = math.sin(math.radians(SITE_ANG)), math.cos(math.radians(SITE_ANG))
+SITE_P0 = (SITE_CLR_L + H * _ca, SITE_FRONT)   # kedudukan tapak bagi bucu bangunan (0,0)
+# kompat. lama
+SITE_X0, SITE_Y0 = SITE_P0
 
 
 def to_site(x, y):
-    """Koordinat bangunan -> tapak. Bangunan diputar +90 darjah:
-    sisi kafe (x=0) menghadap jalan; sisi PINTU (y=0) menghadap lorong masuk (kanan);
-    sisi servis (x=W) menghadap belakang lot."""
-    return SITE_X0 + (H - y), SITE_Y0 + x
+    """Koordinat bangunan -> tapak (X kanan, Y ke belakang lot dari sempadan hadapan).
+    Paksi-x bangunan (kafe -> anjung) condong SITE_ANG dari sempadan sisi; bucu (0,0)
+    (sisi PINTU D1, sisi kafe) ialah bucu paling hampir dengan jalan."""
+    return SITE_P0[0] + x * _sa - y * _ca, SITE_P0[1] + x * _ca + y * _sa
+
+
+def bpoly(x0, y0, x1, y1):
+    return [to_site(x0, y0), to_site(x1, y0), to_site(x1, y1), to_site(x0, y1)]
+
+
+# elemen luaran (ANDAIAN susunan selesa - untuk kiraan keluasan pratonton)
+GUARD = (GATE[1] + 0.400, 0.400, GATE[1] + 2.800, 2.800)     # pondok pengawal 2.4 x 2.4
+WALK = (12.900, AY1, 14.400, 27.500)                          # laluan berbumbung 1.500 (dipotong dinding)
+TERRACE_B = (-3.000, 0.600, 0.0, H - 0.600)                   # teres kafe luar (koord. bangunan)
+STONE_B = (2.500, -2.200, AJ_X1 + EAVE + 1.500, -1.000)       # laluan batu kasar 1.200 (koord. bangunan)
+POND = (17.600, 18.500, 1.600, 1.100)                         # kolam ikan elips (cx, cy, rx, ry)
+HERB = (21.000, 24.000, 28.200, 31.000)                       # taman herba
+REFLEX = (21.000, 31.600, 28.200, 32.600)                     # laluan refleksologi batu sungai
+TANK_B = (AJ_X1 + EAVE + 1.300, 1.200, 0.700)                 # tangki air hujan (koord. bangunan)
+
+
+def site_schedule():
+    """Keluasan tapak bagi kawasan dilukis (0..SITE_DEPTH) - semua ANDAIAN susunan."""
+    from shapely.geometry import Polygon, box, Point
+    from shapely import affinity
+    from shapely.ops import unary_union
+    zone = box(0, 0, LOT_W, SITE_DEPTH)
+    bld = Polygon(bpoly(0, 0, W, H))
+    anj = Polygon(bpoly(AJ_X0, 0, AJ_X1, H))
+    roof = Polygon(bpoly(AJ_X0, 0, AJ_X1 + EAVE, H))
+    guard = box(*GUARD)
+    gravel = box(0.2, 0.0, LOT_W - 0.2, AY1).difference(guard)
+    walk = box(*WALK).difference(bld)
+    terr = Polygon(bpoly(*TERRACE_B))
+    stone = Polygon(bpoly(*STONE_B)).difference(walk).difference(anj)
+    pond = affinity.scale(Point(POND[0], POND[1]).buffer(1.0, 64), POND[2], POND[3])
+    herb = box(*HERB)
+    refl = box(*REFLEX)
+    hard = unary_union([bld, anj, guard, gravel, walk, terr, stone, pond, refl])
+    soft = zone.difference(hard).difference(herb)
+    bays6 = 6 * BAY[0] * BAY[1]
+    rows = [
+        ("Bangunan terapi – tapak tertutup (Aras 1)", bld.area, "T"),
+        ("Anjung belakang berbumbung (lantai)", anj.area, "A"),
+        ("Pondok pengawal", guard.area, "A"),
+        ("Lorong pemanduan + parkir hadapan (batu kasar)", gravel.area, "A"),
+        ("  ↳ termasuk 6 petak kereta", bays6, "A"),
+        ("Laluan berbumbung parkir → D1", walk.area, "A"),
+        ("Teres meja kafe luar", terr.area, "A"),
+        ("Laluan batu kasar halus ke belakang", stone.area, "A"),
+        ("Laluan refleksologi batu sungai", refl.area, "A"),
+        ("Kolam ikan rendam kaki", pond.area, "A"),
+        ("Taman herba (batas + lorong)", herb.area, "A"),
+        ("Rumput / landskap lembut (baki)", soft.area, "A"),
+    ]
+    tot = sum(r[1] for r in rows if not r[0].startswith("  "))
+    summ = dict(zone=zone.area, total=tot, check=tot - zone.area, roof=roof.area,
+                hard=hard.area - bld.area - anj.area - guard.area, soft=soft.area + herb.area,
+                cover=(bld.area + anj.area) / (LOT_W * LOT_D), bays_opt=4 * BAY[0] * BAY[1])
+    return rows, summ
+
+
+def site_extent():
+    pts = bpoly(0, 0, AJ_X1 + EAVE, H)
+    xs = [p[0] for p in pts]
+    ys = [p[1] for p in pts]
+    return min(xs), min(ys), max(xs), max(ys)
 
 
 if __name__ == "__main__":

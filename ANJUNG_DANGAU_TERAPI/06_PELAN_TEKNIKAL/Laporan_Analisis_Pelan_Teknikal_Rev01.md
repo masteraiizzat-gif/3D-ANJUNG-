@@ -121,3 +121,40 @@ python3 scripts/td_excel.py
 **Fail tapak baharu `PLAN tapak.png`:** lakaran lot menunjukkan bangunan lebih ke dalam lot dan serong (anggaran ±40–45° daripada lakaran, tiada ukuran). Disimpan dalam `00_Sumber_Drive/PLAN_tapak.png`. A-001/A-007 BELUM dikemas kini (D18) – akan dibuat selepas pelan bangunan disahkan.
 
 Output Rev. 02: `renders/pelan_teknikal_rev02/` (Rev. 01 disimpan sebagai rekod).
+
+---
+
+## REV. 03 – Pelan induk tapak: bangunan serong & lebih ke dalam lot (10.12.2026)
+
+**Sumber:** `PLAN tapak 1.png` (Drive) – pelan A-002.1 diletak serong dalam lot; pintu masuk D1 di bucu hadapan; anjung belakang menghadap belakang lot. Sudut diukur pada lakaran = 29.4°. Lakaran tiada skala (saiz bangunan dalam lakaran ±½ saiz sebenar berbanding lebar lot 95 ft).
+
+**Arahan pemilik:** kiraan setiap pelan ikut andaian penyedia yang selesa.
+
+| Andaian tapak | Nilai |
+|---|---|
+| Sudut serong (paksi bangunan dari sempadan sisi) | 30° |
+| Sempadan hadapan → bucu D1 | 25.000 (82.02 ft) |
+| Jarak sisi kiri min. / kanan min. | 2.000 (6.56 ft) / 5.356 (17.57 ft) |
+| Laluan berbumbung (pintu pagar → D1) | lebar 1.500 |
+| Teres kafe luar | dalam 3.000 sepanjang sisi kafe |
+| Kawasan dilukis | 28.956 (95 ft) × 60.000 (196.85 ft) |
+
+| Elemen (kawasan dilukis) | m² | ft² |
+|---|---|---|
+| Bangunan terapi – tapak tertutup (Aras 1) | 222.98 | 2,400.17 |
+| Anjung belakang berbumbung (lantai) | 38.69 | 416.40 |
+| Pondok pengawal | 5.76 | 62.00 |
+| Lorong pemanduan + parkir hadapan (batu kasar) | 322.63 | 3,472.80 |
+| ↳ termasuk 6 petak kereta | 75.00 | 807.29 |
+| Laluan berbumbung parkir → D1 | 21.97 | 236.49 |
+| Teres meja kafe luar | 34.48 | 371.10 |
+| Laluan batu kasar halus ke belakang | 24.26 | 261.13 |
+| Laluan refleksologi batu sungai | 7.20 | 77.50 |
+| Kolam ikan rendam kaki | 5.53 | 59.51 |
+| Taman herba (batas + lorong) | 50.40 | 542.50 |
+| Rumput / landskap lembut (baki) | 1,003.46 | 10,801.18 |
+| **Jumlah** | **1,737.36** | **18,700.79** |
+
+Semakan tertutup tapak: 0.00 m². Liputan (bangunan + anjung)/lot = 3.06 % (lot TBC).
+
+Output: `renders/pelan_teknikal_rev03/` (A-007 kini 1:150 supaya bangunan serong + kawasan belakang muat pada A1).
