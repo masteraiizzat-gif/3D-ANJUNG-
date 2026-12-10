@@ -1,0 +1,434 @@
+"""
+ANJUNG DANGAU TERAPI - Pelan Teknikal 2D (Rev. 01) : MODEL GEOMETRI & KUANTITI
+==============================================================================
+Sumber (Google Drive folder 1tCJJN8TkZ-X04X-Tcfr-oBU8UKVqoxUZ):
+  * "Plan Anjung.pdf"  - lakaran tangan 1 halaman (CamScanner), ARAS 1 & ARAS 2,
+                          TIADA sebarang angka ukuran. Imej diputar 180 darjah.
+  * "Proposal_Anjung_Dangau_Terapi.docx" - minit/proposal mesyuarat 10.12.2026.
+      - "Saiz bilik: 8 kaki x 10 kaki bagi satu bilik dianggap selesa" (1:12:55)
+      - "Pelan diukur dalam meter, dengan ukuran kaki dalam kurungan" (1:13:21)
+
+KAEDAH (semua ukuran = TERBITAN, perlu pengesahan):
+  Satu-satunya ukuran bertulis ialah modul kubikel 8' x 10' (ruang bersih).
+  Susun atur lakaran dikekalkan (topologi, urutan ruang, bilangan katil);
+  saiz setiap zon diterbitkan daripada nisbah lakaran dan dibundarkan kepada
+  kaki penuh supaya selaras dengan modul 8' x 10'. Tebal dinding ialah
+  ANDAIAN (TBC). Tiada ukuran direka sebagai 'disahkan'.
+
+Unit: model dalam METER. 1 ft = 0.3048 m (tepat). Kira daripada nilai penuh,
+bundar hanya semasa paparan (m 3 t.p., ft 2 t.p. jika bukan bulat, luas 2 t.p.).
+"""
+from dataclasses import dataclass, field
+
+FT = 0.3048                 # m / ft (tepat)
+M2FT = 1 / FT               # 3.280839895...
+FT2_M2 = 0.09290304         # m2 / ft2 (tepat)
+
+
+def ft(v):
+    return v * FT
+
+
+# --------------------------------------------------------------------- format
+def f_ft(m):
+    v = m / FT
+    if abs(v - round(v)) < 0.005:
+        return f"{int(round(v))} ft"
+    return f"{v:.2f} ft"
+
+
+def f_len(m, unit=False):
+    """'7.315 (24 ft)'  -  meter 3 t.p., kaki dalam kurungan."""
+    return f"{m:.3f}{' m' if unit else ''} ({f_ft(m)})"
+
+
+def f_area(a_m2):
+    a_ft = a_m2 / FT2_M2
+    return f"{a_m2:.2f} m² ({a_ft:.2f} ft²)"
+
+
+# ------------------------------------------------------------ status ukuran
+TERBITAN = "TERBITAN"       # diterbitkan daripada lakaran + modul 8'x10'
+DIBERI = "DIBERI"           # dinyatakan dalam bahan sumber
+ANDAIAN = "ANDAIAN-TBC"     # andaian penyedia, perlu pengesahan
+TBC = "TBC"
+
+# ------------------------------------------------------------- andaian asas
+TE = 0.150      # tebal dinding luar Aras 1 (bata/konkrit)      - ANDAIAN TBC
+TI = 0.100      # tebal dinding sekatan dalaman                 - ANDAIAN TBC
+DW = 0.900      # lebar bukaan pintu (OKU-mesra)                - ANDAIAN TBC
+BED = (0.700, 1.850)    # katil urut tipikal (L x P)             - ANDAIAN TBC
+REF = (0.750, 1.700)    # kerusi refleksologi tipikal            - ANDAIAN TBC
+
+# ------------------------------------------------- grid (muka dalam dinding)
+# Paksi-x: kiri (sisi kafe luar) -> kanan (sisi servis/belakang)
+# Paksi-y: bawah (sisi PINTU masuk) -> atas
+A0 = TE
+A1 = A0 + ft(24)        # zon terbuka Aras 1 (kaunter/produk/ref/kafe) 24'
+A2 = A1 + TI
+A3 = A2 + ft(24)        # 3 kubikel x 8' (Aras 1)
+A4 = A3 + TI
+A5 = A4 + ft(8)         # zon servis 8' (tandas / stor kabinet)
+W = A5 + TE             # lebar keseluruhan bangunan
+
+B1 = A0 + ft(16)        # Aras 2: zon kiri 16' (tangga/sofa/ref)
+B2 = B1 + TI            # 4 kubikel x 8' -> berakhir di A3 (sama)
+assert abs((B2 + ft(32)) - A3) < 1e-9
+
+C0 = TE
+C1 = C0 + ft(14)        # blok bawah 14' (kubikel 10' + lorong 4')
+C2 = C1 + TI
+C3 = C2 + ft(12)        # koridor tengah 12'
+C4 = C3 + TI
+C5 = C4 + ft(14)        # blok atas 14' (kubikel 10' + lorong 4')
+H = C5 + TE             # dalam keseluruhan bangunan
+
+TOIL_D = (C5 - C4 - TI) / 2        # dalam setiap tandas (dibahagi 2)
+TM = C4 + TOIL_D                   # muka bawah sekatan antara 2 tandas
+
+ST_R = (A5 - ft(5), C2, A5, C2 + ft(7))           # tangga kanan 5'x7' (lakaran)
+ST_L = (A0, C5 - ft(9), A0 + ft(8), C5)           # tangga kiri atas Aras 2 8'x9'
+RAMP = (A0, C5 - ft(22.4) , A0 + 1.200, C5 - ft(3.5))  # laluan tangga/landai
+
+
+# ----------------------------------------------------------------- elemen
+@dataclass
+class Room:
+    code: str
+    name: str
+    level: int
+    rect: tuple            # (x0,y0,x1,y1) ruang bersih
+    status: str = TERBITAN
+    kind: str = "bilik"    # bilik | zon | sirkulasi | tangga | servis
+    note: str = ""
+    label_at: tuple = None
+
+    @property
+    def L(self):
+        x0, y0, x1, y1 = self.rect
+        return max(x1 - x0, y1 - y0)
+
+    @property
+    def Wd(self):
+        x0, y0, x1, y1 = self.rect
+        return min(x1 - x0, y1 - y0)
+
+    @property
+    def area(self):
+        x0, y0, x1, y1 = self.rect
+        return (x1 - x0) * (y1 - y0)
+
+
+@dataclass
+class Door:
+    code: str
+    level: int
+    wall: str          # 'h' (dinding mendatar) | 'v'
+    at: float          # koordinat mula bukaan di sepanjang dinding
+    line: float        # koordinat muka dinding (y untuk 'h', x untuk 'v')
+    t: float           # tebal dinding
+    width: float = DW
+    swing: int = 1     # +1 buka ke arah +normal, -1 ke -normal
+    hinge: int = 0     # 0 engsel di 'at', 1 di 'at+width'
+    name: str = ""
+
+
+@dataclass
+class Level:
+    n: int
+    name: str
+    walls: list = field(default_factory=list)       # (x0,y0,x1,y1, jenis)
+    rooms: list = field(default_factory=list)
+    doors: list = field(default_factory=list)
+    beds: list = field(default_factory=list)        # (cx,cy,rot, head_sign)
+    chairs: list = field(default_factory=list)      # (cx,cy,rot)
+    curtains: list = field(default_factory=list)    # ((x,y),(x,y))
+    furn: list = field(default_factory=list)        # (jenis, data...)
+    stairs: list = field(default_factory=list)      # (rect, arah, label)
+    labels: list = field(default_factory=list)      # (x,y,teks,jenis)
+    tbc: list = field(default_factory=list)         # (x,y,teks)
+
+
+def _cut(segs_rect, horiz, openings):
+    """Potong segi empat dinding pada bukaan pintu."""
+    x0, y0, x1, y1, kind = segs_rect
+    out = []
+    if horiz:
+        cur = x0
+        for a, b in sorted(openings):
+            if b <= x0 or a >= x1:
+                continue
+            if a > cur:
+                out.append((cur, y0, a, y1, kind))
+            cur = max(cur, b)
+        if cur < x1:
+            out.append((cur, y0, x1, y1, kind))
+    else:
+        cur = y0
+        for a, b in sorted(openings):
+            if b <= y0 or a >= y1:
+                continue
+            if a > cur:
+                out.append((x0, cur, x1, a, kind))
+            cur = max(cur, b)
+        if cur < y1:
+            out.append((x0, cur, x1, y1, kind))
+    return out
+
+
+def _walls_from(raw, doors):
+    walls = []
+    for r in raw:
+        x0, y0, x1, y1, kind = r
+        horiz = (x1 - x0) >= (y1 - y0)
+        ops = []
+        e = 1e-6
+        for d in doors:
+            if horiz and d.wall == "h" and y0 - e <= d.line <= y1 + e and x0 - e <= d.at <= x1:
+                ops.append((d.at, d.at + d.width))
+            if (not horiz) and d.wall == "v" and x0 - e <= d.line <= x1 + e and y0 - e <= d.at <= y1:
+                ops.append((d.at, d.at + d.width))
+        walls += _cut(r, horiz, ops)
+    return walls
+
+
+def _cubicles(lv, x_start, n, y_wall, y_front, head_up, front_curtain=True):
+    """n kubikel 8' x 10' bermula x_start; katil berpusat; kepala ke dinding luar."""
+    for i in range(n):
+        x0 = x_start + i * ft(8)
+        cx = x0 + ft(4)
+        cy = (y_wall + y_front) / 2
+        lv.beds.append((cx, cy, 90, 1 if head_up else -1))
+        if i > 0:
+            lv.curtains.append(((x0, min(y_wall, y_front)), (x0, max(y_wall, y_front))))
+    if front_curtain:
+        lv.curtains.append(((x_start, y_front), (x_start + n * ft(8), y_front)))
+
+
+def build_levels():
+    L1 = Level(1, "ARAS 1 (TINGKAT BAWAH)")
+    L2 = Level(2, "ARAS 2 (TINGKAT ATAS)")
+
+    # ---------------------------------------------------------- ARAS 1 pintu
+    d1 = [
+        Door("D1", 1, "h", A0 + ft(1.5), 0.0, TE, swing=1, hinge=0, name="Pintu utama"),
+        Door("D2", 1, "h", A0 + ft(34) - DW / 2, C3, TI, swing=1, hinge=1, name="Bilik Rawatan 1"),
+        Door("D3", 1, "h", A0 + ft(38) - DW / 2 + ft(0), C1, TI, swing=-1, hinge=1, name="Bilik Rawatan 2"),
+        Door("D4", 1, "h", A4 + 0.300, C1, TI, swing=-1, hinge=0, name="Stor kabinet"),
+        Door("D5", 1, "h", A4 + 0.300, C3, TI, swing=1, hinge=0, name="Tandas 2"),
+        Door("D6", 1, "v", C5 - 0.300 - DW, A3, TI, swing=1, hinge=1, name="Tandas 1 (dalam bilik)"),
+        Door("D7", 1, "v", C2 + ft(7) + 0.300, A5, TE, swing=-1, hinge=0, name="Pintu belakang"),
+    ]
+    raw1 = [
+        # dinding luar
+        (0, 0, W, TE, "ext"), (0, H - TE, W, H, "ext"),
+        (0, TE, TE, H - TE, "ext"), (W - TE, TE, W, H - TE, "ext"),
+        # blok bawah (Bilik Rawatan 2 + stor)
+        (A1, C0, A2, C1, "int"), (A3, C0, A4, C1, "int"), (A1, C1, A5, C2, "int"),
+        # blok atas (Bilik Rawatan 1 + tandas)
+        (A1, C3, A5, C4, "int"), (A1, C4, A2, C5, "int"), (A3, C4, A4, C5, "int"),
+        (A4, TM, A5, TM + TI, "int"),
+    ]
+    L1.doors = d1
+    L1.walls = _walls_from(raw1, d1)
+
+    # ruang (Aras 1)
+    L1.rooms = [
+        Room("1.01", "BILIK RAWATAN 1 (3 KATIL)", 1, (A2, C4, A3, C5), note="Lelaki/Perempuan/OKU – TBC"),
+        Room("1.02", "BILIK RAWATAN 2 (3 KATIL)", 1, (A2, C0, A3, C1), note="Lelaki/Perempuan/OKU – TBC"),
+        Room("1.03", "TANDAS 1", 1, (A4, TM + TI, A5, C5), kind="servis", note="Akses dari Bilik Rawatan 1"),
+        Room("1.04", "TANDAS 2", 1, (A4, C4, A5, TM), kind="servis", note="Akses dari koridor"),
+        Room("1.05", "STOR KABINET KAIN, TUALA & MINYAK", 1, (A4, C0, A5, C1), kind="servis"),
+        Room("1.06", "KAUNTER PENDAFTARAN", 1, (A0 + ft(5), C0, A0 + ft(12), C0 + ft(7)), kind="zon"),
+        Room("1.07", "RUANG JUALAN PRODUK", 1, (A0 + ft(12), C0, A0 + ft(19), C0 + ft(7)), kind="zon"),
+        Room("1.08", "RUANG KERUSI REFLEKSOLOGI (2)", 1, (A1 - ft(4), C0, A1, C0 + ft(14)), kind="zon"),
+        Room("1.09", "TANGGA (KE ARAS 2)", 1, ST_R, kind="tangga", note="Saiz lakaran – TIDAK mencukupi, TBC"),
+        Room("1.10", "LALUAN TANGGA + LANDAI KERUSI RODA", 1, RAMP, kind="sirkulasi",
+             status=ANDAIAN, note="Lebar 1.200 andaian; panjang dari lakaran"),
+    ]
+    # zon terbuka keseluruhan (dewan) & koridor - dikira berasingan
+    L1.open_zone = (A0, C0, A1, C5)
+    L1.corridor = (A1, C2, A5, C3)
+
+    _cubicles(L1, A2, 3, C5, C5 - ft(10), head_up=True)
+    _cubicles(L1, A2, 3, C0, C0 + ft(10), head_up=False, front_curtain=False)
+    # kerusi refleksologi Aras 1 (2 sel 4'x7', langsir di antara)
+    for k in range(2):
+        L1.chairs.append((A1 - ft(2), C0 + ft(3.5) + k * ft(7), 90))
+    L1.curtains.append(((A1 - ft(4), C0 + ft(7)), (A1, C0 + ft(7))))
+    L1.curtains.append(((A1 - ft(4), C0 + ft(14)), (A1, C0 + ft(14))))
+    # kafe - set meja indikatif (lakaran: 'oo' bertaburan)
+    for i, (fx, fy) in enumerate([(8, 21), (16, 21), (8, 27.5), (16, 27.5), (8, 34), (16, 34)]):
+        L1.furn.append(("cafe_set", A0 + ft(fx) + 0.5, C0 + ft(fy)))
+    # kaunter & rak produk (garis indikatif)
+    L1.furn.append(("counter", A0 + ft(5), C0 + ft(7) - 0.6, A0 + ft(12), C0 + ft(7)))
+    L1.furn.append(("shelf", A0 + ft(12), C0, A0 + ft(19), C0 + 0.45))
+    # kabinet dalam stor
+    L1.furn.append(("shelf", A4 + 2.438 - 0.6, C0, A5, C1))
+    L1.furn.append(("wc", A4, TM + TI, A5, C5, "L"))
+    L1.furn.append(("wc", A4, C4, A5, TM, "L"))
+    L1.stairs.append((ST_R, "up", "NAIK"))
+    L1.labels += [
+        ((A0 + A1) / 2, C0 + ft(24), "KAFE & RUANG MENUNGGU", "room"),
+        (A2 + 3.4, (C2 + C3) / 2 + 0.9, "KORIDOR / LALUAN TENGAH", "room"),
+    ]
+    L1.tbc += [
+        (W + 0.5, (C2 + C3) / 2 + 1.2, "Luar: RUANG MESIN STAF / RUANG MANDIAN AURA\n(lokasi & saiz TBC)"),
+        (W + 0.5, C0 + 1.6, "Luar: MESIN BASUH & SIDAIAN\n(lokasi & saiz TBC)"),
+        (-0.5, C5 - ft(8), "Luar: MEJA KAFE LUAR\n(lokasi & saiz TBC)"),
+    ]
+
+    # ---------------------------------------------------------- ARAS 2
+    d2 = [
+        Door("D8", 2, "v", C4 + 0.300, B1, TI, swing=1, hinge=0, name="Ruang Rawatan Wanita"),
+        Door("D9", 2, "v", C5 - 0.300 - DW, A3, TI, swing=1, hinge=1, name="Tandas 3 (dalam ruang wanita)"),
+        Door("D10", 2, "h", A4 + 0.300, C3, TI, swing=1, hinge=0, name="Tandas 4"),
+        Door("D11", 2, "h", A4 + 1.200, C1, TI, swing=-1, hinge=0, name="Stor kabinet"),
+    ]
+    raw2 = [
+        (0, 0, W, TE, "glz"), (0, H - TE, W, H, "glz"),
+        (0, TE, TE, H - TE, "glz"), (W - TE, TE, W, H - TE, "glz"),
+        # blok atas (wanita, bertutup)
+        (B1, C3, A5, C4, "int"), (B1, C4, B2, C5, "int"), (A3, C4, A4, C5, "int"),
+        (A4, TM, A5, TM + TI, "int"),
+        # blok bawah (lelaki, terbuka berlangsir) - hanya dinding kiri + stor
+        (B1, C0, B2, C1, "int"), (A3, C0, A4, C1, "int"), (A3, C1, A5, C2, "int"),
+    ]
+    L2.doors = d2
+    L2.walls = _walls_from(raw2, d2)
+    L2.rooms = [
+        Room("2.01", "RUANG RAWATAN WANITA (4 KATIL, BERTUTUP)", 2, (B2, C4, A3, C5),
+             note="Bersambung Tandas 3"),
+        Room("2.02", "RUANG RAWATAN LELAKI (4 KATIL, BERLANGSIR)", 2, (B2, C0, A3, C0 + ft(10)),
+             note="Terbuka ke koridor"),
+        Room("2.03", "TANDAS 3", 2, (A4, TM + TI, A5, C5), kind="servis", note="Akses dari ruang wanita"),
+        Room("2.04", "TANDAS 4", 2, (A4, C4, A5, TM), kind="servis", note="Akses dari koridor"),
+        Room("2.05", "STOR KABINET KAIN & TUALA", 2, (A4, C0, A5, C1), kind="servis"),
+        Room("2.06", "TANGGA 1 (KIRI)", 2, ST_L, kind="tangga", note="Sambungan ke Aras 1 tidak dilukis – TBC"),
+        Room("2.07", "TANGGA 2 (KANAN)", 2, ST_R, kind="tangga", note="Saiz lakaran – TIDAK mencukupi, TBC"),
+        Room("2.08", "RUANG SOFA / REHAT", 2, (A0, C5 - ft(19), A0 + ft(8), C5 - ft(11)), kind="zon"),
+        Room("2.09", "RUANG KERUSI REFLEKSOLOGI (2)", 2, (A0, C0 + ft(1), A0 + ft(4), C0 + ft(13)), kind="zon"),
+    ]
+    L2.open_zone = None
+    _cubicles(L2, B2, 4, C5, C5 - ft(10), head_up=True)
+    _cubicles(L2, B2, 4, C0, C0 + ft(10), head_up=False)
+    for k in range(2):
+        L2.chairs.append((A0 + ft(2), C0 + ft(4) + k * ft(6), 90))
+    L2.curtains.append(((A0, C0 + ft(7)), (A0 + ft(4), C0 + ft(7))))
+    L2.curtains.append(((A0, C0 + ft(13)), (A0 + ft(4), C0 + ft(13))))
+    L2.curtains.append(((A0 + ft(4), C0 + ft(1)), (A0 + ft(4), C0 + ft(13))))
+    # sofa (lakaran: 6 tempat duduk kecil)
+    for (fx, fy) in [(1.4, 27.2), (3.9, 27.6), (6.4, 27.0), (1.4, 23.8), (3.9, 23.2), (6.4, 23.8)]:
+        L2.furn.append(("seat", A0 + ft(fx), C0 + ft(fy)))
+    L2.furn.append(("shelf", A4 + 2.438 - 0.6, C0, A5, C1))
+    L2.furn.append(("wc", A4, TM + TI, A5, C5, "L"))
+    L2.furn.append(("wc", A4, C4, A5, TM, "L"))
+    L2.stairs.append((ST_R, "dn", "TURUN"))
+    L2.stairs.append((ST_L, "dn", "TURUN?"))
+    L2.labels += [
+        (A2 + 3.4, (C2 + C3) / 2 + 0.9, "RUANG TERBUKA / LALUAN", "room"),
+    ]
+    return L1, L2
+
+
+# ----------------------------------------------------------- kuantiti/luas
+def wall_area(lv, kinds=("int",)):
+    return sum((x1 - x0) * (y1 - y0) for x0, y0, x1, y1, k in lv.walls if k in kinds)
+
+
+def door_gap_area(lv, kinds=("int",)):
+    # luas lantai di bawah bukaan pintu dalaman (dikira sebagai sirkulasi)
+    tot = 0.0
+    for d in lv.doors:
+        if d.t == TI:
+            tot += d.width * d.t
+    return tot
+
+
+def schedule():
+    """Pulangkan senarai baris jadual keluasan + ringkasan (nilai penuh)."""
+    L1, L2 = build_levels()
+    rows = []
+    gfa = W * H
+    internal = (W - 2 * TE) * (H - 2 * TE)
+
+    def add(lv, code, name, L, Wd, status, kind, note=""):
+        rows.append(dict(level=lv, code=code, name=name, L=L, W=Wd, area=L * Wd,
+                         status=status, kind=kind, note=note))
+
+    # Aras 1
+    for r in L1.rooms:
+        if r.code in ("1.06", "1.07", "1.08", "1.10"):
+            continue
+        add(1, r.code, r.name, r.L, r.Wd, r.status, r.kind, r.note)
+    oz = L1.open_zone
+    oz_area = (oz[2] - oz[0]) * (oz[3] - oz[1])
+    add(1, "1.11", "ZON TERBUKA: KAFE, MENUNGGU, KAUNTER, PRODUK, REF.",
+        oz[3] - oz[1], oz[2] - oz[0], TERBITAN, "zon",
+        "Termasuk 1.06, 1.07, 1.08, 1.10 (di bawah)")
+    co = L1.corridor
+    st = L1.rooms[8].area
+    rows.append(dict(level=1, code="1.12", name="KORIDOR TENGAH (BERSIH, TOLAK TANGGA 1.09)",
+                     L=co[2] - co[0], W=co[3] - co[1], area=(co[2] - co[0]) * (co[3] - co[1]) - st,
+                     status=TERBITAN, kind="sirkulasi", note="9.954 x 3.658 tolak tangga"))
+    for r in L1.rooms:
+        if r.code in ("1.06", "1.07", "1.08", "1.10"):
+            add(1, r.code, "  ↳ " + r.name, r.L, r.Wd, r.status, "subzon", "Sebahagian 1.11")
+    # Aras 2
+    for r in L2.rooms:
+        if r.code in ("2.08", "2.09"):
+            continue
+        add(2, r.code, r.name, r.L, r.Wd, r.status, r.kind, r.note)
+    # baki ruang terbuka Aras 2 = dalaman - dinding dalaman - ruang di atas
+    used2 = sum(r.area for r in L2.rooms if r.code not in ("2.08", "2.09"))
+    resid2 = internal - wall_area(L2) - door_gap_area(L2) - used2
+    rows.append(dict(level=2, code="2.10", name="RUANG TERBUKA / LALUAN (BAKI, TERMASUK 2.08 & 2.09)",
+                     L=None, W=None, area=resid2, status=TERBITAN, kind="sirkulasi",
+                     note="Dikira: dalaman − dinding − ruang 2.01–2.07"))
+    for r in L2.rooms:
+        if r.code in ("2.08", "2.09"):
+            add(2, r.code, "  ↳ " + r.name, r.L, r.Wd, r.status, "subzon", "Sebahagian 2.10")
+
+    # semakan tertutup Aras 1: jumlah ruang + dinding dalaman = dalaman
+    main1 = [r for r in rows if r["level"] == 1 and r["kind"] != "subzon"]
+    sum1 = sum(r["area"] for r in main1) + wall_area(L1) + door_gap_area(L1)
+    main2 = [r for r in rows if r["level"] == 2 and r["kind"] != "subzon"]
+    sum2 = sum(r["area"] for r in main2) + wall_area(L2) + door_gap_area(L2)
+    net1 = internal - wall_area(L1) - door_gap_area(L1)
+    net2 = internal - wall_area(L2) - door_gap_area(L2)
+    circ1 = (co[2] - co[0]) * (co[3] - co[1]) - L1.rooms[8].area + door_gap_area(L1)
+    circ2 = resid2 + door_gap_area(L2)
+    summ = dict(
+        W=W, H=H, gfa=gfa, internal=internal,
+        wall_ext1=gfa - internal, wall_int1=wall_area(L1), wall_int2=wall_area(L2),
+        net1=net1, net2=net2, check1=sum1 - internal, check2=sum2 - internal,
+        circ1=circ1, circ2=circ2,
+        beds1=len(L1.beds), beds2=len(L2.beds), chairs1=len(L1.chairs), chairs2=len(L2.chairs),
+    )
+    return rows, summ, (L1, L2)
+
+
+# -------------------------------------------------------------- data tapak
+LOT_W = ft(95)          # 95 kaki - TBC (unit diandaikan kaki; dari bahan tapak terdahulu)
+LOT_D = ft(970)         # 970 kaki - TBC
+SITE_X0 = 3.000         # anjakan kiri bangunan  - ANDAIAN skematik TBC
+SITE_Y0 = 14.000        # anjakan hadapan bangunan - ANDAIAN skematik TBC
+GATE = (12.500, 16.500) # bukaan pintu pagar (lakaran tapak: hampir tengah) - TBC
+BAY = (2.500, 5.000)    # petak kereta (saiz kereta - arahan pemilik terdahulu)
+AISLE = 6.000           # lorong pemanduan - ANDAIAN
+
+
+def to_site(x, y):
+    """Koordinat bangunan -> tapak. Bangunan diputar +90 darjah:
+    sisi kafe (x=0) menghadap jalan; sisi PINTU (y=0) menghadap lorong masuk (kanan);
+    sisi servis (x=W) menghadap belakang lot."""
+    return SITE_X0 + (H - y), SITE_Y0 + x
+
+
+if __name__ == "__main__":
+    rows, s, _ = schedule()
+    print(f"Bangunan {f_len(W)} x {f_len(H)}  GFA {f_area(s['gfa'])} setingkat")
+    for r in rows:
+        dims = f"{f_len(r['L'])} x {f_len(r['W'])}" if r["L"] else "-"
+        print(f"{r['level']} {r['code']:5s} {r['name'][:52]:52s} {dims:34s} {f_area(r['area'])}")
+    print({k: round(v, 4) if isinstance(v, float) else v for k, v in s.items()})

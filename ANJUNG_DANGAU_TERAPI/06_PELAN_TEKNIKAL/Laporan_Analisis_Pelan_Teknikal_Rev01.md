@@ -1,0 +1,94 @@
+# ANJUNG DANGAU TERAPI — Pelan Teknikal Arkitek 2D, Rev. 01 (PRATONTON)
+
+**Status:** Preliminary Drawing – For Review · 10.12.2026 · Disediakan untuk: Pak Su Den
+**Fasa:** 1 Analisis → 2 Kiraan → 3 Lukis semula → **4 Pratonton (sekarang)**. Fasa 5 (pembetulan) dan 6 (lukisan akhir) dibuat selepas semakan pemilik.
+
+## 1. Bahan yang dibaca (folder Google Drive `1tCJJN8TkZ-X04X-Tcfr-oBU8UKVqoxUZ`)
+
+Folder boleh diakses. Ia mengandungi 2 fail dan tiada subfolder. Kedua-dua fail dibaca sepenuhnya, dan salinannya disimpan dalam `00_Sumber_Drive/`.
+
+| Fail | Isi |
+|---|---|
+| `Plan Anjung.pdf` | Lakaran tangan 1 halaman A4 (imbasan CamScanner). Imej terbalik, jadi telah **diputar 180°**. Ia menunjukkan **LEVEL 1** dan **LEVEL 2**, dengan label: katil, langsir, tandas, tangga, kaunter pendaftaran, ruang jualan produk, kerusi ref, kafe, meja kafe luar, laluan tangga kerusi roda, ruang kabinet kain/tuala/minyak, sofa, ruang mesin staf/mandian aura, mesin basuh & sidaian. **Tiada sebarang angka ukuran atau skala.** |
+| `Proposal_Anjung_Dangau_Terapi.docx` | Draf proposal daripada rakaman mesyuarat 10.12.2026. Ia menerangkan konsep baharu: bangunan **2 tingkat**, tingkat bawah konkrit dan tingkat atas berdinding kaca. Satu-satunya ukuran bangunan yang bertulis: **bilik/kubikel 8 kaki × 10 kaki** (1:12:55). Ia juga meminta pelan dalam **meter, dengan kaki dalam kurungan** (1:13:21). |
+
+## 2. Kefahaman lakaran (dikekalkan tanpa ubah)
+
+**Aras 1:**
+- pintu masuk, kaunter pendaftaran, ruang jualan produk dan 2 kerusi refleksologi di sisi pintu;
+- kafe dan ruang menunggu, dengan laluan tangga + landai kerusi roda di sisi meja kafe luar;
+- 2 bilik rawatan × 3 katil (berlangsir), satu daripadanya bersambung terus ke tandas;
+- 2 tandas, stor kabinet kain/tuala/minyak, tangga ke Aras 2 dan pintu belakang ke ruang servis luar.
+
+**Aras 2:**
+- ruang rawatan bertutup, 4 katil (ditafsir sebagai ruang **wanita**, bersambung tandas seperti dalam Proposal);
+- ruang rawatan berlangsir, 4 katil (**lelaki**);
+- 2 tandas di atas tandas Aras 1, stor kabinet;
+- 2 kerusi refleksologi, ruang sofa dan 2 tangga.
+
+## 3. Kaedah ukuran
+
+- Modul **8' × 10' (2.438 × 3.048 m)** ialah ukuran yang DIBERI.
+- Saiz setiap zon lain diterbitkan daripada nisbah lakaran (anggaran ±25 piksel bagi 1 kaki), kemudian dibundarkan ke kaki penuh supaya selaras dengan modul. Saiz ini ditanda **(T) TERBITAN**.
+- Tebal dinding (0.150 / 0.100), lebar pintu (0.900), saiz katil dan kerusi ialah **ANDAIAN – TBC**.
+- Hasil (T): bangunan **17.569 m (57.64 ft) × 12.692 m (41.64 ft)**. GFA ialah **222.98 m² (2,400.17 ft²) setingkat**, atau **445.97 m² (4,800.34 ft²) bagi 2 aras**.
+- Semakan tertutup: Σ ruang + dinding + bukaan pintu = luas dalaman. Ralat 0.00 m² bagi kedua-dua aras. Jumlah dalam Excel telah dikira semula dalam LibreOffice dan sepadan.
+
+## 4. Perkara utama untuk keputusan pemilik
+
+Senarai penuh 17 perkara ada dalam helaian A-008 dan Excel.
+
+1. **Konsep berubah.** Model 3D dan pelan HP-01..04 yang terdahulu ialah dangau 1 tingkat. Sahkan sama ada ia kini digantikan dengan bangunan 2 tingkat ini.
+2. **Ukuran sebenar.** Beri ukuran atau keluasan bangunan daripada kontraktor. Ukuran (T) dalam set ini akan diganti.
+3. **Bilangan katil.** Lakaran menunjukkan 3+3 (bawah) dan 4+4 (atas). Proposal menyebut 2+2 dan 5+5.
+4. **Tangga.** Saiz 5'×7' dalam lakaran terlalu kecil untuk satu penerbangan tangga. Tangga kiri hanya ada di Aras 2. Tinggi aras pula TBC.
+5. **Ruang yang tiada dalam lakaran.** Bilik staf, pejabat kecil, bilik dan tandas OKU (disebut dalam Proposal).
+6. **Pintu Tandas 1 & 3** membuka ke kubikel, bukan ke lorong. Ini boleh diperbaiki dalam pelan alternatif.
+7. **Tapak.**
+   - Bilangan parkir: 6 atau 10.
+   - Pokok besar di bucu hadapan-kiri bertindih dengan petak P1.
+   - Bangunan serong: Proposal mencadangkan bangunan diletak serong, tetapi set ini melukisnya selari dengan sempadan.
+   - Arah utara, ukur tapak dan geran belum ada.
+8. **Nama klien** untuk blok tajuk: Proposal menamakan "Tok/Datuk" sebagai pemilik projek.
+
+## 5. Hasil (renders/pelan_teknikal_rev01/)
+
+- `ADT_Set_Pelan_Teknikal_Rev01_A3.pdf` dan `_A1.pdf`: 12 helaian berwarna gaya CAD.
+- `..._HitamPutih.pdf`: versi hitam-putih tulen.
+- `PNG_A3_300dpi/` dan `PNG_A3_300dpi_HP/`: 4961 × 3508 px.
+- `SVG/` dan `SVG_HP/`: vektor.
+- `DXF/`: ruang model dalam meter, berlapis (A-WALL, A-DOOR, A-DIM, A-TBC dll.). Boleh dibuka dalam AutoCAD.
+- `Jadual_Keluasan_ADT_Rev01.xlsx`: ukuran, keluasan (dengan formula), percanggahan, QC.
+
+| No. | Helaian | Skala |
+|---|---|---|
+| A-000 | Kulit, senarai lukisan, nota am, lakaran sumber | – |
+| A-001 | Pelan induk tapak (skematik) + pelan kunci lot penuh | 1:200 @ A1 |
+| A-002.1 / .2 | Pelan lantai arkitek Aras 1 / 2 (grid, pintu, tag ruang) | 1:50 @ A1 |
+| A-003.1 / .2 | Pelan dimensi terperinci (3 lapisan + dimensi dalaman ruang) | 1:50 @ A1 |
+| A-004.1 / .2 | Susun atur perabot & ruang + jadual perabot | 1:50 @ A1 |
+| A-005 | Sirkulasi: pelanggan, wanita, OKU, staf, kecemasan (TBC) | 1:100 @ A1 |
+| A-006 | Jadual keluasan + pelan kod ruang berwarna | 1:100 @ A1 |
+| A-007 | Landskap & susun atur luaran (skematik) | 1:100 @ A1 |
+| A-008 | Jadual percanggahan & senarai semakan QC | – |
+
+Pada cetakan A3, skala menjadi separuh (1:50 @ A1 = 1:100 @ A3). Bar skala grafik kekal tepat pada kedua-dua saiz.
+
+**Belum dibuat (selepas kelulusan):** DWG asli (DXF sudah tersedia), PNG pada A1 dan pelan alternatif penambahbaikan.
+
+## 6. Skrip sumber
+
+- `scripts/td_model.py`: geometri dan kuantiti.
+- `scripts/td_engine.py`: enjin SVG/DXF.
+- `scripts/td_sheets.py`: helaian dan eksport.
+- `scripts/td_excel.py`: buku kerja Excel.
+
+Untuk membina semula:
+
+```bash
+python3 scripts/td_sheets.py --mode both
+```
+
+```bash
+python3 scripts/td_excel.py
+```
