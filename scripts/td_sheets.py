@@ -1,7 +1,7 @@
 """
-ANJUNG DANGAU TERAPI - Set Pelan Teknikal Arkitek 2D (Rev. 01, PRATONTON)
+ANJUNG DANGAU TERAPI - Set Pelan Teknikal Arkitek 2D (Rev. 02, PRATONTON)
 Jalankan:  python3 scripts/td_sheets.py [--mode warna|hp|both]
-Output:    renders/pelan_teknikal_rev01/{SVG,PDF_A1,PDF_A3,PNG_A3,DXF}/...
+Output:    renders/pelan_teknikal_rev02/{SVG,PDF_A1,PDF_A3,PNG_A3,DXF}/...
 """
 import math
 import os
@@ -12,11 +12,13 @@ sys.path.insert(0, os.path.dirname(__file__))
 from td_model import (FT, FT2_M2, f_len, f_ft, f_area, ft, build_levels, schedule,
                       TE, TI, DW, BED, REF, A0, A1, A2, A3, A4, A5, W, B1, B2,
                       C0, C1, C2, C3, C4, C5, H, TM, ST_R, ST_L, RAMP,
-                      LOT_W, LOT_D, SITE_X0, SITE_Y0, GATE, BAY, AISLE, to_site)
+                      LOT_W, LOT_D, SITE_X0, SITE_Y0, GATE, BAY, AISLE, to_site,
+                      AJ_D, AJ_X0, AJ_X1, EAVE, POST, AJ_Y)
 from td_engine import Sheet, View, C, dim_chain, text_w, write_dxf
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-OUT = os.path.join(ROOT, "renders", "pelan_teknikal_rev01")
+REV_TAG = "Rev02"
+OUT = os.path.join(ROOT, "renders", "pelan_teknikal_rev02")
 
 PROJECT = "ANJUNG DANGAU TERAPI"
 PROJECT_SUB = "Pusat Terapi & Urutan Tradisional – Bangunan 2 Tingkat"
@@ -24,8 +26,12 @@ CLIENT = "Mohd Abiddin Bin Ahmad (Pak Su Den)"
 PREPARED_FOR = "Pak Su Den"
 LOCATION = "Batu Pahat, Johor (alamat & no. lot: TBC)"
 DATE = "10.12.2026"
-REV = "Rev. 01"
+REV = "Rev. 02"
 STATUS = "Preliminary Drawing – For Review"
+REVISIONS = [
+    ("01", "10.12.2026", "Pratonton pertama untuk semakan"),
+    ("02", "10.12.2026", "Tambah anjung belakang berbumbung Aras 1"),
+]
 
 DXF_LAYERS = {
     "A-WALL": (7, "Continuous"), "A-WALL-HATCH": (8, "Continuous"), "A-GLAZ": (5, "Continuous"),
@@ -33,7 +39,7 @@ DXF_LAYERS = {
     "A-CURT": (8, "DASHED"), "A-FIXT": (8, "Continuous"), "A-DIM": (5, "Continuous"),
     "A-TEXT": (7, "Continuous"), "A-AREA": (7, "Continuous"), "A-TBC": (1, "Continuous"),
     "A-CIRC": (5, "Continuous"), "L-PLNT": (3, "Continuous"), "L-HARD": (8, "Continuous"),
-    "L-WATR": (4, "Continuous"), "C-PROP": (1, "PHANTOM"), "C-ROAD": (8, "Continuous"),
+    "L-WATR": (4, "Continuous"), "A-ROOF": (7, "DASHED"), "A-ANJG": (7, "Continuous"), "C-PROP": (1, "PHANTOM"), "C-ROAD": (8, "Continuous"),
     "A-SITE": (7, "Continuous"),
 }
 
@@ -126,15 +132,16 @@ def frame(sh, num, title, scale_txt, legend_keys, notes, sheet_i, sheet_n):
     sh.text(x0 + 4, yb + 13, PROJECT, 6.2, bold=True, fill=k)
     sh.text(x0 + 4, yb + 19.5, PROJECT_SUB, 2.9, fill=k)
     # jadual semakan
-    yb -= 19
+    yb -= 23
     sh.line(x0, yb, x1, yb, k, 0.35)
     sh.text(x0 + 2.5, yb + 4.0, "REVISION / SEMAKAN", 2.0, fill=k, bold=True)
-    cols = [x0 + 2.5, x0 + 20, x0 + 45]
+    cols = [x0 + 2.5, x0 + 13, x0 + 33]
     for c_, t in zip(cols, ("REV.", "TARIKH", "PERKARA")):
         sh.text(c_, yb + 8.5, t, 2.0, fill=k, bold=True)
-    sh.text(cols[0], yb + 14, "01", 2.5, fill=k)
-    sh.text(cols[1], yb + 14, DATE, 2.5, fill=k)
-    sh.text(cols[2], yb + 14, "Pratonton pertama untuk semakan", 2.5, fill=k)
+    for i, (r_, d_, t_) in enumerate(REVISIONS):
+        sh.text(cols[0], yb + 13.5 + i * 4.3, r_, 2.3, fill=k, bold=(i == len(REVISIONS) - 1))
+        sh.text(cols[1], yb + 13.5 + i * 4.3, d_, 2.3, fill=k)
+        sh.text(cols[2], yb + 13.5 + i * 4.3, t_, 2.3, fill=k, bold=(i == len(REVISIONS) - 1))
     return y, yb   # ruang kosong antara nota dan semakan
 
 
@@ -231,11 +238,20 @@ def legend_item(sh, key, x, y, wdt):
     elif key == "c_esc":
         _route_key(sh, sw_x, yc, C(m, "c_esc"), (0.6, 0.8))
         t = "Laluan keluar kecemasan – TBC (Bomba)"
+    elif key == "roof":
+        sh.line(sw_x, yc, sw_x + 12, yc, k, 0.3, (2.4, 0.8, 0.5, 0.8))
+        t = f"Garis cucur atap anjung (unjuran {EAVE:.3f} ANDAIAN TBC)"
+    elif key == "post":
+        sh.rect(sw_x + 4.5, yc - 1.5, 3, 3, k, 0.3, k)
+        t = f"Tiang anjung {POST * 1000:.0f}×{POST * 1000:.0f} – ANDAIAN TBC"
+    elif key == "screen":
+        sh.line(sw_x, yc, sw_x + 12, yc, C(m, "land"), 0.6, (0.8, 0.5))
+        t = "Pagar buluh / skrin privasi (Proposal) – TBC"
     elif key.startswith("a_"):
         sh.rect(sw_x, yc - 1.6, 12, 3.2, k, 0.25, C(m, key))
         t = {"a_rawat": "Ruang rawatan", "a_servis": "Servis (tandas/stor)",
              "a_sirk": "Sirkulasi / laluan", "a_zon": "Zon terbuka (kafe/menunggu)",
-             "a_tangga": "Tangga"}[key]
+             "a_tangga": "Tangga", "a_anjung": "Anjung berbumbung (luar dinding)"}[key]
     else:
         t = key
     sh.text(tx, yc + 1.0, t, 2.45, fill=k)
@@ -327,6 +343,8 @@ def draw_level(v, lv, opt):
         v.rect(x0, y0, x1, y1, k, 0.5 if kind == "ext" else 0.4, C(m, "wall_fill"), layer="A-WALL")
         if m == "hp" or opt.get("hatch"):
             v.hatch_rect(x0, y0, x1, y1, k, 0.13, 0.9)
+    if lv.anjung:
+        draw_anjung(v, lv, opt)
     # garis zon (kaunter/produk/ref/sofa) & landai
     for r in lv.rooms:
         if r.kind == "zon":
@@ -355,7 +373,7 @@ def draw_level(v, lv, opt):
         draw_fixtures_only(v, lv)
     # label ruang
     if opt.get("labels", True):
-        for r in lv.rooms:
+        for r in lv.rooms + lv.anjung:
             room_tag(v, r, opt)
         for (x, y, t, kind) in lv.labels:
             v.text(x, y, t, 2.8 if v.scale <= 50 else 2.0, "middle", k, bold=True, layer="A-TEXT")
@@ -368,6 +386,43 @@ def draw_level(v, lv, opt):
             else:
                 x = W + v.mm(17)
             v.text(x, y, t, 2.4 if v.scale <= 50 else 1.8, anc, C(m, "tbc"), layer="A-TBC")
+
+
+def draw_anjung(v, lv, opt):
+    """Anjung belakang berbumbung (Rev. 02): lantai, zon, tiang, cucur atap, pagar buluh."""
+    m = v.mode
+    k = C(m, "black")
+    tb = C(m, "tbc")
+    y0, y1, y2, y3 = AJ_Y
+    big = v.scale <= 50
+    if opt.get("area_fill"):
+        v.rect(AJ_X0, 0, AJ_X1, H, stroke="none", sw=0, fill=C(m, "a_anjung"), layer="A-AREA")
+    # lantai anjung (tepi lantai/aras TBC)
+    v.rect(AJ_X0, 0, AJ_X1, H, k, 0.35, layer="A-ANJG")
+    # sempadan zon (garis putus nipis - bukan dinding)
+    for yy in (y1, y2):
+        v.line(AJ_X0, yy, AJ_X1, yy, C(m, "grey"), 0.25, (3.0, 1.0, 0.6, 1.0), layer="A-ANJG")
+    # tiang 150x150 di tepi luar, pada hujung & sempadan zon
+    for yy in (y0, y1, y2, y3):
+        ya = min(max(yy - POST / 2, 0), H - POST)
+        v.rect(AJ_X1 - POST, ya, AJ_X1, ya + POST, k, 0.3, k, layer="A-ANJG")
+    # garis cucur atap (unjuran luar)
+    xr = AJ_X1 + EAVE
+    v.poly([(AJ_X0, y0), (xr, y0), (xr, y3), (AJ_X0, y3)], k, 0.3, dash=(2.4, 0.8, 0.5, 0.8), layer="A-ROOF")
+    # pagar buluh / skrin privasi mandian aura (Proposal; kedudukan TBC)
+    for it in lv.furn:
+        if it[0] == "screen":
+            _, sx0, sy0, sx1, sy1 = it
+            off = 0.08
+            v.poly([(sx0 + 0.05, sy0 + off), (sx1 - POST - 0.02, sy0 + off), (sx1 - POST - 0.02, sy1 - off)],
+                   C(m, "land"), 0.6, dash=(0.8, 0.5), layer="L-PLNT")
+    if not opt.get("ext_notes", True):
+        return
+    s_ = 2.2 if big else 1.6
+    v.text(AJ_X0 + AJ_D / 2, y3 + v.mm(18 if big else 4.5), "ANJUNG BELAKANG BERBUMBUNG – ARAS 1", 3.0 if big else 2.0, "middle",
+           k, bold=True, layer="A-TEXT")
+    v.text(AJ_X0 + AJ_D / 2, y3 + v.mm(15 if big else 1.5), f"dalam {f_len(AJ_D)} ANDAIAN TBC · lantai, aras & bumbung TBC",
+           s_, "middle", tb, layer="A-TBC")
 
 
 def draw_door(v, d):
@@ -495,6 +550,39 @@ def draw_furniture(v, lv, full=True):
                 v.line(x0, y1, x1, y0, f, 0.15, layer="A-FURN")
         elif kind == "wc":
             draw_wc(v, *item[1:5])
+        elif kind == "washer" and full:
+            _, x0, y0, x1, y1 = item
+            v.rect(x0, y0, x1, y1, f, 0.3, layer="A-FURN")
+            v.circle((x0 + x1) / 2, (y0 + y1) / 2, 0.21, f, 0.25, layer="A-FURN")
+        elif kind == "lines" and full:
+            _, x0, y0, x1, y1, n = item
+            for i in range(n):
+                xx = x0 + i * (x1 - x0) / (n - 1)
+                v.line(xx, y0, xx, y1, f, 0.2, (1.0, 0.6), layer="A-FURN")
+            for yy in (y0, y1):
+                v.line(x0 - 0.1, yy, x1 + 0.1, yy, f, 0.35, layer="A-FURN")
+            if v.scale <= 50:
+                v.text((x0 + x1) / 2, y0 - 0.22, "ampaian (4 tali)", 1.9, "middle", f, layer="A-FURN")
+        elif kind == "pantry" and full:
+            _, x0, y0, x1, y1 = item
+            v.rect(x0, y0, x1, y1, f, 0.3, layer="A-FURN")
+            v.rect(x0 + 0.1, y0 + 0.35, x1 - 0.1, y0 + 0.85, f, 0.25, layer="A-FURN")
+            v.circle((x0 + x1) / 2, y0 + 0.6, 0.06, f, 0.2, layer="A-FURN")
+            if v.scale <= 50:
+                v.text(x1 + 0.08, y1 - 0.25, "kabinet + sinki", 1.9, "start", f, layer="A-FURN")
+        elif kind == "table4" and full:
+            _, x, y = item
+            v.rect(x - 0.375, y - 0.6, x + 0.375, y + 0.6, f, 0.3, layer="A-FURN")
+            for dx_ in (-0.62, 0.62):
+                for dy_ in (-0.3, 0.3):
+                    v.rect(x + dx_ - 0.2, y + dy_ - 0.2, x + dx_ + 0.2, y + dy_ + 0.2, f, 0.22, layer="A-FURN")
+        elif kind == "tub" and full:
+            _, x, y = item
+            v.rect(x - 0.4, y - 0.85, x + 0.4, y + 0.85, f, 0.3, layer="A-FURN")
+            v.rect(x - 0.32, y - 0.77, x + 0.32, y + 0.77, f, 0.2, layer="A-FURN")
+            v.circle(x, y + 0.62, 0.05, f, 0.2, layer="A-FURN")
+            if v.scale <= 50:
+                v.text(x + 0.55, y, "tab / kolah mandian (TBC)", 1.9, "start", f, rot=-90, layer="A-FURN")
 
 
 def draw_fixtures_only(v, lv):
@@ -534,6 +622,9 @@ def room_tag(v, r, opt):
         cx, cy = x0 + 1.4, y0 - 0.35
     if r.code == "2.09":
         cx = x1 + v.mm(2)
+    if r.kind == "anjung":
+        cx = (x0 + x1) / 2 - 0.05
+        cy = {"1.13": y1 - 0.55, "1.14": y1 - 0.55, "1.15": y0 + 1.15}[r.code]
     w_avail = (x1 - x0) * v.k - 2
     rot = 0
     if r.code in ("1.10",):
@@ -597,7 +688,11 @@ def level_dims(v, lv, detail=3):
     g = v.mm(11)
     # bawah
     if detail >= 3:
-        dim_chain(v, xb, "x", -v.mm(9), 0, f_len, label="(1) DALAMAN")
+        if lv.anjung:
+            dim_chain(v, xb + [AJ_X1, AJ_X1 + EAVE], "x", -v.mm(9), 0, f_len, label="(1) DALAMAN",
+                      tbc_idx=(len(xb) - 1, len(xb)))
+        else:
+            dim_chain(v, xb, "x", -v.mm(9), 0, f_len, label="(1) DALAMAN")
     if detail >= 2:
         x2 = [0]
         for d in lv.doors:
@@ -610,6 +705,17 @@ def level_dims(v, lv, detail=3):
         dim_chain(v, [0, (C1 + C2) / 2, (C3 + C4) / 2, H], "y", -v.mm(9) - g, 0, f_len, label="(2)")
     dim_chain(v, [0, W], "x", -v.mm(9) - 2 * g, 0, lambda L: f_len(L, True) + " KESELURUHAN",
               tsize=3.0, label="(3)")
+    xr = W + v.mm(9)           # kedudukan rantai kanan
+    if lv.anjung:
+        # anjung: dalam + cucur atap (bawah) ; zon (kanan) ; keseluruhan termasuk anjung
+        if detail < 3:
+            dim_chain(v, [W, AJ_X1, AJ_X1 + EAVE], "x", -v.mm(9), 0, f_len, tbc_idx=(0, 1))
+        dim_chain(v, [0, AJ_X1], "x", -v.mm(9) - 3 * g, 0,
+                  lambda L: f_len(L, True) + " KESELURUHAN TERMASUK ANJUNG (ANDAIAN)", tsize=2.6,
+                  tbc_idx=(0,))
+        xr = AJ_X1 + EAVE + v.mm(9)
+        dim_chain(v, list(AJ_Y), "y", xr, AJ_X1 + EAVE, f_len)
+        xr += g
     # kiri
     if detail >= 3:
         dim_chain(v, yb, "y", -v.mm(9), 0, f_len, label="(1)")
@@ -621,7 +727,7 @@ def level_dims(v, lv, detail=3):
         dim_chain(v, xb, "x", H + v.mm(9), H, f_len)
         # kanan: tandas / tangga
         yr = [0, C0, C1, C2, ST_R[3], C3, C4, TM, TM + TI, C5, H]
-        dim_chain(v, yr, "y", W + v.mm(9), W, f_len)
+        dim_chain(v, yr, "y", xr, (AJ_X1 + EAVE) if lv.anjung else W, f_len)
 
 
 def room_dims(v, lv):
@@ -647,6 +753,9 @@ def room_dims(v, lv):
         dim_chain(v, [RAMP[0], RAMP[2]], "x", RAMP[3] + 0.35, RAMP[3], f_len, tbc_idx=(0,))
         # koridor
         dim_chain(v, [C2, C3], "y", A2 + 1.2, A2, f_len)
+        # anjung: mesin basuh / kabinet pantri / tab (saiz tipikal ANDAIAN)
+        y0, y1, y2, y3 = AJ_Y
+        dim_chain(v, [AJ_X0, AJ_X1], "x", y1 + 0.35, y1, f_len, tbc_idx=(0,), tsize=2.2)
     else:
         xs = [B2 + i * ft(8) for i in range(5)]
         dim_chain(v, xs, "x", C5 - 0.45, C5 - ft(10), f_len)
@@ -681,10 +790,10 @@ def sheet_plan(kind, lv, mode, num, sheet_i, sheet_n, dxf_ents):
         "A-004": ["wall", "glz", "door", "furn", "curtain", "stair", "tbc"],
     }[kind]
     if lv.n == 1:
-        legends = [k for k in legends if k != "glz"]
+        legends = [k for k in legends if k != "glz"] + ["roof", "post", "screen"]
     notes = base_notes(kind, lv)
     _, free_bottom = frame(sh, num, title, "1:50 @ A1  |  1:100 @ A3", legends, notes, sheet_i, sheet_n)
-    ox, oy = 150.0, 405.0
+    ox, oy = 136.0, 405.0
     v = View(sh, ox, oy, 50, dxf=dxf_ents, dxf_off=(0.0, 0.0 if lv.n == 1 else -20.0))
     opt = dict(furn=(kind == "A-004"), labels=True, tags=True, curtains=True,
                furn_full=(kind == "A-004"))
@@ -720,7 +829,7 @@ def grid_lines(v, lv):
     xs = [TE / 2, (A1 + A2) / 2 if lv.n == 1 else (B1 + B2) / 2, (A3 + A4) / 2, W - TE / 2]
     ys = [TE / 2, (C1 + C2) / 2, (C3 + C4) / 2, H - TE / 2]
     top = H + v.mm(30)
-    right = W + v.mm(30)
+    right = (AJ_X1 + EAVE + v.mm(36)) if lv.anjung else W + v.mm(30)
     for i, x in enumerate(xs):
         v.line(x, -v.mm(2), x, top, k, 0.13, (6, 1.5, 1, 1.5), layer="A-GRID")
         v.circle(x, top + v.mm(3.5), v.mm(3.5), C(m, "black"), 0.25, "#ffffff", layer="A-GRID")
@@ -729,7 +838,7 @@ def grid_lines(v, lv):
         v.line(-v.mm(2), y, right, y, k, 0.13, (6, 1.5, 1, 1.5), layer="A-GRID")
         v.circle(right + v.mm(3.5), y, v.mm(3.5), C(m, "black"), 0.25, "#ffffff", layer="A-GRID")
         v.text(right + v.mm(3.5), y, "ABCD"[j], 3.0, "middle", C(m, "black"), valign="mid", layer="A-GRID")
-    v.text(W + v.mm(12), H + v.mm(36), "Garis grid = garis tengah dinding (T) – grid struktur/tiang TBC",
+    v.text(W + v.mm(12) + (AJ_D if lv.anjung else 0), H + v.mm(36), "Garis grid = garis tengah dinding (T) – grid struktur/tiang TBC",
            2.2, "start", C(m, "tbc"), italic=True, layer="A-TBC")
 
 
@@ -739,6 +848,9 @@ def key_plan(sh, x, y, lv):
     k = C(m, "black")
     v = View(sh, x, y, 400)
     v.rect(0, 0, W, H, k, 0.3, C(m, "light"))
+    if lv.anjung:
+        v.rect(AJ_X0, 0, AJ_X1, H, k, 0.25, C(m, "a_anjung"))
+        v.line(AJ_X1 + EAVE, 0, AJ_X1 + EAVE, H, k, 0.2, (1.2, 0.5))
     v.text(W / 2, H / 2, f"ARAS {lv.n}", 2.4, "middle", k, bold=True, valign="mid")
     sh.text(x, y - H * v.k - 2.5, "PELAN KUNCI (1:400)", 2.2, fill=k, bold=True)
     v.text(W / 2, -v.mm(3.5), "Sisi PINTU masuk", 1.8, "middle", k)
@@ -782,6 +894,12 @@ def base_notes(kind, lv):
                  "penerbangan (tinggi aras TBC). Perlu reka bentuk tangga – lihat A-008.")
         n.append("!Laluan tangga + landai kerusi roda: lebar 1.200 ANDAIAN; aras lantai, kecerunan & "
                  "pintu masuk landai TBC.")
+        n.append(f"!REV. 02 – Anjung belakang berbumbung (arahan pemilik): Ruang Mandian Aura / Ruang Makan "
+                 f"Staf (Pantri) / Ruang Mesin Basuh & Sidai Kain. Dalam {f_len(AJ_D)} ANDAIAN; panjang = "
+                 f"dinding belakang {f_len(H)} (T); sempadan zon ikut garis tengah sekatan (T). Urutan zon, "
+                 f"tiang, cucur atap, aras lantai & jenis bumbung TBC.")
+        n.append("Anjung = luar dinding (separuh terbuka) – TIDAK dimasukkan dalam GFA tertutup; "
+                 "dilapor berasingan dalam A-006.")
     else:
         n.append("!Aras 2: dinding luar kaca berbingkai (panel kecil) mengikut Proposal; tebal & modul "
                  "bingkai TBC. Garis bingkai yang dilukis ialah indikatif.")
@@ -811,6 +929,8 @@ def sheet_circulation(L1, L2, mode, num, si, sn, dxf_ents):
         "Proposal: rawatan OKU/warga emas di Aras 1 berhampiran tandas, dengan laluan landai.",
         "!Laluan keluar kecemasan, jarak perjalanan, lebar tangga & pintu keluar perlu disemak "
         "mengikut UBBL/Bomba – TBC. Lakaran hanya menunjukkan 2 pintu luar di Aras 1 (D1, D7).",
+        "Rev. 02: pintu belakang D7 kini keluar ke anjung belakang berbumbung (pantri staf). "
+        "Laluan pelanggan ke Ruang Mandian Aura (dari dalam / dari luar) – TBC.",
         "!Aras 2 tidak mempunyai tangga keluar luaran dalam lakaran – TBC.",
         "Skala 1:100 @ A1 (1:200 @ A3).",
     ]
@@ -844,15 +964,22 @@ def sheet_circulation(L1, L2, mode, num, si, sn, dxf_ents):
                            (A0 + 4.5, C3 - 0.6), (A4 + 0.75, C3 - 0.6), (A4 + 0.75, C4 + 0.7)], co,
                         (1.5, 0.8, 0.4, 0.8))
             # staf: pintu belakang -> stor
-            arrow_path(v, [(W + 1.5, C2 + ft(7) + 0.3 + DW / 2), (A5 - 0.4, C2 + ft(7) + 0.3 + DW / 2),
+            dy7 = C2 + ft(7) + 0.3 + DW / 2
+            arrow_path(v, [(AJ_X0 + 2.0, AJ_Y[1] + 0.6), (AJ_X0 + 2.0, dy7), (A5 - 0.4, dy7),
                            (A4 + 0.75, C2 + 2.6), (A4 + 0.75, C1 - 0.7)], cs, (3.0, 1.0))
+            arrow_path(v, [(AJ_X0 + 1.2, dy7 + 0.2), (AJ_X0 + 1.2, AJ_Y[2] + 1.0)], cs, (3.0, 1.0))
+            arrow_path(v, [(AJ_X0 + 2.6, dy7 - 0.5), (AJ_X0 + 2.6, AJ_Y[1] - 1.0)], cs, (3.0, 1.0))
             # kecemasan
             arrow_path(v, [(A2 + 2.0, C4 + 0.6), (A2 + 2.0, mid + 0.5), (A0 + 2.5, mid + 0.5),
                            (A0 + 1.0, C0 + 1.0), (d1x, -0.9)], ce, (0.6, 0.8))
             arrow_path(v, [(A2 + 5.5, C0 + 3.5), (A0 + ft(38) + 0.2, C1 + 0.4), (A4 - 0.6, mid + 0.9),
-                           (W + 1.2, mid + 0.9)], ce, (0.6, 0.8))
+                           (AJ_X1 + EAVE + 0.8, mid + 0.9)], ce, (0.6, 0.8))
             v.text(-1.7, RAMP[1] + 0.4, "OKU (dari luar?) TBC", 1.8, "end", co)
-            v.text(W + 1.7, C2 + ft(7) + 0.75, "STAF", 1.8, "start", cs, bold=True)
+            v.text(AJ_X0 + 1.85, AJ_Y[1] + 0.95, "STAF", 1.8, "end", cs, bold=True)
+            for r in lv.anjung:
+                x0, y0, x1, y1 = r.rect
+                v.text((x0 + x1) / 2, (y0 + 0.3) if r.code == "1.14" else (y1 - 0.45), r.name.replace("RUANG ", "").replace(" & SIDAI KAIN", "\n& SIDAI KAIN"),
+                       1.5, "middle", C(mode, "black"), bold=True)
             v.text(d1x, -1.9, "MASUK (D1)", 1.9, "middle", cp, bold=True)
         else:
             # wanita: tangga kiri -> D8 -> ruang wanita -> tandas 3
@@ -881,7 +1008,7 @@ def sheet_circulation(L1, L2, mode, num, si, sn, dxf_ents):
         ("Pelanggan wanita", "Tangga 1 (kiri, TBC) → D8 → Ruang Rawatan Wanita (bertutup) → Tandas 3"),
         ("Pelanggan lelaki", "Tangga 2 (kanan) → ruang terbuka → kubikel berlangsir → Tandas 4"),
         ("OKU / warga emas", "Laluan tangga + landai → kafe → koridor → Bilik Rawatan Aras 1 / Tandas 2"),
-        ("Staf / servis", "Pintu belakang D7 → stor kabinet (D4) → bilik rawatan; dobi & sidaian di luar belakang"),
+        ("Staf / servis", "Anjung belakang (pantri, dobi & sidaian, mandian aura) ↔ pintu belakang D7 → stor kabinet (D4) → bilik"),
         ("Kecemasan", "Aras 1 → D1 / D7. Aras 2 → tangga dalaman sahaja (TBC – semakan Bomba)"),
     ]
     for i, (a, b) in enumerate(rows):
@@ -894,14 +1021,16 @@ def sheet_circulation(L1, L2, mode, num, si, sn, dxf_ents):
 def sheet_area(rows, summ, L1, L2, mode, num, si, sn):
     sh = Sheet(mode=mode)
     k = C(mode, "black")
-    legends = ["a_rawat", "a_servis", "a_sirk", "a_tangga", "derived", "tbc"]
+    legends = ["a_rawat", "a_servis", "a_sirk", "a_tangga", "a_zon", "a_anjung", "derived", "tbc"]
     notes = [
         "Luas bilik = luas bersih dalaman (muka dalam dinding). Luas kasar (GFA) = muka luar ke muka luar.",
         "Kiraan dari nilai penuh: m = ft × 0.3048; m² = ft² × 0.09290304; dibundar hanya pada paparan.",
         "Semakan tertutup: Σ ruang + dinding dalaman + bukaan pintu = luas dalaman (ralat 0.00 m² kedua-dua aras).",
         "!Semua ukuran ialah TERBITAN (T) – luas akan berubah jika ukuran sebenar diberi.",
         "!Keluasan tanah 95' × 970' daripada bahan tapak terdahulu – unit & sumber TBC; tiada pelan ukur.",
-        "Excel: Jadual_Keluasan_ADT_Rev01.xlsx (formula boleh disemak).",
+        "!Rev. 02: anjung belakang berbumbung 1.13–1.15 dilapor berasingan – TIDAK termasuk GFA & "
+        "semakan tertutup (luar dinding). Dalam anjung ANDAIAN TBC.",
+        f"Excel: Jadual_Keluasan_ADT_{REV_TAG}.xlsx (formula boleh disemak).",
     ]
     frame(sh, num, "JADUAL KELUASAN (AREA SCHEDULE)", "1:100 @ A1 (pelan kod)  |  Jadual: tiada skala",
           legends, notes, si, sn)
@@ -970,6 +1099,8 @@ def sheet_area(rows, summ, L1, L2, mode, num, si, sn):
         ("Tangga (semua)", stairs, False),
         ("Sirkulasi: koridor Aras 1 + ruang terbuka/laluan Aras 2 (+bukaan pintu)", summ["circ1"] + summ["circ2"], False),
         ("Zon terbuka Aras 1 (kafe, menunggu, kaunter, produk, ref.)", rows[6]["area"], False),
+        ("Anjung belakang berbumbung 1.13–1.15 (luar GFA) – ANDAIAN", summ["anjung"], True),
+        (f"Luas bumbung anjung termasuk cucur {EAVE:.3f} – ANDAIAN", summ["aj_roof"], True),
         ("Kawasan luar bangunan dalam lot (tanah − tapak bangunan) – TBC", land - summ["gfa"], True),
         ("Landskap lembut / keras / parkir – belum boleh dikira (tiada ukur tapak)", None, True),
     ]
@@ -989,7 +1120,7 @@ def sheet_area(rows, summ, L1, L2, mode, num, si, sn):
                   f"Tandas: 4.  (ikut lakaran)", 3.0, fill=k, bold=True)
     # pelan kunci berwarna
     for i, lv in enumerate((L1, L2)):
-        ox, oy = 452, 200 + i * 175
+        ox, oy = 428, 200 + i * 175
         v = View(sh, ox, oy, 100)
         draw_level(v, lv, dict(furn=False, labels=False, curtains=False, ext_notes=False, area_fill=True))
         if lv.n == 1:
@@ -1005,13 +1136,18 @@ def sheet_area(rows, summ, L1, L2, mode, num, si, sn):
             else:
                 v.text((x0 + x1) / 2, (y0 + y1) / 2, r.code, 2.8, "middle", k, valign="mid", bold=True)
         if lv.n == 1:
+            for r in lv.anjung:
+                x0, y0, x1, y1 = r.rect
+                v.text((x0 + x1) / 2, (y0 + y1) / 2, r.code, 2.8, "middle", k, valign="mid", bold=True)
             v.text((A0 + A1) / 2, C0 + ft(26), "1.11", 2.8, "middle", k, valign="mid", bold=True)
             v.text((A1 + A5) / 2, (C2 + C3) / 2, "1.12", 2.8, "middle", k, valign="mid", bold=True)
         else:
             v.text((A1 + A5) / 2, (C2 + C3) / 2, "2.10", 2.8, "middle", k, valign="mid", bold=True)
         sh.text(ox, oy - H * 10 - 5, f"ARAS {lv.n} – kod ruang (1:100 @ A1)", 3.2, fill=k, bold=True)
-    sh.text(452, 392, f"Bangunan (T): {f_len(W, True)} × {f_len(H, True)}", 3.0, fill=k, bold=True)
-    sh.text(452, 398, f"GFA setingkat {f_area(summ['gfa'])}", 3.0, fill=k, bold=True)
+    sh.text(428, 392, f"Bangunan (T): {f_len(W, True)} × {f_len(H, True)}", 3.0, fill=k, bold=True)
+    sh.text(428, 398, f"GFA setingkat {f_area(summ['gfa'])}", 3.0, fill=k, bold=True)
+    sh.text(428, 404, f"+ Anjung belakang (1.13–1.15): {f_len(AJ_D, True)} × {f_len(H, True)} – ANDAIAN",
+            3.0, fill=C(mode, "tbc"), bold=True)
     return sh
 
 
@@ -1053,6 +1189,11 @@ def site_base(v, mode, show_land=True, depth=52.0, detail=1, road=True):
 
 def building_on_site(v, mode, fill=True):
     k = C(mode, "black")
+    # anjung belakang berbumbung (Rev. 02)
+    aj = [to_site(AJ_X0, 0), to_site(AJ_X1, 0), to_site(AJ_X1, H), to_site(AJ_X0, H)]
+    v.poly(aj, k, 0.3, C(mode, "a_anjung"), True, layer="A-SITE")
+    ev = [to_site(AJ_X0, 0), to_site(AJ_X1 + EAVE, 0), to_site(AJ_X1 + EAVE, H), to_site(AJ_X0, H)]
+    v.poly(ev, k, 0.25, dash=(2.4, 0.8, 0.5, 0.8), layer="A-SITE")
     corners = [to_site(0, 0), to_site(W, 0), to_site(W, H), to_site(0, H)]
     v.poly(corners, k, 0.6, C(mode, "wall_fill") if fill else "#ffffff", True, layer="A-SITE")
     if mode == "hp" and fill:
@@ -1079,8 +1220,8 @@ def sheet_site(mode, num, si, sn, dxf_ents):
         "!Bilangan parkir: 5–6 atau 10 petak disebut – TBC. Ditunjukkan 6 petak + 4 petak pilihan (putus-putus).",
         "!Pokok besar di bucu hadapan-kiri (SS07) – kedudukan anggaran; bercanggah dengan petak P1 – TBC.",
         "!Lebar lot 95 ft & panjang 970 ft daripada bahan terdahulu – unit/sumber TBC.",
-        "Proposal: bangunan diletak serong supaya pemandangan belakang kelihatan – TIDAK dilukis "
-        "(perlu persetujuan; lihat A-008).",
+        "!Rev. 02: fail baharu 'PLAN tapak.png' – bangunan lebih ke dalam lot & SERONG (±40–45°, anggaran "
+        "dari lakaran). BELUM dikemas kini pada helaian ini – akan dibuat selepas pelan bangunan disahkan.",
     ]
     frame(sh, num, "PELAN INDUK TAPAK (MASTER SITE PLAN) – SKEMATIK", "1:200 @ A1  |  1:400 @ A3",
           legends, notes, si, sn)
@@ -1102,7 +1243,8 @@ def sheet_site(mode, num, si, sn, dxf_ents):
     v.text(dx + 1.9, dy - 0.5, "PINTU MASUK (D1)", 2.7, "start", k, bold=True)
     # orientasi sisi bangunan
     v.text(cx, by0 - 1.2, "sisi kafe / meja kafe luar", 2.5, "middle", k, italic=True)
-    v.text(cx, by1 + 0.9, "sisi servis (dobi, mandian aura) – belakang", 2.5, "middle", k, italic=True)
+    v.text(cx, by1 + AJ_D / 2 + 0.6, "ANJUNG BELAKANG BERBUMBUNG (Rev. 02)", 2.4, "middle", k, bold=True)
+    v.text(cx, by1 + AJ_D / 2 - 1.0, "mandian aura · pantri staf · mesin basuh & sidai kain", 2.2, "middle", k)
     # lorong pemanduan & parkir
     ay0, ay1 = 5.5, 5.5 + AISLE
     v.rect(0.2, 0.0, LOT_W - 0.2, ay1, C(mode, "grey"), 0.2, C(mode, "gravel"), layer="L-HARD")
@@ -1138,11 +1280,6 @@ def sheet_site(mode, num, si, sn, dxf_ents):
     v.circle(1.6, 2.2, 0.35, C(mode, "land"), 0.3, layer="L-PLNT")
     v.text(-7.5, 4.9, "Pokok besar sedia ada\n(SS07) – kedudukan TBC", 2.5, "end", tb)
     # zon belakang & lain-lain
-    v.rect(bx0, by1 + 1.8, bx0 + 5.5, by1 + 6.3, tb, 0.3, dash=(2, 0.8), layer="A-TBC")
-    v.text(bx0 + 2.75, by1 + 4.05, "Ruang mandian aura\n(pagar buluh) – TBC", 2.4, "middle", tb, valign="mid")
-    v.rect(bx0 + 6.3, by1 + 0.4, bx1, by1 + 3.6, tb, 0.3, dash=(2, 0.8), layer="A-TBC")
-    v.text((bx0 + 6.3 + bx1) / 2, by1 + 2.0, "Anjung dobi: mesin basuh & sidaian – TBC", 2.4, "middle", tb,
-           valign="mid")
     v.rect(19.0, 25.5, 27.5, 35.5, tb, 0.3, dash=(2, 0.8), layer="A-TBC")
     v.text(23.25, 30.5, "ZON TAMAN HERBA\n(lokasi ditanda\npemilik) – TBC", 2.5, "middle", tb, valign="mid")
     v.text(LOT_W / 2, depth - 3.0, "Unit VIP kayu cengal (fasa kemudian) – di belakang tapak, lokasi TBC ↑", 2.0,
@@ -1204,8 +1341,8 @@ def sheet_landscape(mode, num, si, sn, dxf_ents):
         "bunga tahi ayam (0:47:50–0:50:05). Kedudukan indikatif.",
         "Batas taman herba selebar 2 ft = 0.610 m (Proposal 1:39:51). Lokasi ditanda oleh pemilik – TBC.",
         "!Kolam ikan rendam kaki (fish spa): 'perlu dibincangkan' – saiz & lokasi TBC (dekat kafe & pintu masuk).",
-        "!Ruang mandian aura (pagar buluh & pokok menjalar), anjung dobi, tangki tuaian air hujan – "
-        "di belakang bangunan; saiz & kedudukan TBC.",
+        "!Rev. 02: mandian aura, pantri staf, mesin basuh & sidai kain kini di bawah ANJUNG BELAKANG "
+        "berbumbung (rujuk A-002.1). Pagar buluh & tangki air hujan – saiz & kedudukan TBC.",
         "Skala 1:100 @ A1 (1:200 @ A3). Skematik – tiada ukur tapak.",
     ]
     frame(sh, num, "PELAN LANDSKAP & SUSUN ATUR LUARAN", "1:100 @ A1  |  1:200 @ A3", legends, notes, si, sn)
@@ -1274,18 +1411,22 @@ def sheet_landscape(mode, num, si, sn, dxf_ents):
     v.text(hx0 + 3.75, hy0 + 4 * (ft(2) + 0.6) + 0.5, "TAMAN HERBA – batas 0.610 (2 ft), lorong 0.600 (ANDAIAN)",
            1.7, "middle", tb)
     dim_chain(v, [hy0, hy0 + ft(2)], "y", hx0 + 7.5 + 0.8, hx0 + 7.5, f_len, tsize=1.7)
-    # belakang: mandian aura, dobi, tangki
-    ax0, ay0_ = bx0 + 0.2, by1 + 1.6
-    v.rect(ax0, ay0_, ax0 + 5.0, ay0_ + 4.5, lc, 0.6, dash=(0.8, 0.5), layer="L-PLNT")
-    for i in range(14):
-        v.circle(ax0 + 0.2 + i * 0.35, ay0_ + 4.5, 0.15, lc, 0.2)
-    v.text(ax0 + 2.5, ay0_ + 2.25, "RUANG MANDIAN AURA\npagar buluh + pokok menjalar\n(saiz TBC)", 1.6,
-           "middle", tb, valign="mid")
-    v.rect(ax0 + 6.0, by1 + 0.3, bx1 - 0.3, by1 + 3.2, k, 0.3, C(mode, "hard"), dash=(2, 0.8))
-    v.text((ax0 + 6.0 + bx1) / 2, by1 + 1.75, "ANJUNG DOBI: mesin basuh &\nsidaian berbumbung (TBC)", 1.6,
-           "middle", tb, valign="mid")
-    v.circle(bx1 - 1.0, by1 + 4.4, 0.7, C(mode, "water"), 0.3, C(mode, "water_fill"))
-    v.text(bx1 + 0.0, by1 + 4.4, "Tangki air hujan\n(cadangan, TBC)", 1.5, "start", tb, valign="mid")
+    # belakang: anjung berbumbung (Rev. 02) - mandian aura / pantri staf / dobi
+    aby = by1 + AJ_D + EAVE
+    zl = ["DOBI & SIDAI", "PANTRI STAF", "MANDIAN AURA"]
+    for i in range(3):
+        p0, p1 = to_site(AJ_X0, AJ_Y[i]), to_site(AJ_X1, AJ_Y[i + 1])
+        if i:
+            v.line(p0[0], by1, p0[0], by1 + AJ_D, C(mode, "grey"), 0.25, (2.0, 0.8))
+        v.text((p0[0] + p1[0]) / 2, by1 + AJ_D / 2, zl[i], 1.6, "middle", k, bold=True, valign="mid")
+    v.text(cx, aby + 0.5, "ANJUNG BELAKANG BERBUMBUNG (Rev. 02) – rujuk A-002.1", 1.7, "middle", k, bold=True)
+    pa = to_site(AJ_X1, AJ_Y[3])[0]
+    for i in range(int((to_site(AJ_X1, AJ_Y[2])[0] - pa) / 0.35)):
+        v.circle(pa + 0.2 + i * 0.35, aby + 0.15 - 0.6, 0.13, lc, 0.2)
+    v.text(pa + 0.2, by1 + AJ_D + EAVE + 1.5, "pagar buluh + pokok menjalar (mandian aura) – TBC", 1.5,
+           "start", tb)
+    v.circle(bx1 - 1.0, aby + 2.6, 0.7, C(mode, "water"), 0.3, C(mode, "water_fill"))
+    v.text(bx1 + 0.0, aby + 2.6, "Tangki air hujan\n(cadangan, TBC)", 1.5, "start", tb, valign="mid")
     # pokok cempaka & penghalau nyamuk
     trees = [(1.6, 2.2, 2.4, "sedia ada TBC")]
     for (tx_, ty_) in [(1.2, 16), (1.2, 22), (1.2, 28), (16.5, 20.5), (16.5, 26.5), (13.0, 38.5), (6.0, 40.0),
@@ -1297,7 +1438,7 @@ def sheet_landscape(mode, num, si, sn, dxf_ents):
     v.text(-1.0, 4.9, "Pokok besar sedia ada\n(SS07) – TBC", 1.7, "end", tb)
     v.text(-1.0, 22.0, "Cempaka (putih/kuning/ungu)\n– kedudukan indikatif", 1.7, "end", lc)
     # pagar tanaman penghalau nyamuk di sekeliling bangunan
-    for (xa, ya, xb_, yb_) in [(bx0 - 0.6, by0, bx0 - 0.6, by1), (bx0, by1 + 0.15, bx1, by1 + 0.15)]:
+    for (xa, ya, xb_, yb_) in [(bx0 - 0.6, by0, bx0 - 0.6, by1 + AJ_D + EAVE)]:
         n = int(max(abs(xb_ - xa), abs(yb_ - ya)) / 0.6)
         for i in range(n + 1):
             v.circle(xa + (xb_ - xa) * i / max(n, 1), ya + (yb_ - ya) * i / max(n, 1), 0.22, lc, 0.2, lf)
@@ -1375,14 +1516,20 @@ DISCREPANCIES = [
      f"Blok tajuk: KLIEN = {CLIENT}; DISEDIAKAN UNTUK = Pak Su Den.", "Sahkan nama klien untuk blok tajuk."),
     ("D15", "Dimensi lot", "95 × 970 (diandaikan kaki) dari bahan terdahulu; tiada pelan ukur/geran; arah utara tiada.",
      "Digunakan sebagai TBC sahaja.", "Beri pelan ukur / geran / pin lokasi."),
-    ("D16", "Ruang 'mesin staf'", "Teks lakaran 'Ruang mesin staff / ruang mandian aura' dan 'mesin basuh & sidaian' – di luar dinding kanan.",
-     "Ditafsir sebagai zon luar belakang (TBC).", "Sahkan maksud & saiz."),
+    ("D16", "Anjung belakang (Rev. 02)", "Lakaran: 'ruang mesin staff / mandian aura' & 'mesin basuh & sidaian' di luar dinding kanan. "
+     "Arahan pemilik Rev. 02: Mandian Aura / Makan Staf (Pantri) / Mesin Basuh & Sidai Kain di bawah bumbung (anjung) belakang Aras 1.",
+     f"Anjung dilukis sepanjang dinding belakang, dalam {f_len(AJ_D)} ANDAIAN; zon atas→bawah ikut urutan arahan.",
+     "Sahkan dalam anjung, urutan zon, privasi mandian aura, aras lantai, bumbung & bekalan air/longkang."),
     ("D17", "Keluasan besar", f"Keluasan terbitan {2 * W * H:.2f} m² (2 aras) – mungkin melebihi bajet ±RM200,000.",
      "Dilapor sahaja.", "Semak dengan kontraktor."),
+    ("D18", "Kedudukan bangunan (tapak)", "Fail baharu 'PLAN tapak.png': bangunan lebih ke dalam lot & serong (anggaran ±40–45°); tiada ukuran.",
+     "Belum dikemas kini pada A-001/A-007 (fokus pelan bangunan dahulu – arahan pemilik).",
+     "Beri anjakan dari jalan/sempadan & sudut serong; sisi mana menghadap jalan."),
 ]
 
 QC = [
-    ("Semua bahan Drive dibaca (2 fail: Proposal .docx, Plan Anjung.pdf)", "LULUS"),
+    ("Semua bahan Drive dibaca (3 fail: Proposal .docx, Plan Anjung.pdf, PLAN tapak.png)", "LULUS"),
+    ("Rev. 02: anjung belakang ditambah tanpa ubah susun atur dalaman", "LULUS"),
     ("Lakaran diputar 180° & dibaca untuk Aras 1 dan Aras 2", "LULUS"),
     ("Susun atur & bilangan katil lakaran dikekalkan tanpa ubah", "LULUS"),
     ("Tiada ukuran direka sebagai 'disahkan' – semua ditanda (T)/ANDAIAN/TBC", "LULUS"),
@@ -1450,7 +1597,7 @@ def sheet_cover(rows, summ, mode, num, si, sn):
     x = 40
     sh.text(x, 60, PROJECT, 16, fill=k, bold=True)
     sh.text(x, 72, PROJECT_SUB, 6, fill=k)
-    sh.text(x, 84, "SET LUKISAN TEKNIKAL ARKITEK 2D – REV. 01 (PRATONTON)", 5, fill=k, bold=True)
+    sh.text(x, 84, "SET LUKISAN TEKNIKAL ARKITEK 2D – REV. 02 (PRATONTON)", 5, fill=k, bold=True)
     sh.text(x, 92, f"{STATUS}  ·  {DATE}  ·  Disediakan untuk: {PREPARED_FOR}", 3.4, fill=tb, bold=True)
     y = 110
     sh.text(x, y, "SENARAI LUKISAN", 4.0, fill=k, bold=True)
@@ -1467,7 +1614,9 @@ def sheet_cover(rows, summ, mode, num, si, sn):
                "    Tiada angka ukuran. Label: katil, langsir, tandas, tangga, kaunter, produk, kerusi ref, kafe, sofa, kabinet.",
                "2. Proposal_Anjung_Dangau_Terapi.docx – draf proposal daripada rakaman mesyuarat 10.12.2026 (±2 j 22 m).",
                "    Ukuran bertulis: bilik/kubikel 8 ft × 10 ft (1:12:55); pelan dalam meter, kaki dalam kurungan (1:13:21).",
-               "3. Bahan tapak terdahulu (04.12.2026): aliran jalan → parit → jambatan → tembok; lot 95 × 970 (TBC)."]:
+               "3. Bahan tapak terdahulu (04.12.2026): aliran jalan → parit → jambatan → tembok; lot 95 × 970 (TBC).",
+               "4. PLAN tapak.png (Rev. 02) – lakaran lot: bangunan lebih ke dalam & serong; tiada ukuran (untuk A-001 kelak).",
+               "5. Arahan pemilik Rev. 02: anjung belakang berbumbung Aras 1 – mandian aura / pantri staf / mesin basuh & sidai."]:
         sh.text(x, y, t_, 3.1, fill=k)
         y += 5.2
     y += 6
@@ -1479,6 +1628,8 @@ def sheet_cover(rows, summ, mode, num, si, sn):
                f"• Bangunan (T): {f_len(W, True)} × {f_len(H, True)}; GFA {f_area(summ['gfa'])} setingkat; "
                f"{f_area(2 * summ['gfa'])} dua aras.",
                f"• Katil: Aras 1 = {summ['beds1']}, Aras 2 = {summ['beds2']}. Kerusi refleksologi: {summ['chairs1']} + {summ['chairs2']}. Tandas: 2 + 2.",
+               f"• Rev. 02: anjung belakang berbumbung {f_len(AJ_D, True)} (ANDAIAN) × {f_len(H, True)} = "
+               f"{f_area(summ['anjung'])} – luar GFA, dilapor berasingan.",
                "• Aras lantai, tinggi aras, tiang/struktur, tingkap, bumbung & keperluan Bomba/PBT: TBC (tidak dilukis)."]:
         for j, ln in enumerate(wrap(t_, 3.1, 365)):
             sh.text(x + (3 if j else 0), y, ln, 3.1, fill=tb if "TBC" in t_ else k)
@@ -1539,7 +1690,7 @@ def main():
         made = []
 
         def go(num, sh):
-            fn = f"ADT_{num}_Rev01" + ("" if mode == "warna" else "_HP")
+            fn = f"ADT_{num}_{REV_TAG}" + ("" if mode == "warna" else "_HP")
             export(sh, fn, mode)
             made.append(fn)
             print("  ", mode, num)
@@ -1564,14 +1715,14 @@ def main():
         for size in ("A1", "A3"):
             d = os.path.join(OUT, f"PDF_{size}{sub}")
             files = [os.path.join(d, f + ".pdf") for f in made]
-            outp = os.path.join(OUT, f"ADT_Set_Pelan_Teknikal_Rev01_{size}{'_HitamPutih' if sub else ''}.pdf")
+            outp = os.path.join(OUT, f"ADT_Set_Pelan_Teknikal_{REV_TAG}_{size}{'_HitamPutih' if sub else ''}.pdf")
             subprocess.run(["pdfunite", *files, outp], check=True)
         if mode == "warna":
             d = os.path.join(OUT, "DXF")
             os.makedirs(d, exist_ok=True)
             for num, ents in dxf.items():
                 if ents:
-                    write_dxf(os.path.join(d, f"ADT_{num}_Rev01.dxf"), ents, DXF_LAYERS)
+                    write_dxf(os.path.join(d, f"ADT_{num}_{REV_TAG}.dxf"), ents, DXF_LAYERS)
     print("siap:", OUT)
 
 

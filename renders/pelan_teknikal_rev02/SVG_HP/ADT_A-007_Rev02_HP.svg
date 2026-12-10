@@ -1,0 +1,431 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841.0mm" height="594.0mm" viewBox="0 0 841.0 594.0">
+<rect x="0" y="0" width="841.0" height="594.0" fill="#ffffff"/>
+<rect x="20.000" y="10.000" width="811.000" height="574.000" stroke="#000000" stroke-width="0.700" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="22.000" y="12.000" width="807.000" height="570.000" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="656.000" y1="12.000" x2="656.000" y2="582.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="660.000" y="19.000" font-family="Liberation Sans, Arial, sans-serif" font-size="3.40" text-anchor="start" fill="#000000" font-weight="bold">PETUNJUK / LEGEND</text>
+<rect x="660.000" y="25.200" width="12.000" height="2.800" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="25.300" x2="660.100" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="26.200" x2="661.000" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="27.100" x2="661.900" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="28.000" x2="662.800" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.900" y1="28.000" x2="663.700" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="661.800" y1="28.000" x2="664.600" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="662.700" y1="28.000" x2="665.500" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="663.600" y1="28.000" x2="666.400" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="664.500" y1="28.000" x2="667.300" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="665.400" y1="28.000" x2="668.200" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="666.300" y1="28.000" x2="669.100" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="667.200" y1="28.000" x2="670.000" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="668.100" y1="28.000" x2="670.900" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="669.000" y1="28.000" x2="671.800" y2="25.200" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="669.900" y1="28.000" x2="672.000" y2="25.900" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="670.800" y1="28.000" x2="672.000" y2="26.800" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="671.700" y1="28.000" x2="672.000" y2="27.700" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="27.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Dinding bata/konkrit (dipotong) – tebal ANDAIAN TBC</text>
+<rect x="660.000" y="30.000" width="12.000" height="2.800" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="32.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Landskap lembut (rumput/tanaman)</text>
+<circle cx="666.000" cy="36.200" r="2.000" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="37.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Pokok (cadangan / sedia ada TBC)</text>
+<rect x="660.000" y="39.600" width="12.000" height="2.800" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="661.000" cy="40.400" r="0.250" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="663.000" cy="41.600" r="0.250" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="665.000" cy="40.400" r="0.250" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="667.000" cy="41.600" r="0.250" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="669.000" cy="40.400" r="0.250" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="671.000" cy="41.600" r="0.250" stroke="#000000" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="42.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Laluan batu kasar / batu sungai (tiada simen)</text>
+<rect x="660.000" y="44.400" width="12.000" height="2.800" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="46.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Air (parit / kolam ikan) – biru muda</text>
+<rect x="662.000" y="49.000" width="8.000" height="3.200" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="51.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Petak kereta 2.500 × 5.000 (ANDAIAN)</text>
+<line x1="660.000" y1="55.400" x2="672.000" y2="55.400" stroke="#000000" stroke-width="0.350" fill="none" stroke-dasharray="3.00 0.80 0.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="56.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Sempadan lot (95' × 970' – TBC, tiada ukur)</text>
+<text x="666.000" y="61.400" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="middle" fill="#000000" font-weight="bold">TBC</text>
+<text x="675.000" y="61.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">TBC – To Be Confirmed / Perlu Pengesahan</text>
+<line x1="656.000" y1="65.400" x2="829.000" y2="65.400" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="660.000" y="72.400" font-family="Liberation Sans, Arial, sans-serif" font-size="3.40" text-anchor="start" fill="#000000" font-weight="bold">NOTA / NOTES</text>
+<text x="660.000" y="77.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">1. Laluan pejalan kaki: batu kasar halus di tengah, batu sungai untuk laluan refleksologi – TIADA simen (tanah gambut mendap) – Proposal</text>
+<text x="663.200" y="81.150" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">0:18:24–0:20:25.</text>
+<text x="660.000" y="85.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">2. Lapisan batu kasar diratakan dahulu sebelum rumput (keping 1'×1' / 1'×2') – 0:15:02–0:17:00.</text>
+<text x="660.000" y="89.450" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">3. Tanaman: cempaka (putih, kuning, ungu), pokok herba; penghalau nyamuk – neem, serai wangi, bunga tahi ayam (0:47:50–0:50:05). Kedudukan</text>
+<text x="663.200" y="92.700" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">indikatif.</text>
+<text x="660.000" y="96.850" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">4. Batas taman herba selebar 2 ft = 0.610 m (Proposal 1:39:51). Lokasi ditanda oleh pemilik – TBC.</text>
+<text x="660.000" y="101.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">5. Kolam ikan rendam kaki (fish spa): 'perlu dibincangkan' – saiz &amp; lokasi TBC (dekat kafe &amp; pintu masuk).</text>
+<text x="660.000" y="105.150" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">6. Rev. 02: mandian aura, pantri staf, mesin basuh &amp; sidai kain kini di bawah ANJUNG BELAKANG berbumbung (rujuk A-002.1). Pagar buluh &amp; tangki</text>
+<text x="663.200" y="108.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">air hujan – saiz &amp; kedudukan TBC.</text>
+<text x="660.000" y="112.550" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">7. Skala 1:100 @ A1 (1:200 @ A3). Skematik – tiada ukur tapak.</text>
+<line x1="656.000" y1="117.700" x2="829.000" y2="117.700" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="656.000" y1="571.000" x2="829.000" y2="571.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="571.000" x2="742.500" y2="582.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="574.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DATE / TARIKH</text>
+<text x="658.500" y="579.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">10.12.2026</text>
+<text x="745.000" y="574.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">SHEET / HELAIAN</text>
+<text x="745.000" y="579.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">11 / 12</text>
+<line x1="656.000" y1="560.000" x2="829.000" y2="560.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="560.000" x2="742.500" y2="571.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="563.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">REVISION / SEMAKAN</text>
+<text x="658.500" y="568.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">Rev. 02</text>
+<text x="745.000" y="563.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">UNIT</text>
+<text x="745.000" y="568.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">Meter (Feet)</text>
+<line x1="656.000" y1="549.000" x2="829.000" y2="549.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="549.000" x2="742.500" y2="560.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="552.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">SCALE / SKALA</text>
+<text x="658.500" y="557.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="start" fill="#000000" font-weight="bold">1:100 @ A1  |  1:200 @ A3</text>
+<text x="745.000" y="552.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWN / LUKIS</text>
+<text x="745.000" y="557.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">ADT – Konsep</text>
+<line x1="656.000" y1="537.000" x2="829.000" y2="537.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="657.500" y="538.500" width="170.000" height="9.000" stroke="#000000" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="742.500" y="542.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000">DRAWING STATUS / STATUS LUKISAN</text>
+<text x="742.500" y="546.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.70" text-anchor="middle" fill="#000000" font-weight="bold">PRELIMINARY DRAWING – FOR REVIEW  ·  BUKAN UNTUK PEMBINAAN</text>
+<line x1="656.000" y1="515.000" x2="829.000" y2="515.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="519.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWING NUMBER / NO. LUKISAN</text>
+<text x="742.500" y="532.500" font-family="Liberation Sans, Arial, sans-serif" font-size="12.50" text-anchor="middle" fill="#000000" font-weight="bold">A-007</text>
+<line x1="656.000" y1="500.000" x2="829.000" y2="500.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="504.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWING TITLE / TAJUK LUKISAN</text>
+<text x="660.000" y="510.500" font-family="Liberation Sans, Arial, sans-serif" font-size="4.60" text-anchor="start" fill="#000000" font-weight="bold">PELAN LANDSKAP &amp; SUSUN ATUR LUARAN</text>
+<line x1="656.000" y1="489.000" x2="829.000" y2="489.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="492.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">PREPARED FOR / DISEDIAKAN UNTUK</text>
+<text x="660.000" y="497.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Pak Su Den</text>
+<line x1="656.000" y1="478.000" x2="829.000" y2="478.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="481.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">CLIENT / KLIEN</text>
+<text x="660.000" y="486.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Mohd Abiddin Bin Ahmad (Pak Su Den)</text>
+<line x1="656.000" y1="467.000" x2="829.000" y2="467.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="470.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">LOCATION / LOKASI</text>
+<text x="660.000" y="475.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Batu Pahat, Johor (alamat &amp; no. lot: TBC)</text>
+<line x1="656.000" y1="443.000" x2="829.000" y2="443.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="447.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">PROJECT TITLE / TAJUK PROJEK</text>
+<text x="660.000" y="456.000" font-family="Liberation Sans, Arial, sans-serif" font-size="6.20" text-anchor="start" fill="#000000" font-weight="bold">ANJUNG DANGAU TERAPI</text>
+<text x="660.000" y="462.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000">Pusat Terapi &amp; Urutan Tradisional – Bangunan 2 Tingkat</text>
+<line x1="656.000" y1="420.000" x2="829.000" y2="420.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">REVISION / SEMAKAN</text>
+<text x="658.500" y="428.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">REV.</text>
+<text x="669.000" y="428.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">TARIKH</text>
+<text x="689.000" y="428.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">PERKARA</text>
+<text x="658.500" y="433.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">01</text>
+<text x="669.000" y="433.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="433.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Pratonton pertama untuk semakan</text>
+<text x="658.500" y="437.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">02</text>
+<text x="669.000" y="437.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="437.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Tambah anjung belakang berbumbung Aras 1</text>
+<polygon points="97.000,523.000 382.560,523.000 382.560,105.000 97.000,105.000" stroke="none" stroke-width="0.000" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="239.780" y="571.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#000000" font-weight="bold">↓ ke JALAN UTAMA</text>
+<polygon points="35.000,565.000 444.560,565.000 444.560,537.000 35.000,537.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="125.000" y="554.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="start" fill="#000000">PARIT tepi jalan – lebar TBC</text>
+<polygon points="220.000,575.000 260.000,575.000 260.000,525.000 220.000,525.000" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="240.000" y="550.395" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">JAMBATAN</text>
+<text x="240.000" y="553.145" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">(saiz TBC)</text>
+<polygon points="95.000,527.000 220.000,527.000 220.000,525.000 95.000,525.000" stroke="#000000" stroke-width="0.400" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="260.000,527.000 384.560,527.000 384.560,525.000 260.000,525.000" stroke="#000000" stroke-width="0.400" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="93.000,527.000 95.000,527.000 95.000,105.000 93.000,105.000" stroke="#000000" stroke-width="0.300" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="384.560,527.000 386.560,527.000 386.560,105.000 384.560,105.000" stroke="#000000" stroke-width="0.300" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="220.000" cy="526.000" r="2.500" stroke="#000000" stroke-width="0.300" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="260.000" cy="526.000" r="2.500" stroke="#000000" stroke-width="0.300" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="240.000" y="517.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">PINTU PAGAR (sedia ada, lebar TBC)</text>
+<polyline points="95.000,525.000 95.000,105.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-dasharray="3.00 0.80 0.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="384.560,525.000 384.560,105.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-dasharray="3.00 0.80 0.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="75.000,105.000 225.302,105.000 233.989,96.000 245.571,114.000 254.258,105.000 404.560,105.000" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="239.780" y="99.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#000000">BAKI LOT KE BELAKANG ±254 m – tiada data (TBC)</text>
+<polygon points="97.000,523.000 382.560,523.000 382.560,410.000 97.000,410.000" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="155.000" y="420.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">Lorong &amp; parkir: batu kasar dimampat (TBC)</text>
+<polygon points="100.000,520.000 125.000,520.000 125.000,470.000 100.000,470.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="112.500" y="495.770" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">P1</text>
+<polygon points="125.000,520.000 150.000,520.000 150.000,470.000 125.000,470.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="137.500" y="495.770" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">P2</text>
+<polygon points="150.000,520.000 175.000,520.000 175.000,470.000 150.000,470.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="162.500" y="495.770" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">P3</text>
+<polygon points="175.000,520.000 200.000,520.000 200.000,470.000 175.000,470.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="187.500" y="495.770" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">P4</text>
+<polygon points="264.000,521.000 288.000,521.000 288.000,497.000 264.000,497.000" stroke="#000000" stroke-width="0.300" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="276.000" y="508.560" font-family="Liberation Sans, Arial, sans-serif" font-size="1.60" text-anchor="middle" fill="#000000">PONDOK</text>
+<text x="276.000" y="510.560" font-family="Liberation Sans, Arial, sans-serif" font-size="1.60" text-anchor="middle" fill="#000000">PENGAWAL</text>
+<polygon points="293.000,520.000 318.000,520.000 318.000,470.000 293.000,470.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="305.500" y="495.770" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">P5</text>
+<polygon points="318.000,520.000 343.000,520.000 343.000,470.000 318.000,470.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="330.500" y="495.770" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">P6</text>
+<polygon points="251.920,209.312 251.920,178.832 125.000,178.832 125.000,209.312" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="251.920,209.312 251.920,172.832 125.000,172.832 125.000,209.312" stroke="#000000" stroke-width="0.250" fill="none" stroke-dasharray="2.40 0.80 0.50 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="251.920,385.000 251.920,209.312 125.000,209.312 125.000,385.000" stroke="#000000" stroke-width="0.600" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="250.420,385.000 251.920,385.000 251.920,378.928 250.420,378.928" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="250.420,369.928 251.920,369.928 251.920,209.312 250.420,209.312" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="125.000,385.000 126.500,385.000 126.500,209.312 125.000,209.312" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="126.500,385.000 250.420,385.000 250.420,383.500 126.500,383.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="182.412,210.812 250.420,210.812 250.420,209.312 182.412,209.312" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="126.500,210.812 173.412,210.812 173.412,209.312 126.500,209.312" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="207.748,310.348 250.420,310.348 250.420,309.348 207.748,309.348" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="207.748,236.196 250.420,236.196 250.420,235.196 207.748,235.196" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="206.748,310.348 207.748,310.348 207.748,272.176 206.748,272.176" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="206.748,263.176 207.748,263.176 207.748,232.196 206.748,232.196" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="206.748,223.196 207.748,223.196 207.748,210.812 206.748,210.812" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="169.172,310.348 170.172,310.348 170.172,284.368 169.172,284.368" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="169.172,275.368 170.172,275.368 170.172,232.196 169.172,232.196" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="169.172,223.196 170.172,223.196 170.172,210.812 169.172,210.812" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="126.500,310.348 169.172,310.348 169.172,309.348 126.500,309.348" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="138.500,236.196 169.172,236.196 169.172,235.196 138.500,235.196" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="126.500,236.196 129.500,236.196 129.500,235.196 126.500,235.196" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="147.336,235.196 148.336,235.196 148.336,210.812 147.336,210.812" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="188.460" y="296.441" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#000000" font-weight="bold">BANGUNAN TERAPI</text>
+<text x="188.460" y="299.691" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#000000" font-weight="bold">(Aras 1 – rujuk A-002.1)</text>
+<polygon points="125.000,408.000 251.920,408.000 251.920,385.000 125.000,385.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="141.000" cy="397.000" r="3.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="135.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="146.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="170.000" cy="397.000" r="3.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="164.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="175.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="199.000" cy="397.000" r="3.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="193.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="204.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="228.000" cy="397.000" r="3.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="222.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="233.500" cy="397.000" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="188.460" y="388.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000">TERES MEJA KAFE LUAR – saiz TBC</text>
+<polygon points="251.920,410.000 266.920,410.000 266.920,364.428 251.920,364.428" stroke="#000000" stroke-width="0.300" fill="#ffffff" stroke-dasharray="2.00 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="259.420" y="407.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="middle" fill="#000000">Laluan</text>
+<text x="259.420" y="408.875" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="middle" fill="#000000">berbumbung</text>
+<polygon points="289.920,374.000 289.137,370.601 286.864,367.534 283.325,365.101 278.864,363.538 273.920,363.000 268.976,363.538 264.515,365.101 260.976,367.534 258.703,370.601 257.920,374.000 258.703,377.399 260.976,380.466 264.515,382.899 268.976,384.462 273.920,385.000 278.864,384.462 283.325,382.899 286.864,380.466 289.137,377.399 289.920,374.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="273.920" y="372.650" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="middle" fill="#000000">KOLAM IKAN</text>
+<text x="273.920" y="374.525" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="middle" fill="#000000">RENDAM KAKI</text>
+<text x="273.920" y="376.400" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="middle" fill="#000000">(TBC)</text>
+<polygon points="254.920,364.428 266.920,364.428 266.920,169.312 254.920,169.312" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="361.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="355.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="349.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="343.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="337.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="331.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="325.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="319.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="313.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="307.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="301.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="295.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="289.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="283.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="277.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="271.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="265.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="259.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="253.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="247.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="241.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="235.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="229.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="223.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="217.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="211.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="205.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="199.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="193.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="187.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="258.420" cy="181.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="263.420" cy="175.428" r="1.200" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="270.920" y="291.870" font-family="Liberation Sans, Arial, sans-serif" font-size="1.80" text-anchor="start" fill="#000000" transform="rotate(-90.00 270.920 291.870)">Laluan batu kasar halus 1.200 (ANDAIAN)</text>
+<polygon points="290.000,265.000 365.000,265.000 365.000,255.000 290.000,255.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="293.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="299.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="305.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="311.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="317.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="323.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="329.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="335.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="341.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="347.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="353.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="359.000" cy="260.000" r="2.000" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="327.500" y="272.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="middle" fill="#000000">Laluan refleksologi batu sungai – TBC</text>
+<polygon points="290.000,245.000 365.000,245.000 365.000,238.904 290.000,238.904" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="294.000" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="301.500" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="309.000" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="316.500" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="324.000" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="331.500" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="339.000" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="346.500" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="354.000" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="361.500" cy="241.952" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="290.000,232.904 365.000,232.904 365.000,226.808 290.000,226.808" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="294.000" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="301.500" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="309.000" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="316.500" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="324.000" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="331.500" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="339.000" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="346.500" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="354.000" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="361.500" cy="229.856" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="290.000,220.808 365.000,220.808 365.000,214.712 290.000,214.712" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="294.000" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="301.500" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="309.000" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="316.500" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="324.000" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="331.500" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="339.000" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="346.500" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="354.000" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="361.500" cy="217.760" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="290.000,208.712 365.000,208.712 365.000,202.616 290.000,202.616" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="294.000" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="301.500" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="309.000" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="316.500" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="324.000" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="331.500" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="339.000" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="346.500" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="354.000" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="361.500" cy="205.664" r="1.800" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="286.000,249.000 369.000,249.000 369.000,196.616 286.000,196.616" stroke="#000000" stroke-width="0.300" fill="none" stroke-dasharray="2.00 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="327.500" y="191.616" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="middle" fill="#000000">TAMAN HERBA – batas 0.610 (2 ft), lorong 0.600 (ANDAIAN)</text>
+<line x1="366.200" y1="245.000" x2="374.500" y2="245.000" stroke="#000000" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="366.200" y1="238.904" x2="374.500" y2="238.904" stroke="#000000" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="373.000" y1="246.500" x2="373.000" y2="237.404" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="371.700" y1="246.300" x2="374.300" y2="243.700" stroke="#000000" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="371.700" y1="240.204" x2="374.300" y2="237.604" stroke="#000000" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="369.890" y="241.952" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="middle" fill="#000000" transform="rotate(-90.00 369.890 241.952)">0.610 (2 ft)</text>
+<text x="229.584" y="194.632" font-family="Liberation Sans, Arial, sans-serif" font-size="1.60" text-anchor="middle" fill="#000000" font-weight="bold">DOBI &amp; SIDAI</text>
+<line x1="207.248" y1="209.312" x2="207.248" y2="178.832" stroke="#000000" stroke-width="0.250" fill="none" stroke-dasharray="2.00 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="188.460" y="194.632" font-family="Liberation Sans, Arial, sans-serif" font-size="1.60" text-anchor="middle" fill="#000000" font-weight="bold">PANTRI STAF</text>
+<line x1="169.672" y1="209.312" x2="169.672" y2="178.832" stroke="#000000" stroke-width="0.250" fill="none" stroke-dasharray="2.00 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="147.336" y="194.632" font-family="Liberation Sans, Arial, sans-serif" font-size="1.60" text-anchor="middle" fill="#000000" font-weight="bold">MANDIAN AURA</text>
+<text x="188.460" y="167.832" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="middle" fill="#000000" font-weight="bold">ANJUNG BELAKANG BERBUMBUNG (Rev. 02) – rujuk A-002.1</text>
+<circle cx="127.000" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="130.500" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="134.000" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="137.500" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="141.000" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="144.500" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="148.000" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="151.500" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="155.000" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="158.500" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="162.000" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="165.500" cy="177.332" r="1.300" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="127.000" y="157.832" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="start" fill="#000000">pagar buluh + pokok menjalar (mandian aura) – TBC</text>
+<circle cx="241.920" cy="146.832" r="7.000" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="251.920" y="146.419" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="start" fill="#000000">Tangki air hujan</text>
+<text x="251.920" y="148.294" font-family="Liberation Sans, Arial, sans-serif" font-size="1.50" text-anchor="start" fill="#000000">(cadangan, TBC)</text>
+<circle cx="111.000" cy="503.000" r="24.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="111.000" cy="503.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="107.000" cy="365.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="107.000" cy="365.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="107.000" cy="305.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="107.000" cy="305.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="107.000" cy="245.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="107.000" cy="245.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="260.000" cy="320.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="260.000" cy="320.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="260.000" cy="260.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="260.000" cy="260.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="225.000" cy="140.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="225.000" cy="140.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="155.000" cy="125.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="155.000" cy="125.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="315.000" cy="140.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="315.000" cy="140.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="370.000" cy="375.000" r="11.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="370.000" cy="375.000" r="1.500" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="85.000" y="476.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="end" fill="#000000">Pokok besar sedia ada</text>
+<text x="85.000" y="478.125" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="end" fill="#000000">(SS07) – TBC</text>
+<text x="85.000" y="305.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="end" fill="#000000">Cempaka (putih/kuning/ungu)</text>
+<text x="85.000" y="307.125" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="end" fill="#000000">– kedudukan indikatif</text>
+<circle cx="119.000" cy="385.000" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="378.938" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="372.876" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="366.814" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="360.752" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="354.690" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="348.628" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="342.566" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="336.504" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="330.443" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="324.381" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="318.319" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="312.257" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="306.195" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="300.133" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="294.071" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="288.009" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="281.947" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="275.885" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="269.823" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="263.761" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="257.699" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="251.637" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="245.575" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="239.513" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="233.451" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="227.389" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="221.328" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="215.266" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="209.204" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="203.142" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="197.080" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="191.018" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="184.956" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="178.894" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="119.000" cy="172.832" r="2.200" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="113.000" y="297.156" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="middle" fill="#000000" transform="rotate(-90.00 113.000 297.156)">Neem / serai wangi / bunga tahi ayam</text>
+<text x="113.000" y="299.281" font-family="Liberation Sans, Arial, sans-serif" font-size="1.70" text-anchor="middle" fill="#000000" transform="rotate(-90.00 113.000 297.156)">(penghalau nyamuk)</text>
+<circle cx="45.000" cy="28.400" r="5.000" stroke="#000000" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="53.000" y="30.000" font-family="Liberation Sans, Arial, sans-serif" font-size="5.00" text-anchor="start" fill="#000000" font-weight="bold">PELAN LANDSKAP &amp; SUSUN ATUR LUARAN</text>
+<line x1="53.000" y1="31.800" x2="160.133" y2="31.800" stroke="#000000" stroke-width="0.600" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="53.000" y="36.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="start" fill="#000000">SKALA 1:100 @ A1 | 1:200 @ A3</text>
+<text x="165.133" y="30.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="start" fill="#000000" font-style="italic">Skematik – kedudukan TBC</text>
+<rect x="470.000" y="120.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="490.000" y="120.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="510.000" y="120.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="530.000" y="120.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="550.000" y="120.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="470.000" y="118.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">0</text>
+<text x="490.000" y="118.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">2</text>
+<text x="510.000" y="118.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">4</text>
+<text x="530.000" y="118.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">6</text>
+<text x="550.000" y="118.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">8</text>
+<text x="570.000" y="118.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">10</text>
+<text x="573.000" y="121.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="start" fill="#000000">m</text>
+<rect x="470.000" y="124.200" width="15.240" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="485.240" y="124.200" width="15.240" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="500.480" y="124.200" width="15.240" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="515.720" y="124.200" width="15.240" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="530.960" y="124.200" width="15.240" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="546.200" y="124.200" width="15.240" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="470.000" y="128.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">0</text>
+<text x="485.240" y="128.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">5</text>
+<text x="500.480" y="128.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">10</text>
+<text x="515.720" y="128.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">15</text>
+<text x="530.960" y="128.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">20</text>
+<text x="546.200" y="128.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">25</text>
+<text x="561.440" y="128.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">30</text>
+<text x="564.440" y="125.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="start" fill="#000000">ft</text>
+<text x="470.000" y="115.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000" font-weight="bold">BAR SKALA (sebenar pada A1 1:100)</text>
+<circle cx="600.000" cy="60.000" r="7.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="600.000" y="63.200" font-family="Liberation Sans, Arial, sans-serif" font-size="9.00" text-anchor="middle" fill="#000000" font-weight="bold">?</text>
+<text x="600.000" y="72.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000" font-weight="bold">ARAH UTARA: TBC</text>
+<text x="600.000" y="75.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000">(belum disahkan – tidak direka)</text>
+<text x="450.000" y="150.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="start" fill="#000000" font-weight="bold">JADUAL ELEMEN LUARAN (Proposal)</text>
+<text x="450.000" y="156.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Rumput keping 1'×1'</text>
+<text x="500.000" y="156.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">RM0.80 seunit (harga disebut)</text>
+<text x="450.000" y="160.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Rumput keping 1'×2'</text>
+<text x="500.000" y="160.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">RM1.80 seunit (alternatif)</text>
+<text x="450.000" y="164.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Laluan batu kasar halus</text>
+<text x="500.000" y="164.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tengah laluan – tiada simen</text>
+<text x="450.000" y="169.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Laluan batu sungai</text>
+<text x="500.000" y="169.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Laluan refleksologi</text>
+<text x="450.000" y="173.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Cempaka 3 warna</text>
+<text x="500.000" y="173.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Dari Negeri Sembilan, selepas bina</text>
+<text x="450.000" y="178.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Pokok herba</text>
+<text x="500.000" y="178.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Cekur, kunyit hitam (anak pokok)</text>
+<text x="450.000" y="182.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Penghalau nyamuk</text>
+<text x="500.000" y="182.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Neem, serai wangi, bunga tahi ayam</text>
+<text x="450.000" y="186.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Kolam ikan rendam kaki</text>
+<text x="500.000" y="186.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Perlu dibincangkan – TBC</text>
+<text x="450.000" y="191.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Mandian aura</text>
+<text x="500.000" y="191.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Pagar buluh + menjalar – TBC</text>
+<text x="450.000" y="195.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Tuaian air hujan</text>
+<text x="500.000" y="195.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Cadangan – TBC</text>
+</svg>

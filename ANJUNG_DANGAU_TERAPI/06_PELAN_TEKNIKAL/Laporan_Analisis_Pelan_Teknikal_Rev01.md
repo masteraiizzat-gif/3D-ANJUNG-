@@ -92,3 +92,32 @@ python3 scripts/td_sheets.py --mode both
 ```bash
 python3 scripts/td_excel.py
 ```
+
+---
+
+## REV. 02 – Anjung belakang berbumbung (10.12.2026)
+
+**Arahan pemilik:** "untuk bahagian (aras bawah) belakang Ruang mandian Aura / Ruang Makan staf (Pantri) / Ruang Mesin Basuh & Sidai Kain, buatkan ia di bawah bumbung (Anjung)". Fokus pada pelan bangunan dahulu.
+
+| Perkara | Nilai | Status |
+|---|---|---|
+| Kedudukan | Sepanjang dinding belakang Aras 1 (sisi servis, pintu belakang D7) | Arahan pemilik |
+| Panjang anjung | 12.692 (41.64 ft) = dalam bangunan | (T) |
+| Dalam anjung | 3.048 (10 ft) | ANDAIAN – TBC |
+| Unjuran cucur atap | 0.600 (1.97 ft) | ANDAIAN – TBC |
+| Tiang | 150 × 150, 4 batang di tepi luar | ANDAIAN – TBC |
+| 1.15 Ruang Mandian Aura | 4.467 × 3.048 = 13.62 m² (146.56 ft²) | ANDAIAN – TBC |
+| 1.14 Ruang Makan Staf (Pantri) | 3.758 × 3.048 = 11.45 m² (123.28 ft²) | ANDAIAN – TBC |
+| 1.13 Ruang Mesin Basuh & Sidai Kain | 4.467 × 3.048 = 13.62 m² (146.56 ft²) | ANDAIAN – TBC |
+| Jumlah anjung (luar GFA) | 38.69 m² (416.40 ft²) | ANDAIAN – TBC |
+| Bumbung anjung termasuk cucur | 46.30 m² (498.37 ft²) | ANDAIAN – TBC |
+| Keseluruhan bangunan + anjung | 20.617 (67.64 ft) | ANDAIAN – TBC |
+
+* Urutan zon (atas → bawah pada pelan) ikut urutan arahan: Mandian Aura (sebelah Bilik Rawatan 1 / tandas), Pantri (depan pintu D7), Mesin Basuh & Sidai Kain (sebelah stor kain 1.05).
+* Sempadan zon diselaraskan dengan garis tengah sekatan dalaman (T). Zon dipisah garis putus (tiada dinding); mandian aura diberi pagar buluh/skrin privasi (Proposal) – TBC.
+* Susun atur dalaman bangunan TIDAK diubah. GFA tertutup kekal 222.98 m² setingkat; semakan tertutup kekal 0.00 m².
+* Perabot anjung (2 mesin basuh, ampaian 4 tali, kabinet + sinki, meja 4 kerusi, tab/kolah mandian) ialah indikatif sahaja.
+
+**Fail tapak baharu `PLAN tapak.png`:** lakaran lot menunjukkan bangunan lebih ke dalam lot dan serong (anggaran ±40–45° daripada lakaran, tiada ukuran). Disimpan dalam `00_Sumber_Drive/PLAN_tapak.png`. A-001/A-007 BELUM dikemas kini (D18) – akan dibuat selepas pelan bangunan disahkan.
+
+Output Rev. 02: `renders/pelan_teknikal_rev02/` (Rev. 01 disimpan sebagai rekod).

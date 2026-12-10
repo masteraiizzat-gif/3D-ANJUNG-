@@ -7,10 +7,10 @@ from openpyxl import Workbook
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-from td_model import (FT, FT2_M2, schedule, ft, TE, TI, DW, BED, REF, W, H, A0, A1, A2, A3, A4, A5,
+from td_model import (AJ_D, EAVE, POST, FT, FT2_M2, schedule, ft, TE, TI, DW, BED, REF, W, H, A0, A1, A2, A3, A4, A5,
                       B1, B2, C0, C1, C2, C3, C4, C5, TM, ST_R, ST_L, RAMP, LOT_W, LOT_D,
                       SITE_X0, SITE_Y0, BAY, AISLE)
-from td_sheets import DISCREPANCIES, QC, OUT, PROJECT, CLIENT, PREPARED_FOR, DATE, REV, STATUS
+from td_sheets import DISCREPANCIES, QC, OUT, PROJECT, CLIENT, PREPARED_FOR, DATE, REV, STATUS, REV_TAG
 
 HDR = PatternFill("solid", fgColor="1F2F6E")
 SUB = PatternFill("solid", fgColor="EDEDED")
@@ -97,7 +97,9 @@ def main():
            ("A06", "Kerusi refleksologi – lebar", REF[0]), ("A07", "Kerusi refleksologi – panjang", REF[1]),
            ("A08", "Lebar laluan tangga + landai", RAMP[2] - RAMP[0]), ("A09", "Petak kereta – lebar", BAY[0]),
            ("A10", "Petak kereta – panjang", BAY[1]), ("A11", "Lorong pemanduan", AISLE),
-           ("A12", "Anjakan hadapan bangunan (skematik)", SITE_Y0), ("A13", "Anjakan kiri bangunan (skematik)", SITE_X0)]
+           ("A12", "Anjakan hadapan bangunan (skematik)", SITE_Y0), ("A13", "Anjakan kiri bangunan (skematik)", SITE_X0),
+           ("A14", "Dalam anjung belakang berbumbung (Rev. 02)", AJ_D), ("A15", "Unjuran cucur atap anjung", EAVE),
+           ("A16", "Tiang anjung (segi empat)", POST)]
     for code, name, v in AND:
         ws.cell(row=r, column=1, value=code)
         ws.cell(row=r, column=2, value=name)
@@ -132,6 +134,7 @@ def main():
     bil = 0
     lvl = None
     main_rows = {1: [], 2: []}
+    aj_rows = []
     for row in rows:
         if row["level"] != lvl:
             lvl = row["level"]
@@ -143,7 +146,10 @@ def main():
         if not sub:
             bil += 1
             ws.cell(row=r, column=1, value=bil)
-            main_rows[lvl].append(r)
+            if row["kind"] == "anjung":
+                aj_rows.append(r)
+            else:
+                main_rows[lvl].append(r)
         ws.cell(row=r, column=2, value=row["code"])
         ws.cell(row=r, column=3, value=row["name"].strip()).font = Font(italic=sub)
         if row["L"]:
@@ -174,6 +180,10 @@ def main():
         ws.cell(row=r, column=9, value=f"=H{r}/0.09290304").number_format = "0.00"
         tot[lv] = r
         r += 1
+    ws.cell(row=r, column=3, value="JUMLAH ANJUNG BELAKANG BERBUMBUNG 1.13–1.15 (luar GFA) – ANDAIAN").font = RED
+    ws.cell(row=r, column=8, value=f"=SUM({','.join(f'H{x}' for x in aj_rows)})").number_format = "0.00"
+    ws.cell(row=r, column=9, value=f"=H{r}/0.09290304").number_format = "0.00"
+    r += 1
     r += 1
     ws.cell(row=r, column=3, value="RINGKASAN").font = B
     r += 1
@@ -189,6 +199,8 @@ def main():
         ("Luas bersih dalaman Aras 2", round(summ["net2"], 6), False),
         ("Sirkulasi Aras 1 (koridor bersih + bukaan pintu)", round(summ["circ1"], 6), False),
         ("Sirkulasi Aras 2 (ruang terbuka/laluan + bukaan pintu)", round(summ["circ2"], 6), False),
+        ("Anjung belakang berbumbung (luar GFA) – ANDAIAN", f"={AJ_D:.6f}*{H:.6f}", True),
+        ("Luas bumbung anjung termasuk cucur – ANDAIAN", f"=({AJ_D:.6f}+{EAVE:.6f})*{H:.6f}", True),
         ("Kawasan lot di luar bangunan – TBC", round(land - summ["gfa"], 6), True),
         ("Landskap / hardscape / parkir – TBC (tiada ukur tapak)", None, True),
     ]
@@ -227,7 +239,7 @@ def main():
         c.font = Font(bold=True, color="1D8A3A" if b == "LULUS" else "D0021B")
 
     os.makedirs(OUT, exist_ok=True)
-    p = os.path.join(OUT, "Jadual_Keluasan_ADT_Rev01.xlsx")
+    p = os.path.join(OUT, f"Jadual_Keluasan_ADT_{REV_TAG}.xlsx")
     wb.save(p)
     print(p)
 

@@ -90,6 +90,18 @@ ST_R = (A5 - ft(5), C2, A5, C2 + ft(7))           # tangga kanan 5'x7' (lakaran)
 ST_L = (A0, C5 - ft(9), A0 + ft(8), C5)           # tangga kiri atas Aras 2 8'x9'
 RAMP = (A0, C5 - ft(22.4) , A0 + 1.200, C5 - ft(3.5))  # laluan tangga/landai
 
+# ------------------------------------------- ANJUNG BELAKANG BERBUMBUNG (Rev. 02)
+# Arahan pemilik (Rev. 02): di belakang Aras 1 - Ruang Mandian Aura / Ruang Makan
+# Staf (Pantri) / Ruang Mesin Basuh & Sidai Kain - dibuat di bawah bumbung (anjung).
+# Tiada ukuran diberi: dalam 10 ft = ANDAIAN TBC; panjang = sepanjang dinding
+# belakang (H); pembahagian zon mengikut garis tengah sekatan dalaman (T).
+AJ_D = ft(10)                       # dalam anjung (lantai berbumbung)   - ANDAIAN TBC
+AJ_X0 = W                           # muka luar dinding belakang
+AJ_X1 = W + AJ_D                    # tepi luar lantai anjung / muka luar tiang
+EAVE = 0.600                        # unjuran cucur atap melepasi tiang  - ANDAIAN TBC
+POST = 0.150                        # tiang 150 x 150                    - ANDAIAN TBC
+AJ_Y = (0.0, C1 + TI / 2, C3 + TI / 2, H)   # sempadan zon (garis tengah sekatan) (T)
+
 
 # ----------------------------------------------------------------- elemen
 @dataclass
@@ -99,7 +111,7 @@ class Room:
     level: int
     rect: tuple            # (x0,y0,x1,y1) ruang bersih
     status: str = TERBITAN
-    kind: str = "bilik"    # bilik | zon | sirkulasi | tangga | servis
+    kind: str = "bilik"    # bilik | zon | sirkulasi | tangga | servis | anjung
     note: str = ""
     label_at: tuple = None
 
@@ -147,6 +159,7 @@ class Level:
     stairs: list = field(default_factory=list)      # (rect, arah, label)
     labels: list = field(default_factory=list)      # (x,y,teks,jenis)
     tbc: list = field(default_factory=list)         # (x,y,teks)
+    anjung: list = field(default_factory=list)      # ruang anjung luar berbumbung
 
 
 def _cut(segs_rect, horiz, openings):
@@ -273,10 +286,26 @@ def build_levels():
         (A2 + 3.4, (C2 + C3) / 2 + 0.9, "KORIDOR / LALUAN TENGAH", "room"),
     ]
     L1.tbc += [
-        (W + 0.5, (C2 + C3) / 2 + 1.2, "Luar: RUANG MESIN STAF / RUANG MANDIAN AURA\n(lokasi & saiz TBC)"),
-        (W + 0.5, C0 + 1.6, "Luar: MESIN BASUH & SIDAIAN\n(lokasi & saiz TBC)"),
         (-0.5, C5 - ft(8), "Luar: MEJA KAFE LUAR\n(lokasi & saiz TBC)"),
     ]
+    # anjung belakang berbumbung (Rev. 02) - susunan zon ikut urutan arahan pemilik
+    y0, y1, y2, y3 = AJ_Y
+    L1.anjung = [
+        Room("1.15", "RUANG MANDIAN AURA", 1, (AJ_X0, y2, AJ_X1, y3), status=ANDAIAN, kind="anjung",
+             note="Pagar buluh / skrin privasi – TBC"),
+        Room("1.14", "RUANG MAKAN STAF (PANTRI)", 1, (AJ_X0, y1, AJ_X1, y2), status=ANDAIAN, kind="anjung",
+             note="Akses pintu belakang D7"),
+        Room("1.13", "RUANG MESIN BASUH & SIDAI KAIN", 1, (AJ_X0, y0, AJ_X1, y1), status=ANDAIAN, kind="anjung",
+             note="Berhampiran stor kain 1.05"),
+    ]
+    # perabot indikatif anjung (saiz tipikal - ANDAIAN TBC)
+    for k in range(2):                                  # 2 mesin basuh 0.600 x 0.600
+        L1.furn.append(("washer", AJ_X0 + 0.05, y0 + 0.35 + k * 0.70, AJ_X0 + 0.65, y0 + 0.95 + k * 0.70))
+    L1.furn.append(("lines", AJ_X0 + 1.20, y0 + 0.40, AJ_X1 - 0.45, y1 - 1.35, 4))   # ampaian 4 tali
+    L1.furn.append(("pantry", AJ_X0 + 0.05, y1 + 0.10, AJ_X0 + 0.65, C2 + ft(7) + 0.15))  # kabinet + sinki
+    L1.furn.append(("table4", AJ_X0 + 2.00, (y1 + C2 + ft(7)) / 2 + 0.05))            # meja 4 kerusi
+    L1.furn.append(("tub", AJ_X0 + 1.55, (y2 + y3) / 2))                              # tab/kolah mandian
+    L1.furn.append(("screen", AJ_X0, y2, AJ_X1, y3))                                   # pagar buluh (TBC)
 
     # ---------------------------------------------------------- ARAS 2
     d2 = [
@@ -374,6 +403,9 @@ def schedule():
     for r in L1.rooms:
         if r.code in ("1.06", "1.07", "1.08", "1.10"):
             add(1, r.code, "  ↳ " + r.name, r.L, r.Wd, r.status, "subzon", "Sebahagian 1.11")
+    # anjung belakang berbumbung (luar dinding - TIDAK termasuk GFA tertutup)
+    for r in sorted(L1.anjung, key=lambda r: r.code):
+        add(1, r.code, r.name + " (ANJUNG)", r.L, r.Wd, r.status, "anjung", r.note)
     # Aras 2
     for r in L2.rooms:
         if r.code in ("2.08", "2.09"):
@@ -390,7 +422,7 @@ def schedule():
             add(2, r.code, "  ↳ " + r.name, r.L, r.Wd, r.status, "subzon", "Sebahagian 2.10")
 
     # semakan tertutup Aras 1: jumlah ruang + dinding dalaman = dalaman
-    main1 = [r for r in rows if r["level"] == 1 and r["kind"] != "subzon"]
+    main1 = [r for r in rows if r["level"] == 1 and r["kind"] not in ("subzon", "anjung")]
     sum1 = sum(r["area"] for r in main1) + wall_area(L1) + door_gap_area(L1)
     main2 = [r for r in rows if r["level"] == 2 and r["kind"] != "subzon"]
     sum2 = sum(r["area"] for r in main2) + wall_area(L2) + door_gap_area(L2)
@@ -403,6 +435,7 @@ def schedule():
         wall_ext1=gfa - internal, wall_int1=wall_area(L1), wall_int2=wall_area(L2),
         net1=net1, net2=net2, check1=sum1 - internal, check2=sum2 - internal,
         circ1=circ1, circ2=circ2,
+        anjung=sum(r.area for r in L1.anjung), aj_roof=(AJ_D + EAVE) * H,
         beds1=len(L1.beds), beds2=len(L2.beds), chairs1=len(L1.chairs), chairs2=len(L2.chairs),
     )
     return rows, summ, (L1, L2)
