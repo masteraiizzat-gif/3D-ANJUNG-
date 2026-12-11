@@ -158,3 +158,66 @@ Output Rev. 02: `renders/pelan_teknikal_rev02/` (Rev. 01 disimpan sebagai rekod)
 Semakan tertutup tapak: 0.00 m². Liputan (bangunan + anjung)/lot = 3.06 % (lot TBC).
 
 Output: `renders/pelan_teknikal_rev03/` (A-007 kini 1:150 supaya bangunan serong + kawasan belakang muat pada A1).
+
+---
+
+## REV. 04 (11.12.2026): Pandangan sisi 4 sisi (Aras 1 & Aras 2)
+
+**Arahan pemilik:** "Buatkan Plan macam arkitek untuk sisi depan, kanan, kiri dan belakang bagi kedua-dua tingkat. Kiraan keluasan, panjang semua mengikut awak."
+
+**Helaian baharu** (output: `renders/pelan_teknikal_rev04/`):
+
+| No. | Tajuk | Skala |
+|---|---|---|
+| A-009.1 | Pandangan Hadapan (sisi pintu masuk D1) | 1:50 @ A1 |
+| A-009.2 | Pandangan Belakang | 1:50 @ A1 |
+| A-009.3 | Pandangan Sisi Kiri (sisi kafe) | 1:50 @ A1 |
+| A-009.4 | Pandangan Sisi Kanan (sisi anjung) | 1:50 @ A1 |
+| A-010 | Ringkasan 4 pandangan + jadual kiraan fasad/bumbung | 1:200 @ A1 |
+
+Excel: helaian baharu **Fasad_Bumbung**, dengan formula.
+
+**ANDAIAN** (tiada dalam bahan sumber; semuanya TBC, rujuk D19):
+
+- **Aras:**
+  - tanah ±0.000;
+  - lantai Aras 1 +0.450;
+  - lantai Aras 2 +3.750 (lantai ke lantai 3.300);
+  - alang bumbung +6.750;
+  - perabung +10.703.
+- **Bumbung utama:**
+  - genting, pelana 30°, perabung selari panjang bangunan;
+  - cucur 0.900 di semua sisi;
+  - tebar layar papan kayu dengan louvre di sisi kiri dan kanan.
+- **Anjung belakang:** bumbung sengkuap 20°, atas +3.600 pada dinding, bawah cucur +2.272, lantai +0.150.
+- **Aras 1:** dinding bata berplaster. **Aras 2:** dinding kaca berbingkai (modul 1.200), kaca frosted di zon rawatan, tandas dan stor.
+- **Bukaan Aras 1** (diletak ikut fungsi ruang dalam pelan):
+  - D1 0.900×2.100;
+  - D7 0.900×2.100;
+  - T1 1.500×1.500 (kafe);
+  - T2 1.200×0.600, ambang +2.250 (frosted, privasi rawatan);
+  - T3 0.600×0.450 (louvre ventilasi).
+
+**Kiraan utama:**
+
+| Perkara | Nilai |
+|---|---|
+| Fasad Hadapan / Belakang | 118.59 m² setiap satu |
+| Fasad Kiri / Kanan (termasuk tebar layar 23.25 m²) | 108.92 m² setiap satu |
+| Jumlah fasad kasar | 455.02 m² (4,897.82 ft²) |
+| Bukaan Aras 1 | 22 unit = 25.11 m² |
+| Kaca Aras 2 | 145.25 m² (frosted 81.64 + jernih 63.61) |
+| Bumbung utama (luas cerun) | 324.12 m², ±3,404 keping genting @ 10.5/m² |
+| Bumbung anjung | 49.27 m², ±518 keping |
+| Jumlah luas bumbung | 373.39 m² |
+| Perabung / lisplang / tebar layar / talang | 19.369 / 38.738 / 33.468 / 51.430 m |
+
+**Semakan:**
+
+- Panjang dinding pada setiap pandangan sama dengan pelan A-002.
+- Formula Excel dikira semula di LibreOffice dan sepadan dengan Python.
+- Audit DXF: 0 ralat (13 fail).
+- Pembetulan kecil:
+  - jadual semakan dalam blok tajuk kini ikut bilangan baris;
+  - senarai QC dibahagi kepada 2 lajur sama rata;
+  - tag bukaan yang terlindung di belakang bumbung anjung (sisi kanan) disembunyikan dan diganti dengan nota.

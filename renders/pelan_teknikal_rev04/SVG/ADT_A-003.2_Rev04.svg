@@ -1,0 +1,559 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841.0mm" height="594.0mm" viewBox="0 0 841.0 594.0">
+<rect x="0" y="0" width="841.0" height="594.0" fill="#ffffff"/>
+<rect x="20.000" y="10.000" width="811.000" height="574.000" stroke="#000000" stroke-width="0.700" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="22.000" y="12.000" width="807.000" height="570.000" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="656.000" y1="12.000" x2="656.000" y2="582.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="660.000" y="19.000" font-family="Liberation Sans, Arial, sans-serif" font-size="3.40" text-anchor="start" fill="#000000" font-weight="bold">PETUNJUK / LEGEND</text>
+<rect x="660.000" y="25.200" width="12.000" height="2.800" stroke="#000000" stroke-width="0.350" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="27.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Dinding bata/konkrit (dipotong) – tebal ANDAIAN TBC</text>
+<rect x="660.000" y="30.400" width="12.000" height="2.000" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="31.400" x2="672.000" y2="31.400" stroke="#3b8cc4" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="32.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Dinding kaca berbingkai (Aras 2) – TBC</text>
+<line x1="661.000" y1="38.000" x2="661.000" y2="34.400" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="664.600,38.000 664.545,37.375 664.383,36.769 664.118,36.200 663.758,35.686 663.314,35.242 662.800,34.882 662.231,34.617 661.625,34.455 661.000,34.400" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="37.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Pintu D# – lebar 0.900 (2.95 ft) ANDAIAN TBC</text>
+<line x1="660.000" y1="41.000" x2="672.000" y2="41.000" stroke="#14286e" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="659.100" y1="41.900" x2="660.900" y2="40.100" stroke="#14286e" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="671.100" y1="41.900" x2="672.900" y2="40.100" stroke="#14286e" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="42.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Dimensi: meter (kaki) – biru gelap</text>
+<text x="666.000" y="47.000" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="middle" fill="#d0021b" font-weight="bold">TBC</text>
+<text x="675.000" y="46.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">TBC – To Be Confirmed / Perlu Pengesahan</text>
+<text x="666.000" y="51.700" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="middle" fill="#000000" font-weight="bold">(T)</text>
+<text x="675.000" y="51.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Ukuran TERBITAN: dari lakaran + modul 8'×10'</text>
+<line x1="656.000" y1="55.800" x2="829.000" y2="55.800" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="660.000" y="62.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.40" text-anchor="start" fill="#000000" font-weight="bold">NOTA / NOTES</text>
+<text x="660.000" y="68.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">1. Lukisan ini dilukis semula daripada lakaran tangan 'Plan Anjung.pdf' (tiada angka ukuran). Susun atur, urutan ruang dan bilangan katil</text>
+<text x="663.200" y="71.550" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">DIKEKALKAN seperti lakaran.</text>
+<text x="660.000" y="75.700" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">2. Satu-satunya ukuran bertulis dalam bahan: kubikel/bilik 8 ft × 10 ft (Proposal, 1:12:55). Semua ukuran lain ialah TERBITAN (T) daripada nisbah</text>
+<text x="663.200" y="78.950" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">lakaran dan dibundarkan ke kaki penuh.</text>
+<text x="660.000" y="83.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#d0021b">3. Tebal dinding luar 0.150 (0.49 ft) &amp; sekatan 0.100 (0.33 ft) ialah ANDAIAN – TBC.</text>
+<text x="660.000" y="87.250" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">4. Unit: meter (3 t.p.) dengan kaki dalam kurungan. 1 ft = 0.3048 m; 1 ft² = 0.09290304 m². Luas dikira daripada nilai penuh, dibundar 2 t.p.</text>
+<text x="660.000" y="91.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">5. Luas bilik = luas bersih dalaman (muka dalam dinding).</text>
+<text x="660.000" y="95.550" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">6. Dimensi: (1) dalaman – ruang &amp; dinding; (2) luaran – bukaan &amp; garis tengah sekatan; (3) keseluruhan – muka luar ke muka luar.</text>
+<text x="660.000" y="99.700" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#d0021b">7. Aras 2: dinding luar kaca berbingkai (panel kecil) mengikut Proposal; tebal &amp; modul bingkai TBC. Garis bingkai yang dilukis ialah indikatif.</text>
+<text x="660.000" y="103.850" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#d0021b">8. Tangga 1 (kiri) ada dalam lakaran Aras 2 tetapi TIADA dalam lakaran Aras 1 – TBC.</text>
+<text x="660.000" y="108.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">9. Lukisan konsep untuk semakan sahaja – BUKAN untuk pembinaan atau kelulusan PBT/Bomba.</text>
+<line x1="656.000" y1="113.150" x2="829.000" y2="113.150" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="656.000" y1="571.000" x2="829.000" y2="571.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="571.000" x2="742.500" y2="582.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="574.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DATE / TARIKH</text>
+<text x="658.500" y="579.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">11.12.2026</text>
+<text x="745.000" y="574.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">SHEET / HELAIAN</text>
+<text x="745.000" y="579.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">6 / 17</text>
+<line x1="656.000" y1="560.000" x2="829.000" y2="560.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="560.000" x2="742.500" y2="571.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="563.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">REVISION / SEMAKAN</text>
+<text x="658.500" y="568.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">Rev. 04</text>
+<text x="745.000" y="563.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">UNIT</text>
+<text x="745.000" y="568.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">Meter (Feet)</text>
+<line x1="656.000" y1="549.000" x2="829.000" y2="549.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="549.000" x2="742.500" y2="560.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="552.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">SCALE / SKALA</text>
+<text x="658.500" y="557.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="start" fill="#000000" font-weight="bold">1:50 @ A1  |  1:100 @ A3</text>
+<text x="745.000" y="552.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWN / LUKIS</text>
+<text x="745.000" y="557.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">ADT – Konsep</text>
+<line x1="656.000" y1="537.000" x2="829.000" y2="537.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="657.500" y="538.500" width="170.000" height="9.000" stroke="#d0021b" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="742.500" y="542.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#d0021b">DRAWING STATUS / STATUS LUKISAN</text>
+<text x="742.500" y="546.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.70" text-anchor="middle" fill="#d0021b" font-weight="bold">PRELIMINARY DRAWING – FOR REVIEW  ·  BUKAN UNTUK PEMBINAAN</text>
+<line x1="656.000" y1="515.000" x2="829.000" y2="515.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="519.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWING NUMBER / NO. LUKISAN</text>
+<text x="742.500" y="532.500" font-family="Liberation Sans, Arial, sans-serif" font-size="12.50" text-anchor="middle" fill="#000000" font-weight="bold">A-003.2</text>
+<line x1="656.000" y1="500.000" x2="829.000" y2="500.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="504.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWING TITLE / TAJUK LUKISAN</text>
+<text x="660.000" y="510.500" font-family="Liberation Sans, Arial, sans-serif" font-size="4.60" text-anchor="start" fill="#000000" font-weight="bold">PELAN DIMENSI TERPERINCI – ARAS 2 (TINGKAT ATAS)</text>
+<line x1="656.000" y1="489.000" x2="829.000" y2="489.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="492.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">PREPARED FOR / DISEDIAKAN UNTUK</text>
+<text x="660.000" y="497.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Pak Su Den</text>
+<line x1="656.000" y1="478.000" x2="829.000" y2="478.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="481.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">CLIENT / KLIEN</text>
+<text x="660.000" y="486.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Mohd Abiddin Bin Ahmad (Pak Su Den)</text>
+<line x1="656.000" y1="467.000" x2="829.000" y2="467.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="470.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">LOCATION / LOKASI</text>
+<text x="660.000" y="475.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Batu Pahat, Johor (alamat &amp; no. lot: TBC)</text>
+<line x1="656.000" y1="443.000" x2="829.000" y2="443.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="447.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">PROJECT TITLE / TAJUK PROJEK</text>
+<text x="660.000" y="456.000" font-family="Liberation Sans, Arial, sans-serif" font-size="6.20" text-anchor="start" fill="#000000" font-weight="bold">ANJUNG DANGAU TERAPI</text>
+<text x="660.000" y="462.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000">Pusat Terapi &amp; Urutan Tradisional – Bangunan 2 Tingkat</text>
+<line x1="656.000" y1="413.800" x2="829.000" y2="413.800" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="417.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">REVISION / SEMAKAN</text>
+<text x="658.500" y="422.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">REV.</text>
+<text x="669.000" y="422.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">TARIKH</text>
+<text x="689.000" y="422.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">PERKARA</text>
+<text x="658.500" y="427.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">01</text>
+<text x="669.000" y="427.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="427.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Pratonton pertama untuk semakan</text>
+<text x="658.500" y="431.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">02</text>
+<text x="669.000" y="431.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="431.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tambah anjung belakang berbumbung Aras 1</text>
+<text x="658.500" y="435.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">03</text>
+<text x="669.000" y="435.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="435.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tapak: bangunan serong 30° &amp; ke dalam lot</text>
+<text x="658.500" y="440.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">04</text>
+<text x="669.000" y="440.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">11.12.2026</text>
+<text x="689.000" y="440.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Tambah pandangan sisi 4 sisi + kiraan</text>
+<polygon points="136.000,405.000 487.376,405.000 487.376,402.000 136.000,402.000" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="403.500" x2="487.376" y2="403.500" stroke="#3b8cc4" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="159.425" y1="405.000" x2="159.425" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="182.850" y1="405.000" x2="182.850" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="206.275" y1="405.000" x2="206.275" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="229.700" y1="405.000" x2="229.700" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="253.125" y1="405.000" x2="253.125" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="276.550" y1="405.000" x2="276.550" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="299.975" y1="405.000" x2="299.975" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="323.401" y1="405.000" x2="323.401" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="346.826" y1="405.000" x2="346.826" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="370.251" y1="405.000" x2="370.251" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="393.676" y1="405.000" x2="393.676" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="417.101" y1="405.000" x2="417.101" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="440.526" y1="405.000" x2="440.526" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="463.951" y1="405.000" x2="463.951" y2="402.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="136.000,154.160 487.376,154.160 487.376,151.160 136.000,151.160" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="152.660" x2="487.376" y2="152.660" stroke="#3b8cc4" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="159.425" y1="154.160" x2="159.425" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="182.850" y1="154.160" x2="182.850" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="206.275" y1="154.160" x2="206.275" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="229.700" y1="154.160" x2="229.700" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="253.125" y1="154.160" x2="253.125" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="276.550" y1="154.160" x2="276.550" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="299.975" y1="154.160" x2="299.975" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="323.401" y1="154.160" x2="323.401" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="346.826" y1="154.160" x2="346.826" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="370.251" y1="154.160" x2="370.251" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="393.676" y1="154.160" x2="393.676" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="417.101" y1="154.160" x2="417.101" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="440.526" y1="154.160" x2="440.526" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="463.951" y1="154.160" x2="463.951" y2="151.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="136.000,402.000 139.000,402.000 139.000,154.160 136.000,154.160" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="137.500" y1="402.000" x2="137.500" y2="154.160" stroke="#3b8cc4" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="379.469" x2="139.000" y2="379.469" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="356.938" x2="139.000" y2="356.938" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="334.407" x2="139.000" y2="334.407" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="311.876" x2="139.000" y2="311.876" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="289.345" x2="139.000" y2="289.345" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="266.815" x2="139.000" y2="266.815" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="244.284" x2="139.000" y2="244.284" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="221.753" x2="139.000" y2="221.753" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="199.222" x2="139.000" y2="199.222" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="136.000" y1="176.691" x2="139.000" y2="176.691" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="484.376,402.000 487.376,402.000 487.376,154.160 484.376,154.160" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="485.876" y1="402.000" x2="485.876" y2="154.160" stroke="#3b8cc4" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="379.469" x2="487.376" y2="379.469" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="356.938" x2="487.376" y2="356.938" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="334.407" x2="487.376" y2="334.407" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="311.876" x2="487.376" y2="311.876" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="289.345" x2="487.376" y2="289.345" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="266.815" x2="487.376" y2="266.815" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="244.284" x2="487.376" y2="244.284" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="221.753" x2="487.376" y2="221.753" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="199.222" x2="487.376" y2="199.222" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="176.691" x2="487.376" y2="176.691" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="236.536,241.504 441.608,241.504 441.608,239.504 236.536,239.504" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="459.608,241.504 484.376,241.504 484.376,239.504 459.608,239.504" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="236.536,239.504 238.536,239.504 238.536,233.504 236.536,233.504" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="236.536,215.504 238.536,215.504 238.536,154.160 236.536,154.160" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="433.608,239.504 435.608,239.504 435.608,178.160 433.608,178.160" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="433.608,160.160 435.608,160.160 435.608,154.160 433.608,154.160" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="435.608,197.832 484.376,197.832 484.376,195.832 435.608,195.832" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="236.536,402.000 238.536,402.000 238.536,316.656 236.536,316.656" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="433.608,402.000 435.608,402.000 435.608,316.656 433.608,316.656" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="433.608,316.656 459.608,316.656 459.608,314.656 433.608,314.656" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="477.608,316.656 484.376,316.656 484.376,314.656 477.608,314.656" stroke="#000000" stroke-width="0.400" fill="#8f8f8f" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="139.000,269.984 187.768,269.984 187.768,221.216 139.000,221.216" stroke="#9a9a9a" stroke-width="0.200" fill="none" stroke-dasharray="1.20 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="139.000,395.904 163.384,395.904 163.384,322.752 139.000,322.752" stroke="#9a9a9a" stroke-width="0.200" fill="none" stroke-dasharray="1.20 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="238.536" y1="233.504" x2="256.536" y2="233.504" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="256.536,233.504 256.468,231.935 256.263,230.378 255.923,228.845 255.450,227.348 254.850,225.897 254.124,224.504 253.281,223.180 252.325,221.934 251.264,220.776 250.106,219.715 248.860,218.759 247.536,217.916 246.143,217.190 244.692,216.590 243.195,216.117 241.662,215.777 240.105,215.572 238.536,215.504" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="236.536" y1="233.504" x2="238.536" y2="233.504" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="236.536" y1="215.504" x2="238.536" y2="215.504" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="233.596" cy="212.774" r="2.100" stroke="#000000" stroke-width="0.180" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="233.596" y="213.439" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000">D8</text>
+<line x1="435.608" y1="160.160" x2="453.608" y2="160.160" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="453.608,160.160 453.540,161.729 453.335,163.286 452.995,164.819 452.522,166.316 451.922,167.767 451.196,169.160 450.353,170.484 449.397,171.730 448.336,172.888 447.178,173.949 445.932,174.905 444.608,175.748 443.215,176.474 441.764,177.074 440.267,177.547 438.734,177.887 437.177,178.092 435.608,178.160" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="433.608" y1="178.160" x2="435.608" y2="178.160" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="433.608" y1="160.160" x2="435.608" y2="160.160" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="430.668" cy="180.890" r="2.100" stroke="#000000" stroke-width="0.180" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="430.668" y="181.555" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000">D9</text>
+<line x1="441.608" y1="239.504" x2="441.608" y2="221.504" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="441.608,221.504 443.177,221.572 444.734,221.777 446.267,222.117 447.764,222.590 449.215,223.190 450.608,223.916 451.932,224.759 453.178,225.715 454.336,226.776 455.397,227.934 456.353,229.180 457.196,230.504 457.922,231.897 458.522,233.348 458.995,234.845 459.335,236.378 459.540,237.935 459.608,239.504" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="441.608" y1="241.504" x2="441.608" y2="239.504" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="459.608" y1="241.504" x2="459.608" y2="239.504" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="462.338" cy="244.444" r="2.100" stroke="#000000" stroke-width="0.180" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="462.338" y="245.109" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000">D10</text>
+<line x1="459.608" y1="316.656" x2="459.608" y2="334.656" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="459.608,334.656 461.177,334.588 462.734,334.383 464.267,334.043 465.764,333.570 467.215,332.970 468.608,332.244 469.932,331.401 471.178,330.445 472.336,329.384 473.397,328.226 474.353,326.980 475.196,325.656 475.922,324.263 476.522,322.812 476.995,321.315 477.335,319.782 477.540,318.225 477.608,316.656" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="459.608" y1="316.656" x2="459.608" y2="314.656" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="477.608" y1="316.656" x2="477.608" y2="314.656" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="480.338" cy="311.716" r="2.100" stroke="#000000" stroke-width="0.180" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="480.338" y="312.381" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000">D11</text>
+<polygon points="453.896,314.656 484.376,314.656 484.376,271.984 453.896,271.984" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="309.915" x2="484.376" y2="309.915" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="305.173" x2="484.376" y2="305.173" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="300.432" x2="484.376" y2="300.432" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="295.691" x2="484.376" y2="295.691" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="290.949" x2="484.376" y2="290.949" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="286.208" x2="484.376" y2="286.208" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="281.467" x2="484.376" y2="281.467" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="276.725" x2="484.376" y2="276.725" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="469.136" y1="311.656" x2="469.136" y2="276.984" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="466.736,280.984 469.136,275.984 471.536,280.984" stroke="#000000" stroke-width="0.250" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.896" y1="291.186" x2="484.376" y2="284.786" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="469.136" y="309.656" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000" font-weight="bold">TURUN</text>
+<polygon points="139.000,209.024 187.768,209.024 187.768,154.160 139.000,154.160" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="204.036" x2="187.768" y2="204.036" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="199.049" x2="187.768" y2="199.049" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="194.061" x2="187.768" y2="194.061" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="189.073" x2="187.768" y2="189.073" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="184.086" x2="187.768" y2="184.086" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="179.098" x2="187.768" y2="179.098" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="174.111" x2="187.768" y2="174.111" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="169.123" x2="187.768" y2="169.123" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="164.135" x2="187.768" y2="164.135" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="159.148" x2="187.768" y2="159.148" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="163.384" y1="206.024" x2="163.384" y2="159.160" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="160.984,163.160 163.384,158.160 165.784,163.160" stroke="#000000" stroke-width="0.250" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="178.849" x2="187.768" y2="170.619" stroke="#000000" stroke-width="0.300" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="163.384" y="204.024" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000" font-weight="bold">TURUN?</text>
+<line x1="287.304" y1="215.120" x2="287.304" y2="154.160" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="336.072" y1="215.120" x2="336.072" y2="154.160" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="384.840" y1="215.120" x2="384.840" y2="154.160" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="238.536" y1="215.120" x2="433.608" y2="215.120" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="287.304" y1="402.000" x2="287.304" y2="341.040" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="336.072" y1="402.000" x2="336.072" y2="341.040" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="384.840" y1="402.000" x2="384.840" y2="341.040" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="238.536" y1="341.040" x2="433.608" y2="341.040" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="359.328" x2="163.384" y2="359.328" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="322.752" x2="163.384" y2="322.752" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="163.384" y1="395.904" x2="163.384" y2="322.752" stroke="#7a7a7a" stroke-width="0.350" fill="none" stroke-dasharray="1.60 0.80" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="480.376,179.396 484.376,179.396 484.376,170.596 480.376,170.596" stroke="#7a7a7a" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="480.376,178.596 471.976,178.196 470.776,174.996 471.976,171.796 480.376,171.396" stroke="#7a7a7a" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="452.608,162.560 462.608,162.560 462.608,154.160 452.608,154.160" stroke="#7a7a7a" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="457.608" cy="158.160" r="2.600" stroke="#7a7a7a" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="480.376,223.068 484.376,223.068 484.376,214.268 480.376,214.268" stroke="#7a7a7a" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polyline points="480.376,222.268 471.976,221.868 470.776,218.668 471.976,215.468 480.376,215.068" stroke="#7a7a7a" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="452.608,206.232 462.608,206.232 462.608,197.832 452.608,197.832" stroke="#7a7a7a" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<circle cx="457.608" cy="201.832" r="2.600" stroke="#7a7a7a" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="336.072" y="225.104" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="middle" fill="#000000" font-weight="bold">RUANG RAWATAN WANITA (4 KATIL, BERTUTUP)</text>
+<text x="336.072" y="228.584" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">[2.01]  41.62 m² (448.00 ft²)</text>
+<text x="336.072" y="231.459" font-family="Liberation Sans, Arial, sans-serif" font-size="2.07" text-anchor="middle" fill="#000000" font-style="italic">Bersambung Tandas 3</text>
+<text x="336.072" y="326.040" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="middle" fill="#000000" font-weight="bold">RUANG RAWATAN LELAKI (4 KATIL, BERLANGSIR)</text>
+<text x="336.072" y="329.520" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">[2.02]  29.73 m² (320.00 ft²)</text>
+<text x="336.072" y="332.395" font-family="Liberation Sans, Arial, sans-serif" font-size="2.07" text-anchor="middle" fill="#000000" font-style="italic">Terbuka ke koridor</text>
+<text x="458.008" y="170.596" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="middle" fill="#000000" font-weight="bold">TANDAS 3</text>
+<text x="458.008" y="174.076" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">[2.03]</text>
+<text x="458.008" y="176.951" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">5.08 m²</text>
+<text x="458.008" y="179.826" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">(54.69 ft²)</text>
+<text x="458.008" y="214.268" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="middle" fill="#000000" font-weight="bold">TANDAS 4</text>
+<text x="458.008" y="217.748" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">[2.04]</text>
+<text x="458.008" y="220.623" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">5.08 m²</text>
+<text x="458.008" y="223.498" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">(54.69 ft²)</text>
+<text x="459.992" y="359.328" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="middle" fill="#000000" font-weight="bold">STOR KABINET KAIN &amp; TUALA</text>
+<text x="459.992" y="362.808" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">[2.05]  10.41 m² (112.00 ft²)</text>
+<text x="189.768" y="158.160" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">TANGGA 1 (KIRI) [2.06]</text>
+<text x="189.768" y="161.150" font-family="Liberation Sans, Arial, sans-serif" font-size="2.07" text-anchor="start" fill="#000000">6.69 m² (72.00 ft²) (T)</text>
+<text x="189.768" y="164.140" font-family="Liberation Sans, Arial, sans-serif" font-size="2.07" text-anchor="start" fill="#d0021b" font-style="italic">Sambungan ke Aras 1 tidak dilukis – TBC</text>
+<text x="451.896" y="274.984" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000" font-weight="bold">TANGGA 2 (KANAN) [2.07]</text>
+<text x="451.896" y="277.974" font-family="Liberation Sans, Arial, sans-serif" font-size="2.07" text-anchor="end" fill="#000000">3.25 m² (35.00 ft²) (T)</text>
+<text x="451.896" y="280.964" font-family="Liberation Sans, Arial, sans-serif" font-size="2.07" text-anchor="end" fill="#d0021b" font-style="italic">Saiz ikut lakaran – TIDAK mencukupi, TBC</text>
+<text x="167.000" y="276.984" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="middle" fill="#000000" font-weight="bold">RUANG SOFA / REHAT</text>
+<text x="167.000" y="280.464" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#000000">[2.08]  5.95 m² (64.00 ft²)</text>
+<text x="165.384" y="357.588" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000" font-weight="bold">RUANG KERUSI</text>
+<text x="165.384" y="361.068" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000" font-weight="bold">REFLEKSOLOGI (2)</text>
+<text x="165.384" y="364.548" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">[2.09]  4.46 m² (48.00 ft²)</text>
+<text x="355.304" y="260.080" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="middle" fill="#000000" font-weight="bold">RUANG TERBUKA / LALUAN</text>
+<line x1="136.000" y1="406.200" x2="136.000" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="406.200" x2="139.000" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="236.536" y1="406.200" x2="236.536" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="238.536" y1="406.200" x2="238.536" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="433.608" y1="406.200" x2="433.608" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="435.608" y1="406.200" x2="435.608" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="406.200" x2="484.376" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="487.376" y1="406.200" x2="487.376" y2="415.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.500" y1="414.000" x2="488.876" y2="414.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.700" y1="415.300" x2="137.300" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="137.700" y1="415.300" x2="140.300" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="235.236" y1="415.300" x2="237.836" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="237.236" y1="415.300" x2="239.836" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="432.308" y1="415.300" x2="434.908" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.308" y1="415.300" x2="436.908" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="483.076" y1="415.300" x2="485.676" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="486.076" y1="415.300" x2="488.676" y2="412.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="137.500" y="409.720" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.150 (0.49 ft)</text>
+<text x="187.768" y="413.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">4.877 (16 ft)</text>
+<text x="237.536" y="417.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.100 (0.33 ft)</text>
+<text x="336.072" y="413.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">9.754 (32 ft)</text>
+<text x="434.608" y="409.720" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.100 (0.33 ft)</text>
+<text x="459.992" y="413.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="485.876" y="417.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.150 (0.49 ft)</text>
+<text x="491.376" y="414.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#14286e" font-style="italic">(1) DALAMAN</text>
+<line x1="136.000" y1="406.200" x2="136.000" y2="426.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.608" y1="406.200" x2="434.608" y2="426.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="487.376" y1="406.200" x2="487.376" y2="426.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.500" y1="425.000" x2="488.876" y2="425.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.700" y1="426.300" x2="137.300" y2="423.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="433.308" y1="426.300" x2="435.908" y2="423.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="486.076" y1="426.300" x2="488.676" y2="423.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="285.304" y="424.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">14.930 (48.98 ft)</text>
+<text x="460.992" y="424.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.638 (8.66 ft)</text>
+<text x="491.376" y="425.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#14286e" font-style="italic">(2) LUARAN</text>
+<line x1="136.000" y1="406.200" x2="136.000" y2="437.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="487.376" y1="406.200" x2="487.376" y2="437.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.500" y1="436.000" x2="488.876" y2="436.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.700" y1="437.300" x2="137.300" y2="434.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="486.076" y1="437.300" x2="488.676" y2="434.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="311.688" y="435.100" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="middle" fill="#14286e">17.569 m (57.64 ft) KESELURUHAN</text>
+<text x="491.376" y="436.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#14286e" font-style="italic">(3)</text>
+<line x1="134.800" y1="405.000" x2="125.500" y2="405.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="402.000" x2="125.500" y2="402.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="316.656" x2="125.500" y2="316.656" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="314.656" x2="125.500" y2="314.656" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="241.504" x2="125.500" y2="241.504" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="239.504" x2="125.500" y2="239.504" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="154.160" x2="125.500" y2="154.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="151.160" x2="125.500" y2="151.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="127.000" y1="406.500" x2="127.000" y2="149.660" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="406.300" x2="128.300" y2="403.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="403.300" x2="128.300" y2="400.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="317.956" x2="128.300" y2="315.356" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="315.956" x2="128.300" y2="313.356" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="242.804" x2="128.300" y2="240.204" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="240.804" x2="128.300" y2="238.204" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="155.460" x2="128.300" y2="152.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="125.700" y1="152.460" x2="128.300" y2="149.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="122.720" y="403.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 122.720 403.500)">0.150 (0.49 ft)</text>
+<text x="126.100" y="359.328" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 126.100 359.328)">4.267 (14 ft)</text>
+<text x="130.500" y="315.656" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 130.500 315.656)">0.100 (0.33 ft)</text>
+<text x="126.100" y="278.080" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 126.100 278.080)">3.658 (12 ft)</text>
+<text x="122.720" y="240.504" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 122.720 240.504)">0.100 (0.33 ft)</text>
+<text x="126.100" y="196.832" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 126.100 196.832)">4.267 (14 ft)</text>
+<text x="130.500" y="152.660" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 130.500 152.660)">0.150 (0.49 ft)</text>
+<text x="127.000" y="147.160" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e" font-style="italic">(1)</text>
+<line x1="134.800" y1="405.000" x2="114.500" y2="405.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="315.656" x2="114.500" y2="315.656" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="240.504" x2="114.500" y2="240.504" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="151.160" x2="114.500" y2="151.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="116.000" y1="406.500" x2="116.000" y2="149.660" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="114.700" y1="406.300" x2="117.300" y2="403.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="114.700" y1="316.956" x2="117.300" y2="314.356" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="114.700" y1="241.804" x2="117.300" y2="239.204" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="114.700" y1="152.460" x2="117.300" y2="149.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="115.100" y="360.328" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 115.100 360.328)">4.467 (14.66 ft)</text>
+<text x="115.100" y="278.080" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 115.100 278.080)">3.758 (12.33 ft)</text>
+<text x="115.100" y="195.832" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 115.100 195.832)">4.467 (14.66 ft)</text>
+<text x="116.000" y="147.160" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e" font-style="italic">(2)</text>
+<line x1="134.800" y1="405.000" x2="103.500" y2="405.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.800" y1="151.160" x2="103.500" y2="151.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="105.000" y1="406.500" x2="105.000" y2="149.660" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="103.700" y1="406.300" x2="106.300" y2="403.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="103.700" y1="152.460" x2="106.300" y2="149.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="104.100" y="278.080" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 104.100 278.080)">12.692 m (41.64 ft) KESELURUHAN</text>
+<text x="105.000" y="147.160" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e" font-style="italic">(3)</text>
+<line x1="136.000" y1="149.960" x2="136.000" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="139.000" y1="149.960" x2="139.000" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="236.536" y1="149.960" x2="236.536" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="238.536" y1="149.960" x2="238.536" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="433.608" y1="149.960" x2="433.608" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="435.608" y1="149.960" x2="435.608" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="149.960" x2="484.376" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="487.376" y1="149.960" x2="487.376" y2="140.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.500" y1="142.160" x2="488.876" y2="142.160" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="134.700" y1="143.460" x2="137.300" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="137.700" y1="143.460" x2="140.300" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="235.236" y1="143.460" x2="237.836" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="237.236" y1="143.460" x2="239.836" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="432.308" y1="143.460" x2="434.908" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.308" y1="143.460" x2="436.908" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="483.076" y1="143.460" x2="485.676" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="486.076" y1="143.460" x2="488.676" y2="140.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="137.500" y="137.880" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.150 (0.49 ft)</text>
+<text x="187.768" y="141.260" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">4.877 (16 ft)</text>
+<text x="237.536" y="145.660" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.100 (0.33 ft)</text>
+<text x="336.072" y="141.260" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">9.754 (32 ft)</text>
+<text x="434.608" y="137.880" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.100 (0.33 ft)</text>
+<text x="459.992" y="141.260" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="485.876" y="145.660" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">0.150 (0.49 ft)</text>
+<line x1="488.576" y1="405.000" x2="497.876" y2="405.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="402.000" x2="497.876" y2="402.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="316.656" x2="497.876" y2="316.656" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="314.656" x2="497.876" y2="314.656" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="271.984" x2="497.876" y2="271.984" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="241.504" x2="497.876" y2="241.504" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="239.504" x2="497.876" y2="239.504" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="197.832" x2="497.876" y2="197.832" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="195.832" x2="497.876" y2="195.832" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="154.160" x2="497.876" y2="154.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.576" y1="151.160" x2="497.876" y2="151.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="496.376" y1="406.500" x2="496.376" y2="149.660" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="406.300" x2="497.676" y2="403.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="403.300" x2="497.676" y2="400.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="317.956" x2="497.676" y2="315.356" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="315.956" x2="497.676" y2="313.356" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="273.284" x2="497.676" y2="270.684" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="242.804" x2="497.676" y2="240.204" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="240.804" x2="497.676" y2="238.204" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="199.132" x2="497.676" y2="196.532" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="197.132" x2="497.676" y2="194.532" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="155.460" x2="497.676" y2="152.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.076" y1="152.460" x2="497.676" y2="149.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="492.096" y="403.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 492.096 403.500)">0.150 (0.49 ft)</text>
+<text x="495.476" y="359.328" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 495.476 359.328)">4.267 (14 ft)</text>
+<text x="499.876" y="315.656" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 499.876 315.656)">0.100 (0.33 ft)</text>
+<text x="495.476" y="293.320" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 495.476 293.320)">2.134 (7 ft)</text>
+<text x="495.476" y="256.744" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 495.476 256.744)">1.524 (5 ft)</text>
+<text x="492.096" y="240.504" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 492.096 240.504)">0.100 (0.33 ft)</text>
+<text x="495.476" y="218.668" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 495.476 218.668)">2.084 (6.84 ft)</text>
+<text x="499.876" y="196.832" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 499.876 196.832)">0.100 (0.33 ft)</text>
+<text x="495.476" y="174.996" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 495.476 174.996)">2.084 (6.84 ft)</text>
+<text x="492.096" y="152.660" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 492.096 152.660)">0.150 (0.49 ft)</text>
+<line x1="238.536" y1="213.920" x2="238.536" y2="161.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="287.304" y1="213.920" x2="287.304" y2="161.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="336.072" y1="213.920" x2="336.072" y2="161.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="384.840" y1="213.920" x2="384.840" y2="161.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="433.608" y1="213.920" x2="433.608" y2="161.660" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="237.036" y1="163.160" x2="435.108" y2="163.160" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="237.236" y1="164.460" x2="239.836" y2="161.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="286.004" y1="164.460" x2="288.604" y2="161.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="334.772" y1="164.460" x2="337.372" y2="161.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="383.540" y1="164.460" x2="386.140" y2="161.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="432.308" y1="164.460" x2="434.908" y2="161.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="262.920" y="162.260" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="311.688" y="162.260" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="360.456" y="162.260" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="409.224" y="162.260" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<line x1="239.736" y1="215.120" x2="245.036" y2="215.120" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="239.736" y1="154.160" x2="245.036" y2="154.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="243.536" y1="216.620" x2="243.536" y2="152.660" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="242.236" y1="216.420" x2="244.836" y2="213.820" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="242.236" y1="155.460" x2="244.836" y2="152.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="242.636" y="184.640" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 242.636 184.640)">3.048 (10 ft)</text>
+<line x1="239.736" y1="239.504" x2="245.036" y2="239.504" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="239.736" y1="215.120" x2="245.036" y2="215.120" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="243.536" y1="241.004" x2="243.536" y2="213.620" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="242.236" y1="240.804" x2="244.836" y2="238.204" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="242.236" y1="216.420" x2="244.836" y2="213.820" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="242.636" y="227.312" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 242.636 227.312)">1.219 (4 ft)</text>
+<line x1="238.536" y1="342.240" x2="238.536" y2="394.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="287.304" y1="342.240" x2="287.304" y2="394.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="336.072" y1="342.240" x2="336.072" y2="394.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="384.840" y1="342.240" x2="384.840" y2="394.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="433.608" y1="342.240" x2="433.608" y2="394.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="237.036" y1="393.000" x2="435.108" y2="393.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="237.236" y1="394.300" x2="239.836" y2="391.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="286.004" y1="394.300" x2="288.604" y2="391.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="334.772" y1="394.300" x2="337.372" y2="391.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="383.540" y1="394.300" x2="386.140" y2="391.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="432.308" y1="394.300" x2="434.908" y2="391.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="262.920" y="392.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="311.688" y="392.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="360.456" y="392.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<text x="409.224" y="392.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<line x1="432.408" y1="402.000" x2="427.108" y2="402.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="432.408" y1="341.040" x2="427.108" y2="341.040" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="428.608" y1="403.500" x2="428.608" y2="339.540" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="427.308" y1="403.300" x2="429.908" y2="400.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="427.308" y1="342.340" x2="429.908" y2="339.740" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="427.708" y="371.520" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 427.708 371.520)">3.048 (10 ft)</text>
+<line x1="164.584" y1="402.000" x2="170.884" y2="402.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.584" y1="395.904" x2="170.884" y2="395.904" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.584" y1="359.328" x2="170.884" y2="359.328" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.584" y1="322.752" x2="170.884" y2="322.752" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="169.384" y1="403.500" x2="169.384" y2="321.252" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="168.084" y1="403.300" x2="170.684" y2="400.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="168.084" y1="397.204" x2="170.684" y2="394.604" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="168.084" y1="360.628" x2="170.684" y2="358.028" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="168.084" y1="324.052" x2="170.684" y2="321.452" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="165.104" y="398.952" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 165.104 398.952)">0.305 (1 ft)</text>
+<text x="168.484" y="377.616" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 168.484 377.616)">1.829 (6 ft)</text>
+<text x="168.484" y="341.040" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 168.484 341.040)">1.829 (6 ft)</text>
+<line x1="139.000" y1="321.552" x2="139.000" y2="315.252" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="163.384" y1="321.552" x2="163.384" y2="315.252" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="137.500" y1="316.752" x2="164.884" y2="316.752" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="137.700" y1="318.052" x2="140.300" y2="315.452" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="162.084" y1="318.052" x2="164.684" y2="315.452" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="151.192" y="315.852" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">1.219 (4 ft)</text>
+<line x1="139.000" y1="210.224" x2="139.000" y2="217.524" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="187.768" y1="210.224" x2="187.768" y2="217.524" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="137.500" y1="216.024" x2="189.268" y2="216.024" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="137.700" y1="217.324" x2="140.300" y2="214.724" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="186.468" y1="217.324" x2="189.068" y2="214.724" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="163.384" y="215.124" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<line x1="188.968" y1="209.024" x2="196.268" y2="209.024" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="188.968" y1="154.160" x2="196.268" y2="154.160" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="194.768" y1="210.524" x2="194.768" y2="152.660" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="193.468" y1="210.324" x2="196.068" y2="207.724" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="193.468" y1="155.460" x2="196.068" y2="152.860" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="193.868" y="181.592" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 193.868 181.592)">2.743 (9 ft)</text>
+<line x1="239.736" y1="314.656" x2="264.036" y2="314.656" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="239.736" y1="241.504" x2="264.036" y2="241.504" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="262.536" y1="316.156" x2="262.536" y2="240.004" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="261.236" y1="315.956" x2="263.836" y2="313.356" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="261.236" y1="242.804" x2="263.836" y2="240.204" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="261.636" y="278.080" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 261.636 278.080)">3.658 (12 ft)</text>
+<line x1="435.608" y1="194.632" x2="435.608" y2="189.332" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="194.632" x2="484.376" y2="189.332" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.108" y1="190.832" x2="485.876" y2="190.832" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.308" y1="192.132" x2="436.908" y2="189.532" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="483.076" y1="192.132" x2="485.676" y2="189.532" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="459.992" y="189.932" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<line x1="435.608" y1="400.800" x2="435.608" y2="391.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="400.800" x2="484.376" y2="391.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.108" y1="393.000" x2="485.876" y2="393.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.308" y1="394.300" x2="436.908" y2="391.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="483.076" y1="394.300" x2="485.676" y2="391.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="459.992" y="392.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#14286e">2.438 (8 ft)</text>
+<line x1="453.896" y1="270.784" x2="453.896" y2="267.484" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.376" y1="270.784" x2="484.376" y2="267.484" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="452.396" y1="268.984" x2="485.876" y2="268.984" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="452.596" y1="270.284" x2="455.196" y2="267.684" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="483.076" y1="270.284" x2="485.676" y2="267.684" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="469.136" y="268.084" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#d0021b">1.524 (5 ft)</text>
+<line x1="452.696" y1="314.656" x2="449.396" y2="314.656" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="452.696" y1="271.984" x2="449.396" y2="271.984" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="450.896" y1="316.156" x2="450.896" y2="270.484" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="449.596" y1="315.956" x2="452.196" y2="313.356" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="449.596" y1="273.284" x2="452.196" y2="270.684" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="449.996" y="293.320" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="middle" fill="#d0021b" transform="rotate(-90.00 449.996 293.320)">2.134 (7 ft)</text>
+<circle cx="45.000" cy="64.400" r="5.000" stroke="#000000" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="53.000" y="66.000" font-family="Liberation Sans, Arial, sans-serif" font-size="5.00" text-anchor="start" fill="#000000" font-weight="bold">ARAS 2 (TINGKAT ATAS)</text>
+<line x1="53.000" y1="67.800" x2="111.977" y2="67.800" stroke="#000000" stroke-width="0.600" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="53.000" y="72.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="start" fill="#000000">SKALA 1:50 @ A1 | 1:100 @ A3</text>
+<text x="116.977" y="66.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="start" fill="#d0021b" font-style="italic">Semua ukuran TERBITAN (T) – lihat nota</text>
+<rect x="40.000" y="560.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="60.000" y="560.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="80.000" y="560.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="100.000" y="560.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="120.000" y="560.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="40.000" y="558.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">0</text>
+<text x="60.000" y="558.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">1</text>
+<text x="80.000" y="558.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">2</text>
+<text x="100.000" y="558.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">3</text>
+<text x="120.000" y="558.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">4</text>
+<text x="140.000" y="558.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">5</text>
+<text x="143.000" y="561.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="start" fill="#000000">m</text>
+<rect x="40.000" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="52.192" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="64.384" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="76.576" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="88.768" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="100.960" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="113.152" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="125.344" y="564.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="40.000" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">0</text>
+<text x="52.192" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">2</text>
+<text x="64.384" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">4</text>
+<text x="76.576" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">6</text>
+<text x="88.768" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">8</text>
+<text x="100.960" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">10</text>
+<text x="113.152" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">12</text>
+<text x="125.344" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">14</text>
+<text x="137.536" y="568.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">16</text>
+<text x="140.536" y="565.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="start" fill="#000000">ft</text>
+<text x="40.000" y="555.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000" font-weight="bold">BAR SKALA (sebenar pada A1 1:50)</text>
+<circle cx="600.000" cy="60.000" r="7.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="600.000" y="63.200" font-family="Liberation Sans, Arial, sans-serif" font-size="9.00" text-anchor="middle" fill="#d0021b" font-weight="bold">?</text>
+<text x="600.000" y="72.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="middle" fill="#d0021b" font-weight="bold">ARAH UTARA: TBC</text>
+<text x="600.000" y="75.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#d0021b">(belum disahkan – tidak direka)</text>
+<polygon points="520.000,560.000 563.922,560.000 563.922,528.270 520.000,528.270" stroke="#000000" stroke-width="0.300" fill="#f2f2f2" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="541.961" y="544.975" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="middle" fill="#000000" font-weight="bold">ARAS 2</text>
+<text x="520.000" y="525.770" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="start" fill="#000000" font-weight="bold">PELAN KUNCI (1:400)</text>
+<text x="541.961" y="563.500" font-family="Liberation Sans, Arial, sans-serif" font-size="1.80" text-anchor="middle" fill="#000000">Sisi PINTU masuk</text>
+</svg>

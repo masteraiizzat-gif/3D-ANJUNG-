@@ -29,7 +29,8 @@ COL = {
     "c_pub": "#14286e", "c_oku": "#1d8a3a", "c_staff": "#d9822b", "c_esc": "#d0021b",
     "c_f": "#b0307a", "a_rawat": "#f6dcc0", "a_servis": "#dcd3ee", "a_sirk": "#fbf1b8",
     "a_zon": "#d6ecd2", "a_tangga": "#e3e3e3", "a_anjung": "#cfe3dc", "road": "#d9d9d9", "hard": "#efe9df",
-    "gravel": "#e8e1d3",
+    "gravel": "#e8e1d3", "el_wall_fill": "#f5f2ea", "el_plinth_fill": "#d6cfbf", "el_roof_fill": "#e7b595",
+    "el_glass_fill": "#d5eaf7", "el_frost_fill": "#bfcfdb", "el_band_fill": "#e4dfd3", "el_bamboo": "#8a7a3c",
 }
 
 

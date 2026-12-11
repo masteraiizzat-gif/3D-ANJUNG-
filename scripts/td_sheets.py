@@ -1,7 +1,7 @@
 """
-ANJUNG DANGAU TERAPI - Set Pelan Teknikal Arkitek 2D (Rev. 03, PRATONTON)
+ANJUNG DANGAU TERAPI - Set Pelan Teknikal Arkitek 2D (Rev. 04, PRATONTON)
 Jalankan:  python3 scripts/td_sheets.py [--mode warna|hp|both]
-Output:    renders/pelan_teknikal_rev03/{SVG,PDF_A1,PDF_A3,PNG_A3,DXF}/...
+Output:    renders/pelan_teknikal_rev04/{SVG,PDF_A1,PDF_A3,PNG_A3,DXF}/...
 """
 import math
 import os
@@ -15,25 +15,29 @@ from td_model import (FT, FT2_M2, f_len, f_ft, f_area, ft, build_levels, schedul
                       LOT_W, LOT_D, SITE_X0, SITE_Y0, GATE, BAY, AISLE, to_site,
                       AJ_D, AJ_X0, AJ_X1, EAVE, POST, AJ_Y, AY1, SITE_ANG, SITE_CLR_L, SITE_FRONT,
                       SITE_DEPTH, SITE_P0, bpoly, site_schedule, site_extent, GUARD, WALK, TERRACE_B,
-                      STONE_B, POND, HERB, REFLEX, TANK_B)
+                      STONE_B, POND, HERB, REFLEX, TANK_B,
+                      FFL1, FFL2, SLAB, BEAM, WP, KERB, HEAD2, PITCH, OVH, RTH, AJ_PITCH, AJ_TOP, AJ_FFL,
+                      TILE_PER_M2, GLASS_MOD, RIDGE_U, ROOF_DZ, RIDGE, EAVE_U, EAVE_T, AJ_EAVE, AJ_BEAM,
+                      OPEN_TYPES, OPENINGS, FROST, FACES, face_u, elev_schedule)
 from td_engine import Sheet, View, C, dim_chain, text_w, write_dxf
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
-REV_TAG = "Rev03"
-OUT = os.path.join(ROOT, "renders", "pelan_teknikal_rev03")
+REV_TAG = "Rev04"
+OUT = os.path.join(ROOT, "renders", "pelan_teknikal_rev04")
 
 PROJECT = "ANJUNG DANGAU TERAPI"
 PROJECT_SUB = "Pusat Terapi & Urutan Tradisional – Bangunan 2 Tingkat"
 CLIENT = "Mohd Abiddin Bin Ahmad (Pak Su Den)"
 PREPARED_FOR = "Pak Su Den"
 LOCATION = "Batu Pahat, Johor (alamat & no. lot: TBC)"
-DATE = "10.12.2026"
-REV = "Rev. 03"
+DATE = "11.12.2026"
+REV = "Rev. 04"
 STATUS = "Preliminary Drawing – For Review"
 REVISIONS = [
     ("01", "10.12.2026", "Pratonton pertama untuk semakan"),
     ("02", "10.12.2026", "Tambah anjung belakang berbumbung Aras 1"),
     ("03", "10.12.2026", "Tapak: bangunan serong 30° & ke dalam lot"),
+    ("04", "11.12.2026", "Tambah pandangan sisi 4 sisi + kiraan"),
 ]
 
 DXF_LAYERS = {
@@ -135,7 +139,7 @@ def frame(sh, num, title, scale_txt, legend_keys, notes, sheet_i, sheet_n):
     sh.text(x0 + 4, yb + 13, PROJECT, 6.2, bold=True, fill=k)
     sh.text(x0 + 4, yb + 19.5, PROJECT_SUB, 2.9, fill=k)
     # jadual semakan
-    yb -= 23
+    yb -= 12 + 4.3 * len(REVISIONS)
     sh.line(x0, yb, x1, yb, k, 0.35)
     sh.text(x0 + 2.5, yb + 4.0, "REVISION / SEMAKAN", 2.0, fill=k, bold=True)
     cols = [x0 + 2.5, x0 + 13, x0 + 33]
@@ -250,6 +254,16 @@ def legend_item(sh, key, x, y, wdt):
     elif key == "screen":
         sh.line(sw_x, yc, sw_x + 12, yc, C(m, "land"), 0.6, (0.8, 0.5))
         t = "Pagar buluh / skrin privasi (Proposal) – TBC"
+    elif key.startswith("el_"):
+        sh.rect(sw_x, yc - 1.6, 12, 3.2, k, 0.25, C(m, key + "_fill"))
+        if key == "el_frost":
+            sh.hatch_rect(sw_x, yc - 1.6, 12, 3.2, C(m, "glass"), 0.1, 0.9)
+        if key == "el_roof":
+            for i in range(1, 4):
+                sh.line(sw_x, yc - 1.6 + i * 0.8, sw_x + 12, yc - 1.6 + i * 0.8, C(m, "furn"), 0.12)
+        t = {"el_roof": f"Bumbung genting (pelana {PITCH:.0f}°) – ANDAIAN", "el_wall": "Dinding plaster & cat",
+             "el_glass": "Kaca jernih berbingkai", "el_frost": "Kaca frosted (privasi)",
+             "el_plinth": "Kaki dinding / anak tangga / lantai anjung", "el_band": "Rasuk / kerb"}[key]
     elif key.startswith("a_"):
         sh.rect(sw_x, yc - 1.6, 12, 3.2, k, 0.25, C(m, key))
         t = {"a_rawat": "Ruang rawatan", "a_servis": "Servis (tandas/stor)",
@@ -1561,6 +1575,456 @@ def sheet_landscape(mode, num, si, sn, dxf_ents):
     return sh
 
 
+
+
+# ============================================================ A-009 pandangan sisi
+MATERIALS = [
+    ("M1", f"Genting tanah liat/konkrit atas reng & kasau – bumbung pelana {PITCH:.0f}°"),
+    ("M2", "Lisplang papan simen/kayu + talang (gutter)"),
+    ("M3", "Tebar layar: papan kayu menegak + louvre ventilasi"),
+    ("M4", f"Kaca jernih berbingkai aluminium – modul {GLASS_MOD:.3f}"),
+    ("M5", "Kaca frosted berbingkai aluminium (privasi rawatan/tandas/stor)"),
+    ("M6", "Dinding bata, plaster & cat (Aras 1)"),
+    ("M7", "Jalur rasuk / papak & kerb – plaster & cat"),
+    ("M8", f"Kaki dinding jubin/batu – tinggi {FFL1:.3f}"),
+    ("M9", f"Tiang anjung {POST * 1000:.0f}×{POST * 1000:.0f} (kayu cengal / konkrit)"),
+    ("M10", "Pagar buluh – Ruang Mandian Aura"),
+    ("M11", f"Bumbung sengkuap anjung – genting {AJ_PITCH:.0f}° (min. ±17.5°)"),
+]
+
+
+def _mtag(v, x, y, code, mode):
+    k = C(mode, "black")
+    r = v.mm(2.4 if v.scale <= 50 else 1.6)
+    v.rect(x - r * 1.25, y - r * 0.8, x + r * 1.25, y + r * 0.8, k, 0.2, "#ffffff", layer="A-TEXT")
+    v.text(x, y, code, 1.9 if v.scale <= 50 else 1.3, "middle", k, bold=True, valign="mid", layer="A-TEXT")
+
+
+def _out(face, d):
+    """u bagi titik d meter keluar dari dinding x=W (anjung) pada pandangan H/B."""
+    return (W + d) if face == "H" else -d
+
+
+def draw_elevation(v, face, mode, small=False):
+    m = mode
+    k = C(m, "black")
+    g = C(m, "grey")
+    t, sub, L = FACES[face]
+    ajw = AJ_D + EAVE
+    ul = -OVH - (ajw - OVH if face == "B" else 0)
+    ur = L + OVH + (ajw - OVH if face == "H" else 0)
+    # tanah
+    v.rect(ul - 1.5, -0.35, ur + 1.5, 0, "none", 0, C(m, "light"), layer="A-SITE")
+    v.hatch_rect(ul - 1.5, -0.35, ur + 1.5, 0, g, 0.12, 1.2)
+    # ---------------- Aras 1
+    v.rect(0, 0, L, FFL2 - BEAM, k, 0.45, C(m, "el_wall_fill"), layer="A-WALL")
+    v.rect(0, 0, L, FFL1, k, 0.3, C(m, "el_plinth_fill"), layer="A-WALL")
+    v.rect(0, FFL2 - BEAM, L, FFL2, k, 0.3, C(m, "el_band_fill"), layer="A-WALL")
+    # ---------------- Aras 2 (kerb, kaca, rasuk atas)
+    gz0, gz1 = FFL2 + KERB, WP - HEAD2
+    v.rect(0, FFL2, L, gz0, k, 0.3, C(m, "el_band_fill"), layer="A-WALL")
+    v.rect(0, gz0, L, gz1, k, 0.3, C(m, "el_glass_fill"), layer="A-GLAZ")
+    for a, b in FROST[face]:
+        u0, u1 = sorted((face_u(face, a), face_u(face, b)))
+        u0, u1 = max(u0, 0), min(u1, L)
+        v.rect(u0, gz0, u1, gz1, "none", 0, C(m, "el_frost_fill"), layer="A-GLAZ")
+        v.hatch_rect(u0, gz0, u1, gz1, C(m, "glass"), 0.08, 0.9 if v.scale <= 50 else 1.4)
+    n = max(1, round(L / GLASS_MOD))
+    for i in range(n + 1):
+        uu = i * L / n
+        v.line(uu, gz0, uu, gz1, k, 0.35 if i in (0, n) else 0.25, layer="A-GLAZ")
+    v.line(0, gz1 - 0.6, L, gz1 - 0.6, k, 0.2, layer="A-GLAZ")       # palang atas (fanlight)
+    v.rect(0, gz1, L, WP, k, 0.3, C(m, "el_band_fill"), layer="A-WALL")
+    # ---------------- bukaan Aras 1
+    tags = []
+    for (ff, code, c) in OPENINGS:
+        if ff != face:
+            continue
+        w, h, sill, _ = OPEN_TYPES[code]
+        uc = face_u(face, c)
+        x0, x1 = uc - w / 2, uc + w / 2
+        z0 = FFL1 + sill
+        z1 = z0 + h
+        fill = C(m, "el_frost_fill") if code in ("T2", "T3") else C(m, "el_glass_fill")
+        if code == "D7":
+            fill = C(m, "el_band_fill")
+        v.rect(x0 - 0.05, z0 - (0 if code.startswith("D") else 0.05), x1 + 0.05, z1 + 0.05, k, 0.35, "#ffffff",
+               layer="A-DOOR")
+        v.rect(x0, z0, x1, z1, k, 0.25, fill, layer="A-DOOR")
+        if code == "T1":
+            v.line(uc, z0, uc, z1, k, 0.25, layer="A-DOOR")
+        if code == "T3":
+            for j in range(1, 5):
+                v.line(x0, z0 + j * h / 5, x1, z0 + j * h / 5, k, 0.15, layer="A-DOOR")
+        if code.startswith("D"):
+            v.rect(x0 + 0.08, z0 + 0.08 if code == "D1" else z0, x1 - 0.08, z1 - 0.08, k, 0.18, layer="A-DOOR")
+            v.line(x1 - 0.15, z0 + 1.0, x1 - 0.15, z0 + 1.1, k, 0.5, layer="A-DOOR")
+            # anak tangga
+            base = 0.0 if code == "D1" else AJ_FFL
+            nst = round((FFL1 - base) / 0.150)
+            v.rect(x0 - 0.45, base, x1 + 0.45, FFL1, k, 0.3, C(m, "el_plinth_fill"), layer="A-STAIR")
+            for j in range(1, nst):
+                v.line(x0 - 0.45, base + j * 0.150, x1 + 0.45, base + j * 0.150, k, 0.2, layer="A-STAIR")
+        tags.append((uc, z1, code))
+    # ---------------- bumbung utama
+    if face in ("H", "B"):
+        v.poly([(-OVH, EAVE_T), (L + OVH, EAVE_T), (L + OVH, RIDGE), (-OVH, RIDGE)], k, 0.4,
+               C(m, "el_roof_fill"), True, layer="A-ROOF")
+        zz = EAVE_T + 0.18
+        while zz < RIDGE - 0.15:
+            v.line(-OVH, zz, L + OVH, zz, C(m, "furn"), 0.12, layer="A-ROOF")
+            zz += 0.18
+        v.rect(-OVH, RIDGE - 0.16, L + OVH, RIDGE, k, 0.3, C(m, "el_band_fill"), layer="A-ROOF")
+        v.rect(-OVH, EAVE_U, L + OVH, EAVE_T, k, 0.4, "#ffffff", layer="A-ROOF")
+    else:
+        rz = RIDGE_U
+        v.poly([(0, WP), (L, WP), (L / 2, rz)], k, 0.3, C(m, "el_wall_fill"), True, layer="A-WALL")
+        uu = 0.3
+        while uu < L:
+            ztop = WP + (min(uu, L - uu)) * math.tan(math.radians(PITCH))
+            v.line(uu, WP, uu, ztop, C(m, "furn"), 0.12, layer="A-WALL")
+            uu += 0.3
+        vh = 0.9
+        v.poly([(L / 2 - 1.0, rz - 1.25 - vh), (L / 2 + 1.0, rz - 1.25 - vh), (L / 2 + 1.0, rz - 1.25),
+                (L / 2 - 1.0, rz - 1.25)], k, 0.3, "#ffffff", True, layer="A-WALL")
+        for j in range(1, 6):
+            zz = rz - 1.25 - vh + j * vh / 6
+            v.line(L / 2 - 1.0, zz, L / 2 + 1.0, zz, k, 0.15, layer="A-WALL")
+        v.poly([(-OVH, EAVE_U), (L / 2, RIDGE_U), (L + OVH, EAVE_U), (L + OVH, EAVE_T), (L / 2, RIDGE),
+                (-OVH, EAVE_T)], k, 0.4, C(m, "el_roof_fill"), True, layer="A-ROOF")
+    # ---------------- anjung
+    rt = 0.2 / math.cos(math.radians(AJ_PITCH))
+    if face in ("H", "B"):
+        u_w, u_p0, u_p1, u_e = _out(face, 0), _out(face, AJ_D - POST), _out(face, AJ_D), _out(face, ajw)
+        v.rect(min(u_w, u_p1), 0, max(u_w, u_p1), AJ_FFL, k, 0.3, C(m, "el_plinth_fill"), layer="A-ANJG")
+        if face == "B":
+            for j in range(int((AJ_D - POST - 0.1) / 0.1)):
+                uu = _out(face, 0.05 + j * 0.1)
+                v.line(uu, AJ_FFL, uu, AJ_FFL + 2.1, C(m, "el_bamboo"), 0.2, layer="L-PLNT")
+            v.line(_out(face, 0.05), AJ_FFL + 2.1, _out(face, AJ_D - POST), AJ_FFL + 2.1, C(m, "el_bamboo"), 0.4,
+                   layer="L-PLNT")
+            tags.append(((_out(face, AJ_D / 2)), AJ_FFL + 1.0, "M10"))
+        v.rect(min(u_p0, u_p1), AJ_FFL, max(u_p0, u_p1), AJ_BEAM, k, 0.35, C(m, "el_band_fill"), layer="A-ANJG")
+        v.poly([(u_w, AJ_TOP), (u_e, AJ_EAVE), (u_e, AJ_EAVE + rt), (u_w, AJ_TOP + rt)], k, 0.4,
+               C(m, "el_roof_fill"), True, layer="A-ROOF")
+    elif face == "KA":
+        v.rect(0, 0, L, AJ_FFL, k, 0.3, C(m, "el_plinth_fill"), layer="A-ANJG")
+        y0, y1, y2, y3 = AJ_Y
+        for j in range(int((y3 - y2 - 0.1) / 0.1)):
+            uu = y2 + 0.05 + j * 0.1
+            v.line(uu, AJ_FFL, uu, AJ_FFL + 2.1, C(m, "el_bamboo"), 0.2, layer="L-PLNT")
+        v.line(y2, AJ_FFL + 2.1, y3, AJ_FFL + 2.1, C(m, "el_bamboo"), 0.4, layer="L-PLNT")
+        for yy in AJ_Y:
+            ya = min(max(yy - POST / 2, 0), H - POST)
+            v.rect(ya, AJ_FFL, ya + POST, AJ_EAVE, k, 0.35, C(m, "el_band_fill"), layer="A-ANJG")
+        v.rect(0, AJ_EAVE + rt, L, AJ_TOP + rt, k, 0.4, C(m, "el_roof_fill"), layer="A-ROOF")
+        zz = AJ_EAVE + rt + 0.16
+        while zz < AJ_TOP + rt - 0.1:
+            v.line(0, zz, L, zz, C(m, "furn"), 0.12, layer="A-ROOF")
+            zz += 0.16
+        v.rect(0, AJ_EAVE, L, AJ_EAVE + rt, k, 0.4, "#ffffff", layer="A-ROOF")
+        if not small:
+            for i, nm in enumerate(["DOBI & SIDAI KAIN", "PANTRI STAF", "MANDIAN AURA"]):
+                v.text((AJ_Y[i] + AJ_Y[i + 1]) / 2, AJ_FFL + (1.7 if i == 2 else 1.2), nm, 2.2, "middle", k,
+                       bold=True, layer="A-TEXT")
+            tags.append(((y2 + y3) / 2 + 1.2, AJ_FFL + 1.0, "M10"))
+    # garis tanah tebal
+    v.line(ul - 1.5, 0, ur + 1.5, 0, k, 0.8, layer="A-SITE")
+    if small:
+        return ul, ur
+    # tag bukaan
+    if face == "KA":
+        v.text(L / 2, AJ_EAVE + rt + 0.35, "Bukaan D7 / T2 / T3 di dinding belakang anjung (terlindung) – lihat jadual & pelan A-002.1",
+               1.9, "middle", k, italic=True, layer="A-TEXT")
+    for (uc, z1, code) in tags:
+        if face == "KA" and not code.startswith("M") and z1 + 0.12 > AJ_EAVE:
+            continue
+        if code.startswith("M"):
+            _mtag(v, uc, z1, code, m)
+            continue
+        r_ = v.mm(2.4)
+        v.poly([(uc - r_, z1 + 0.12 + r_), (uc, z1 + 0.12 + 2 * r_), (uc + r_, z1 + 0.12 + r_), (uc, z1 + 0.12)],
+               k, 0.2, "#ffffff", True, layer="A-DOOR")
+        v.text(uc, z1 + 0.12 + r_, code, 1.8, "middle", k, bold=True, valign="mid", layer="A-DOOR")
+    # tag kemasan
+    gl = sorted(FROST[face]) and FROST[face][0]
+    mt = [("M1" if face in ("H", "B") else "M3", L * 0.30, (RIDGE + EAVE_T) / 2 if face in ("H", "B") else WP + 1.2),
+          ("M2", L * 0.72, (EAVE_U + EAVE_T) / 2),
+          ("M6", L * 0.5, FFL1 + 0.45),
+          ("M7", L * 0.62, FFL2 - BEAM / 2), ("M8", L * 0.45, FFL1 / 2 + (AJ_FFL / 2 if face == "KA" else 0)),
+          ("M4", 0.6 if face in ("H", "B") else L * 0.5, (gz0 + gz1) / 2)]
+    if face in ("KI", "KA"):
+        mt.append(("M1", L * 0.15, EAVE_T + 0.9))
+    if face != "KI":
+        fr = FROST[face]
+        a, b = sorted((face_u(face, fr[0][0]), face_u(face, fr[0][1])))
+        mt.append(("M5", (max(a, 0) + min(b, L)) / 2, (gz0 + gz1) / 2))
+    if face in ("H", "B"):
+        mt += [("M9", (_out(face, AJ_D - POST) + _out(face, AJ_D)) / 2, 1.2),
+               ("M11", (_out(face, 0) + _out(face, ajw)) / 2, (AJ_TOP + AJ_EAVE) / 2 + 0.5)]
+    if face == "KA":
+        mt = [t for t in mt if t[0] != "M6"]
+        mt += [("M9", AJ_Y[1], 1.6), ("M11", L * 0.75, (AJ_EAVE + AJ_TOP) / 2 + 0.1)]
+    for code, uu, zz in mt:
+        _mtag(v, uu, zz, code, m)
+    # penanda aras
+    xm = ul - 0.4
+    for name, z in elev_schedule()[3]:
+        v.line(xm, z, 0 if z < WP + 0.01 else ul + 0.4, z, g, 0.13, (2, 1), layer="A-DIM")
+        p = v.mm(1.8)
+        v.poly([(xm - p, z + p * 1.4), (xm + p, z + p * 1.4), (xm, z)], k, 0.25, k, True, layer="A-DIM")
+        v.text(xm - v.mm(3), z + v.mm(1.2), f"{'±' if z == 0 else '+'}{z:.3f}", 2.4, "end", k, bold=True,
+               layer="A-DIM")
+        v.text(xm - v.mm(3), z - v.mm(2.4), name, 1.9, "end", k, layer="A-DIM")
+    # dimensi
+    xs = [0]
+    for (ff, code, c) in OPENINGS:
+        if ff == face:
+            w = OPEN_TYPES[code][0]
+            uc = face_u(face, c)
+            xs += [uc - w / 2, uc + w / 2]
+    xs = sorted(set(round(x, 6) for x in xs + [L]))
+    dim_chain(v, xs, "x", -v.mm(13), 0, f_len, tsize=2.0, label="BUKAAN")
+    ov = [-OVH, 0, L, L + OVH]
+    if face == "H":
+        ov = [-OVH, 0, L, L + AJ_D, L + ajw]
+    if face == "B":
+        ov = [-ajw, -AJ_D, 0, L, L + OVH]
+    dim_chain(v, ov, "x", -v.mm(24), 0, f_len, tsize=2.2, tbc_idx=tuple(range(len(ov) - 1)) if False else ())
+    dim_chain(v, [0, L], "x", -v.mm(35), 0, lambda x: f_len(x, True) + " DINDING KE DINDING (T)", tsize=2.8)
+    xr = ur + v.mm(9)
+    dim_chain(v, [0, FFL1, FFL2, WP, RIDGE], "y", xr, ur, f_len, tsize=2.2)
+    dim_chain(v, [FFL2, FFL2 + KERB, WP - HEAD2, WP], "y", xr + v.mm(11), L if face != "H" else L, f_len, tsize=2.0)
+    if face in ("H", "B", "KA"):
+        dim_chain(v, [AJ_FFL, AJ_EAVE, AJ_TOP], "y", xr + v.mm(22), ur, f_len, tsize=2.0)
+    return ul, ur
+
+
+def key_elev(sh, x, y, face):
+    """Pelan kunci: arah pandangan."""
+    m = sh.mode
+    k = C(m, "black")
+    v = View(sh, x, y, 400)
+    v.rect(0, 0, W, H, k, 0.3, C(m, "light"))
+    v.rect(AJ_X0, 0, AJ_X1, H, k, 0.25, C(m, "a_anjung"))
+    tb = C(m, "tbc")
+    a = {"H": ((W / 2, -4.5), (W / 2, -0.8)), "B": ((W / 2, H + 4.5), (W / 2, H + 0.8)),
+         "KI": ((-4.5, H / 2), (-0.8, H / 2)), "KA": ((AJ_X1 + 4.5, H / 2), (AJ_X1 + 0.8, H / 2))}[face]
+    (x0, y0), (x1, y1) = a
+    v.line(x0, y0, x1, y1, tb, 0.6)
+    ang = math.atan2(y1 - y0, x1 - x0)
+    q = 1.4
+    v.poly([(x1, y1), (x1 - q * math.cos(ang) + q * 0.5 * math.sin(ang), y1 - q * math.sin(ang) - q * 0.5 * math.cos(ang)),
+            (x1 - q * math.cos(ang) - q * 0.5 * math.sin(ang), y1 - q * math.sin(ang) + q * 0.5 * math.cos(ang))],
+           tb, 0.2, tb, True)
+    v.text(A0 + ft(1.5) + DW / 2, 0.9, "D1", 1.6, "middle", k, bold=True)
+    sh.text(x - 8, y - H * v.k - 9, "PELAN KUNCI – ARAH PANDANGAN (1:400)", 2.2, fill=k, bold=True)
+
+
+def elev_tables(sh, x, y, face, mode):
+    k = C(mode, "black")
+    tb = C(mode, "tbc")
+    faces, counts, roof, levels = elev_schedule()
+    fd = faces[face]
+    # bukaan sisi ini
+    sh.text(x, y, "JADUAL BUKAAN – SISI INI (ANDAIAN)", 3.0, fill=k, bold=True)
+    yy = y + 6
+    for h_, cx in (("Kod", 0), ("Bil.", 13), ("L × T (m)", 25), ("Ambang", 58), ("Luas m²", 92), ("Keterangan", 100)):
+        sh.text(x + cx, yy, h_, 2.3, "end" if h_ == "Luas m²" else "start", fill=k, bold=True)
+    yy += 4.6
+    tot = 0
+    for code, (w, h, sill, desc) in OPEN_TYPES.items():
+        nn = counts.get(code, {}).get(face, 0)
+        if not nn:
+            continue
+        a = nn * w * h
+        tot += a
+        sh.text(x, yy, code, 2.3, fill=k, bold=True)
+        sh.text(x + 13, yy, str(nn), 2.3, fill=k)
+        sh.text(x + 25, yy, f"{w:.3f} × {h:.3f}", 2.3, fill=k)
+        sh.text(x + 58, yy, f"+{FFL1 + sill:.3f}" if sill else f"FFL +{FFL1:.3f}", 2.3, fill=k)
+        sh.text(x + 92, yy, f"{a:.2f}", 2.3, "end", fill=k)
+        sh.text(x + 100, yy, desc.split(" – ")[0], 2.1, fill=k)
+        yy += 4.4
+    sh.text(x, yy, f"Jumlah bukaan Aras 1: {fd['n']} unit = {tot:.2f} m² ({tot / FT2_M2:.2f} ft²)", 2.4, fill=k, bold=True)
+    # keluasan fasad
+    yy += 9
+    sh.text(x, yy, "KIRAAN KELUASAN FASAD – SISI INI (ANDAIAN)", 3.0, fill=k, bold=True)
+    yy += 6
+    rows = [
+        (f"Panjang dinding (T)", f_len(fd["L"])),
+        (f"Aras 1 kasar: {fd['L']:.3f} × {FFL2:.3f}", f_area(fd["a1"])),
+        ("  tolak bukaan Aras 1", f_area(fd["ops"])),
+        ("  Aras 1 dinding padu (bersih)", f_area(fd["net1"])),
+        (f"Aras 2 kasar: {fd['L']:.3f} × {WP - FFL2:.3f}", f_area(fd["a2"])),
+        (f"  kaca jernih (tinggi {WP - HEAD2 - FFL2 - KERB:.3f})", f_area(fd["clear"])),
+        ("  kaca frosted", f_area(fd["frost"])),
+        ("  kerb + rasuk atas", f_area(fd["band2"])),
+    ]
+    if fd["gable"]:
+        rows.append((f"Tebar layar (segi tiga) {H:.3f} × {RIDGE_U - WP:.3f} ÷ 2", f_area(fd["gable"])))
+    rows.append(("JUMLAH FASAD KASAR SISI INI", f_area(fd["total"])))
+    for a, b in rows:
+        bold = a.startswith("JUMLAH")
+        sh.text(x + (3 if a.startswith("  ") else 0), yy, a.strip(), 2.3, fill=k, bold=bold)
+        sh.text(x + 150, yy, b, 2.3, "end", fill=k, bold=bold)
+        yy += 4.4
+    return yy
+
+
+def materials_table(sh, x, y, mode, ts=2.3):
+    k = C(mode, "black")
+    sh.text(x, y, "KEMASAN / BAHAN (ANDAIAN – TBC)", 3.0, fill=k, bold=True)
+    yy = y + 6
+    for code, desc in MATERIALS:
+        sh.rect(x, yy - 2.6, 8, 3.6, k, 0.2, "#ffffff")
+        sh.text(x + 4, yy - 0.2, code, 2.0, "middle", k, bold=True)
+        sh.text(x + 11, yy, desc, ts, fill=k)
+        yy += 4.5
+    return yy
+
+
+def elev_notes():
+    return [
+        "!Tiada lukisan pandangan sisi dalam bahan sumber. Semua ketinggian, tingkap, bumbung & kemasan ialah "
+        "ANDAIAN penyedia (arahan pemilik 11.12.2026: kiraan mengikut penyedia) – TBC.",
+        f"Aras: tanah ±0.000; lantai Aras 1 +{FFL1:.3f}; lantai Aras 2 +{FFL2:.3f} (lantai ke lantai {FFL2 - FFL1:.3f}); "
+        f"alang bumbung +{WP:.3f}; perabung +{RIDGE:.3f}.",
+        f"Bumbung utama genting pelana {PITCH:.0f}°, perabung sepanjang bangunan, cucur atap {OVH:.3f} semua sisi. "
+        f"Anjung belakang: sengkuap {AJ_PITCH:.0f}°.",
+        "Aras 1 konkrit/bata berplaster; Aras 2 dinding kaca berbingkai (Proposal). Kaca frosted di ruang "
+        "rawatan, tandas & stor untuk privasi.",
+        "Panjang dinding (T) ikut pelan A-002; tingkap diletak ikut fungsi ruang dalam pelan (tiada dalam lakaran).",
+        "!Tingkap/pintu kecemasan, ventilasi & pencahayaan perlu disemak ikut UBBL – TBC.",
+    ]
+
+
+def sheet_elev(face, mode, num, si, sn, dxf_ents):
+    sh = Sheet(mode=mode)
+    t, sub, L = FACES[face]
+    legends = ["el_roof", "el_wall", "el_glass", "el_frost", "el_plinth", "dim", "tbc", "derived"]
+    if face in ("KA", "B"):
+        legends.insert(5, "screen")
+    frame(sh, num, f"{t} – ARAS 1 & ARAS 2", "1:50 @ A1  |  1:100 @ A3", legends, elev_notes(), si, sn)
+    ajw = AJ_D + EAVE
+    ul = -OVH - (ajw - OVH if face == "B" else 0)
+    ur = L + OVH + (ajw - OVH if face == "H" else 0)
+    kk = 20.0
+    content = (ur - ul) * kk + 48 + 48
+    ox = 22 + (634 - content) / 2 + 48 - ul * kk
+    v = View(sh, ox, 335, 50, dxf=dxf_ents)
+    draw_elevation(v, face, mode)
+    view_title(sh, 40, 66, f"{t} ({sub})", "SKALA 1:50 @ A1 | 1:100 @ A3", "Ketinggian & bukaan ANDAIAN – lihat nota")
+    yb = elev_tables(sh, 40, 418, face, mode)
+    materials_table(sh, 240, 418, mode)
+    key_elev(sh, 520, 520, face)
+    scale_bar(sh, 40, 565, 50, 5, 1, "BAR SKALA (sebenar pada A1 1:50)")
+    return sh
+
+
+def sheet_elev_summary(mode, num, si, sn):
+    sh = Sheet(mode=mode)
+    k = C(mode, "black")
+    tb = C(mode, "tbc")
+    frame(sh, num, "PANDANGAN SISI – RINGKASAN 4 SISI & JADUAL KIRAAN FASAD / BUMBUNG", "1:200 @ A1  |  1:400 @ A3",
+          ["el_roof", "el_wall", "el_glass", "el_frost", "tbc"], elev_notes()[:3] + [
+              "Jadual: keluasan fasad kasar = panjang dinding × tinggi (tanah → alang bumbung) + tebar layar.",
+              "Kuantiti genting = luas cerun × 10.5 keping/m² (ANDAIAN; ikut jenis genting dipilih)."], si, sn)
+    pos = {"H": (70, 140), "B": (360, 140), "KI": (95, 262), "KA": (385, 262)}
+    for f, (x, y) in pos.items():
+        v = View(sh, x, y, 200)
+        draw_elevation(v, f, mode, small=True)
+        t, sub, L = FACES[f]
+        sh.text(x - 6, y + 9, f"{t}", 3.0, fill=k, bold=True)
+        sh.text(x - 6, y + 13.5, sub, 2.2, fill=k)
+    faces, counts, roof, levels = elev_schedule()
+    # jadual fasad
+    x, y = 34, 300
+    sh.text(x, y, "A. KELUASAN FASAD (m²) – ANDAIAN", 3.4, fill=k, bold=True)
+    cols = [("Sisi", 0), ("Panjang m (ft)", 34), ("Aras 1 kasar", 92), ("Bukaan", 115), ("A1 bersih", 138),
+            ("Aras 2 kasar", 163), ("Kaca jernih", 188), ("Frosted", 210), ("Tebar layar", 235), ("JUMLAH", 262)]
+    y += 6.5
+    sh.rect(x - 1.5, y - 4, 268, 5.6, k, 0.25, C(mode, "light"))
+    for h_, cx in cols:
+        sh.text(x + cx, y, h_, 2.3, "end" if cx >= 92 else "start", fill=k, bold=True)
+    y += 5.5
+    sums = dict(a1=0, ops=0, net1=0, a2=0, clear=0, frost=0, gable=0, total=0)
+    for f in ("H", "B", "KI", "KA"):
+        d = faces[f]
+        vals = [FACES[f][0].replace("PANDANGAN ", "").title(), f_len(d["L"])] + [f"{d[q]:.2f}" for q in
+                                                                                  ("a1", "ops", "net1", "a2", "clear", "frost", "gable", "total")]
+        for (h_, cx), val in zip(cols, vals):
+            sh.text(x + cx, y, val, 2.3, "end" if cx >= 92 else "start", fill=k)
+        for q in sums:
+            sums[q] += d[q]
+        y += 4.6
+    vals = ["JUMLAH", ""] + [f"{sums[q]:.2f}" for q in ("a1", "ops", "net1", "a2", "clear", "frost", "gable", "total")]
+    for (h_, cx), val in zip(cols, vals):
+        sh.text(x + cx, y, val, 2.3, "end" if cx >= 92 else "start", fill=k, bold=True)
+    y += 4.6
+    sh.text(x, y, f"(ft²: jumlah fasad {sums['total'] / FT2_M2:,.2f}; kaca keseluruhan "
+                  f"{(sums['clear'] + sums['frost']) / FT2_M2:,.2f}; dinding padu Aras 1 {sums['net1'] / FT2_M2:,.2f})",
+            2.2, fill=k)
+    # jadual bukaan keseluruhan
+    y += 9
+    sh.text(x, y, "B. JADUAL BUKAAN KESELURUHAN (Aras 1) – ANDAIAN", 3.4, fill=k, bold=True)
+    y += 6.5
+    hd = [("Kod", 0), ("L × T (m)", 14), ("Ambang", 52), ("Hadapan", 82), ("Belakang", 102), ("Kiri", 118),
+          ("Kanan", 134), ("Jumlah", 152), ("Luas m²", 175), ("Keterangan", 180)]
+    sh.rect(x - 1.5, y - 4, 268, 5.6, k, 0.25, C(mode, "light"))
+    for h_, cx in hd:
+        sh.text(x + cx, y, h_, 2.3, "end" if h_ in ("Luas m²",) else "start", fill=k, bold=True)
+    y += 5.5
+    tota = 0
+    totn = 0
+    for code, (w, h, sill, desc) in OPEN_TYPES.items():
+        c = counts.get(code, {})
+        nn = sum(c.values())
+        a = nn * w * h
+        tota += a
+        totn += nn
+        vals = [code, f"{w:.3f} × {h:.3f}", f"+{FFL1 + sill:.3f}" if sill else "FFL"] + \
+               [str(c.get(f, 0)) for f in ("H", "B", "KI", "KA")] + [str(nn), f"{a:.2f}", desc.split(" – ")[0]]
+        for (h_, cx), val in zip(hd, vals):
+            sh.text(x + cx, y, val, 2.3, "end" if h_ == "Luas m²" else "start", fill=k, bold=(h_ == "Kod"))
+        y += 4.6
+    sh.text(x, y, f"JUMLAH: {totn} bukaan = {tota:.2f} m² ({tota / FT2_M2:.2f} ft²)", 2.4, fill=k, bold=True)
+    # bumbung & ketinggian
+    x2, y2 = 330, 300
+    sh.text(x2, y2, "C. BUMBUNG, KETINGGIAN & KUANTITI – ANDAIAN", 3.4, fill=k, bold=True)
+    rows = [
+        (f"Bumbung utama pelana {PITCH:.0f}° – panjang cerun", f_len(roof["slope"])),
+        (f"Panjang bumbung (dinding + 2 × cucur {OVH:.3f})", f_len(roof["length"])),
+        ("Luas cerun bumbung utama (2 cerun)", f_area(roof["area"])),
+        ("Luas pelan bumbung (unjuran mendatar)", f_area(roof["plan_area"])),
+        (f"Anggaran genting @ {TILE_PER_M2} keping/m²", f"{math.ceil(roof['tiles']):,} keping"),
+        ("Panjang perabung (ridge)", f_len(roof["ridge"])),
+        ("Panjang lisplang cucur (2 sisi)", f_len(roof["fascia"])),
+        ("Panjang papan tebar layar / barge (4)", f_len(roof["barge"])),
+        ("Panjang talang (2 sisi + anjung)", f_len(roof["gutter"])),
+        (f"Bumbung anjung sengkuap {AJ_PITCH:.0f}° – luas", f_area(roof["aj_area"])),
+        (f"Anggaran genting anjung", f"{math.ceil(roof['aj_tiles']):,} keping"),
+        ("JUMLAH LUAS BUMBUNG (utama + anjung)", f_area(roof["area"] + roof["aj_area"])),
+    ]
+    y2 += 6.5
+    for a, b in rows:
+        bold = a.startswith("JUMLAH")
+        sh.text(x2, y2, a, 2.3, fill=k, bold=bold)
+        sh.text(x2 + 160, y2, b, 2.3, "end", fill=k, bold=bold)
+        y2 += 4.5
+    y2 += 3
+    sh.text(x2, y2, "ARAS (dari aras tanah)", 2.8, fill=k, bold=True)
+    y2 += 5
+    for name, z in levels + [("Bawah cucur bumbung utama", EAVE_U), ("Bawah cucur anjung", AJ_EAVE),
+                             ("Aras lantai anjung", AJ_FFL)]:
+        sh.text(x2, y2, name, 2.3, fill=k)
+        sh.text(x2 + 160, y2, f"{'±' if z == 0 else '+'}{z:.3f} ({f_ft(z)})", 2.3, "end", fill=k)
+        y2 += 4.4
+    sh.text(x2, y2 + 2, f"Tinggi keseluruhan bangunan ≈ {f_len(RIDGE, True)} (ANDAIAN)", 2.6, fill=tb, bold=True)
+    scale_bar(sh, 470, 565, 200, 20, 5, "BAR SKALA (1:200)")
+    return sh
+
+
 # ============================================================ A-000 & A-008
 SHEETS = [
     ("A-000", "KULIT, SENARAI LUKISAN & NOTA AM", "—"),
@@ -1575,6 +2039,11 @@ SHEETS = [
     ("A-006", "JADUAL KELUASAN (AREA SCHEDULE)", "1:200 @ A1"),
     ("A-007", "PELAN LANDSKAP & SUSUN ATUR LUARAN", "1:150 @ A1"),
     ("A-008", "JADUAL PERCANGGAHAN & SENARAI SEMAKAN QC", "—"),
+    ("A-009.1", "PANDANGAN HADAPAN (SISI PINTU MASUK D1)", "1:50 @ A1"),
+    ("A-009.2", "PANDANGAN BELAKANG", "1:50 @ A1"),
+    ("A-009.3", "PANDANGAN SISI KIRI (SISI KAFE)", "1:50 @ A1"),
+    ("A-009.4", "PANDANGAN SISI KANAN (SISI ANJUNG)", "1:50 @ A1"),
+    ("A-010", "PANDANGAN SISI – RINGKASAN & JADUAL KIRAAN FASAD/BUMBUNG", "1:200 @ A1"),
 ]
 
 DISCREPANCIES = [
@@ -1617,11 +2086,15 @@ DISCREPANCIES = [
     ("D18", "Skala lakaran tapak", "'PLAN tapak 1.png' tiada skala: saiz bangunan dalam lakaran ±½ saiz sebenar berbanding lebar lot 95 ft.",
      f"Saiz bangunan sebenar (T) dikekalkan; jarak sisi kiri {SITE_CLR_L:.3f} m & hadapan {SITE_FRONT:.3f} m – ANDAIAN selesa.",
      "Sahkan lebar lot sebenar (95 ft?) & kedudukan bangunan."),
+    ("D19", "Pandangan sisi", "Tiada lukisan pandangan sisi, ketinggian, tingkap atau bentuk bumbung dalam bahan (selain 'bumbung genting' & 'atas kaca').",
+     f"Rev. 04: dilukis dengan ANDAIAN – lantai ke lantai {FFL2 - FFL1:.3f}, bumbung pelana {PITCH:.0f}°, perabung +{RIDGE:.3f}; tingkap ikut fungsi ruang.",
+     "Sahkan ketinggian aras, bentuk bumbung (pelana/limas/tebar layar), jenis & saiz tingkap."),
 ]
 
 QC = [
     ("Semua bahan Drive dibaca (Proposal .docx, Plan Anjung.pdf, PLAN tapak 1.png)", "LULUS"),
     ("Rev. 03: tapak – Σ elemen luaran = kawasan dilukis (ralat 0.00 m²)", "LULUS"),
+    ("Rev. 04: pandangan sisi 4 sisi – panjang dinding sama dengan pelan (T)", "LULUS"),
     ("Rev. 02: anjung belakang ditambah tanpa ubah susun atur dalaman", "LULUS"),
     ("Lakaran diputar 180° & dibaca untuk Aras 1 dan Aras 2", "LULUS"),
     ("Susun atur & bilangan katil lakaran dikekalkan tanpa ubah", "LULUS"),
@@ -1673,9 +2146,10 @@ def sheet_discrepancy(mode, num, si, sn):
     y += 7
     for i, (a, b) in enumerate(QC):
         col = k if b == "LULUS" else tb
-        cx_ = x + (0 if i < 8 else 305)
-        cy_ = y + (i % 8) * 5.4
-        sh.text(cx_, cy_, f"[  ]  {a}" if b != "LULUS" else f"[✓]  {a}", 2.9, fill=k)
+        half = (len(QC) + 1) // 2
+        cx_ = x + (0 if i < half else 305)
+        cy_ = y + (i % half) * 5.0
+        sh.text(cx_, cy_, f"[  ]  {a}" if b != "LULUS" else f"[√]  {a}", 2.9, fill=k)
         sh.text(cx_ + 232, cy_, b, 2.9, fill=col, bold=True)
     return sh
 
@@ -1690,7 +2164,7 @@ def sheet_cover(rows, summ, mode, num, si, sn):
     x = 40
     sh.text(x, 60, PROJECT, 16, fill=k, bold=True)
     sh.text(x, 72, PROJECT_SUB, 6, fill=k)
-    sh.text(x, 84, "SET LUKISAN TEKNIKAL ARKITEK 2D – REV. 03 (PRATONTON)", 5, fill=k, bold=True)
+    sh.text(x, 84, "SET LUKISAN TEKNIKAL ARKITEK 2D – REV. 04 (PRATONTON)", 5, fill=k, bold=True)
     sh.text(x, 92, f"{STATUS}  ·  {DATE}  ·  Disediakan untuk: {PREPARED_FOR}", 3.4, fill=tb, bold=True)
     y = 110
     sh.text(x, y, "SENARAI LUKISAN", 4.0, fill=k, bold=True)
@@ -1803,6 +2277,11 @@ def main():
         dxf["A-007"] = []
         go("A-007", sheet_landscape(mode, "A-007", idx["A-007"], n, dxf["A-007"]))
         go("A-008", sheet_discrepancy(mode, "A-008", idx["A-008"], n))
+        for i, f in enumerate(("H", "B", "KI", "KA")):
+            num = f"A-009.{i + 1}"
+            dxf[num] = []
+            go(num, sheet_elev(f, mode, num, idx[num], n, dxf[num]))
+        go("A-010", sheet_elev_summary(mode, "A-010", idx["A-010"], n))
         # gabung PDF
         sub = "" if mode == "warna" else "_HP"
         for size in ("A1", "A3"):

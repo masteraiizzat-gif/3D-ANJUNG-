@@ -9,7 +9,9 @@ from openpyxl.utils import get_column_letter
 
 from td_model import (AJ_D, EAVE, POST, FT, FT2_M2, schedule, ft, TE, TI, DW, BED, REF, W, H, A0, A1, A2, A3, A4, A5,
                       B1, B2, C0, C1, C2, C3, C4, C5, TM, ST_R, ST_L, RAMP, LOT_W, LOT_D,
-                      SITE_X0, SITE_Y0, BAY, AISLE, SITE_ANG, SITE_CLR_L, SITE_FRONT, site_schedule)
+                      SITE_X0, SITE_Y0, BAY, AISLE, SITE_ANG, SITE_CLR_L, SITE_FRONT, site_schedule,
+                      FFL1, FFL2, WP, KERB, HEAD2, PITCH, OVH, AJ_PITCH, AJ_TOP, AJ_FFL, TILE_PER_M2, RIDGE,
+                      OPEN_TYPES, FACES, elev_schedule)
 from td_sheets import DISCREPANCIES, QC, OUT, PROJECT, CLIENT, PREPARED_FOR, DATE, REV, STATUS, REV_TAG
 
 HDR = PatternFill("solid", fgColor="1F2F6E")
@@ -215,6 +217,107 @@ def main():
     r += 1
     ws.cell(row=r, column=3, value=f"Semakan tertutup Aras 1: Σ ruang + dinding + bukaan − dalaman = "
                                    f"{summ['check1']:.6f} m² ; Aras 2 = {summ['check2']:.6f} m²")
+    ws.freeze_panes = "A6"
+
+    # ---------------------------------------------------------- fasad & bumbung (Rev. 04)
+    ws = wb.create_sheet("Fasad_Bumbung")
+    title(ws, "Pandangan Sisi – Keluasan Fasad, Bukaan & Bumbung (ANDAIAN)")
+    faces, counts, roof, levels = elev_schedule()
+    head(ws, 5, ["Sisi", "Panjang dinding (m)", "Tinggi Aras 1 (m)", "Aras 1 kasar (m²)", "Bukaan (m²)",
+                 "Aras 1 bersih (m²)", "Tinggi Aras 2 (m)", "Aras 2 kasar (m²)", "Tinggi kaca (m)", "Kaca (m²)",
+                 "Frosted (m²)", "Kaca jernih (m²)", "Kerb+rasuk (m²)", "Tebar layar (m²)", "JUMLAH (m²)", "JUMLAH (ft²)"],
+         [22, 12, 11, 12, 11, 12, 11, 12, 11, 11, 11, 12, 12, 12, 13, 13])
+    hg = WP - FFL2 - KERB - HEAD2
+    r0 = 6
+    for i, f in enumerate(("H", "B", "KI", "KA")):
+        d = faces[f]; r = r0 + i
+        ws.cell(row=r, column=1, value=FACES[f][0])
+        ws.cell(row=r, column=2, value=round(d["L"], 4))
+        ws.cell(row=r, column=3, value=FFL2)
+        ws.cell(row=r, column=4, value=f"=B{r}*C{r}")
+        ws.cell(row=r, column=5, value=round(d["ops"], 4))
+        ws.cell(row=r, column=6, value=f"=D{r}-E{r}")
+        ws.cell(row=r, column=7, value=round(WP - FFL2, 4))
+        ws.cell(row=r, column=8, value=f"=B{r}*G{r}")
+        ws.cell(row=r, column=9, value=round(hg, 4))
+        ws.cell(row=r, column=10, value=f"=B{r}*I{r}")
+        ws.cell(row=r, column=11, value=round(d["frost"], 4))
+        ws.cell(row=r, column=12, value=f"=J{r}-K{r}")
+        ws.cell(row=r, column=13, value=f"=H{r}-J{r}")
+        ws.cell(row=r, column=14, value=round(d["gable"], 4))
+        ws.cell(row=r, column=15, value=f"=D{r}+H{r}+N{r}")
+        ws.cell(row=r, column=16, value=f"=O{r}/{FT2_M2}")
+    r = r0 + 4
+    ws.cell(row=r, column=1, value="JUMLAH").font = B
+    for c in range(4, 17):
+        if c in (7, 9):
+            continue
+        L_ = get_column_letter(c)
+        ws.cell(row=r, column=c, value=f"=SUM({L_}{r0}:{L_}{r0 + 3})").font = B
+    for rr in range(r0, r + 1):
+        for c in range(2, 17):
+            ws.cell(row=rr, column=c).number_format = "0.000" if c in (2, 3, 7, 9) else "0.00"
+
+    r += 3
+    ws.cell(row=r, column=1, value="JADUAL BUKAAN (Aras 1) – ANDAIAN").font = B
+    r += 1
+    head_r = r
+    for i, t in enumerate(["Kod", "Lebar (m)", "Tinggi (m)", "Ambang (m)", "Hadapan", "Belakang", "Kiri", "Kanan",
+                           "Jumlah", "Luas seunit (m²)", "Luas jumlah (m²)", "Keterangan"], 1):
+        c = ws.cell(row=r, column=i, value=t); c.font, c.fill = WH, HDR
+    r += 1; rs = r
+    for code in ("D1", "D7", "T1", "T2", "T3"):
+        t = OPEN_TYPES[code]
+        ws.cell(row=r, column=1, value=code)
+        ws.cell(row=r, column=2, value=t[0]); ws.cell(row=r, column=3, value=t[1])
+        ws.cell(row=r, column=4, value=t[2])
+        for j, f in enumerate(("H", "B", "KI", "KA")):
+            ws.cell(row=r, column=5 + j, value=counts[code][f])
+        ws.cell(row=r, column=9, value=f"=SUM(E{r}:H{r})")
+        ws.cell(row=r, column=10, value=f"=B{r}*C{r}")
+        ws.cell(row=r, column=11, value=f"=I{r}*J{r}")
+        ws.cell(row=r, column=12, value=t[3])
+        r += 1
+    ws.cell(row=r, column=1, value="JUMLAH").font = B
+    ws.cell(row=r, column=9, value=f"=SUM(I{rs}:I{r - 1})").font = B
+    ws.cell(row=r, column=11, value=f"=SUM(K{rs}:K{r - 1})").font = B
+
+    r += 3
+    ws.cell(row=r, column=1, value="BUMBUNG & ARAS – ANDAIAN").font = B
+    r += 1
+    for i, t in enumerate(["Perkara", "Nilai", "Unit / formula"], 1):
+        c = ws.cell(row=r, column=i, value=t); c.font, c.fill = WH, HDR
+    r += 1
+    q0 = r
+    Q = [
+        ("Lebar bangunan W (dinding ke dinding)", round(W, 4), "m"),
+        ("Dalam bangunan H (dinding ke dinding)", round(H, 4), "m"),
+        ("Cucur atap (overhang) semua sisi", OVH, "m"),
+        ("Kecerunan bumbung utama", PITCH, "darjah"),
+        ("Panjang cerun", f"=(B{q0 + 1}/2+B{q0 + 2})/COS(RADIANS(B{q0 + 3}))", "m = (H/2+cucur)/cos θ"),
+        ("Panjang bumbung (selari perabung)", f"=B{q0}+2*B{q0 + 2}", "m = W + 2×cucur"),
+        ("Luas cerun bumbung utama (2 cerun)", f"=2*B{q0 + 4}*B{q0 + 5}", "m²"),
+        ("Luas pelan bumbung (unjuran)", f"=B{q0 + 5}*(B{q0 + 1}+2*B{q0 + 2})", "m²"),
+        ("Kadar genting", TILE_PER_M2, "keping/m² (ANDAIAN)"),
+        ("Anggaran genting bumbung utama", f"=ROUNDUP(B{q0 + 6}*B{q0 + 8},0)", "keping (tanpa pembaziran)"),
+        ("Panjang perabung", f"=B{q0 + 5}", "m"),
+        ("Panjang lisplang cucur (2 sisi)", f"=2*B{q0 + 5}", "m"),
+        ("Panjang papan tebar layar (4)", f"=4*B{q0 + 4}", "m"),
+        ("Bumbung anjung sengkuap – luas", round(roof["aj_area"], 4), f"m² (kecerunan {AJ_PITCH}°)"),
+        ("Anggaran genting anjung", f"=ROUNDUP(B{q0 + 13}*B{q0 + 8},0)", "keping"),
+        ("JUMLAH LUAS BUMBUNG (utama + anjung)", f"=B{q0 + 6}+B{q0 + 13}", "m²"),
+    ]
+    for (a_, v_, u_) in Q:
+        ws.cell(row=r, column=1, value=a_); c = ws.cell(row=r, column=2, value=v_); c.number_format = "0.000"
+        ws.cell(row=r, column=3, value=u_)
+        r += 1
+    ws.cell(row=r - 1, column=1).font = B
+    r += 1
+    for name, z in levels + [("Aras lantai anjung", AJ_FFL), ("Atas bumbung anjung (pada dinding)", AJ_TOP)]:
+        ws.cell(row=r, column=1, value=name); c = ws.cell(row=r, column=2, value=round(z, 4)); c.number_format = "0.000"
+        ws.cell(row=r, column=3, value="m dari aras tanah (±0.000) – ANDAIAN")
+        r += 1
+    ws.column_dimensions["A"].width = 40
     ws.freeze_panes = "A6"
 
     # ---------------------------------------------------------- percanggahan

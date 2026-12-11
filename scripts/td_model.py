@@ -533,6 +533,109 @@ def site_extent():
     return min(xs), min(ys), max(xs), max(ys)
 
 
+
+# ======================================================= PANDANGAN SISI (Rev. 04)
+# Tiada lukisan pandangan sisi / ketinggian dalam bahan sumber. Semua ketinggian,
+# tingkap, bumbung & kemasan di bawah ialah ANDAIAN penyedia (arahan pemilik
+# 11.12.2026: "kiraan keluasan panjang semua mengikut awak").
+FFL1 = 0.450        # aras lantai Aras 1 dari aras tanah (3 anak tangga 150)     - ANDAIAN
+FFL2 = 3.750        # aras lantai Aras 2 (lantai ke lantai 3.300)                - ANDAIAN
+SLAB = 0.150        # tebal papak                                                - ANDAIAN
+BEAM = 0.300        # jalur rasuk tepi di bawah FFL2                             - ANDAIAN
+WP = 6.750          # aras alang bumbung (atas dinding Aras 2; siling 3.000)     - ANDAIAN
+KERB = 0.300        # dinding kaki (kerb) kaca Aras 2                            - ANDAIAN
+HEAD2 = 0.300       # jalur rasuk atas kaca Aras 2                               - ANDAIAN
+PITCH = 30.0        # kecerunan bumbung utama genting (pelana, perabung sepanjang paksi-x)
+OVH = 0.900         # unjuran cucur atap bumbung utama (semua sisi)              - ANDAIAN
+RTH = 0.250         # tebal bumbung (kasau + reng + genting, serenjang)          - ANDAIAN
+AJ_PITCH = 20.0     # kecerunan bumbung sengkuap anjung (genting min. ±17.5°)    - ANDAIAN
+AJ_TOP = 3.600      # aras sambungan bumbung anjung pada dinding (bawah papak)   - ANDAIAN
+AJ_FFL = 0.150      # aras lantai anjung (2 anak tangga turun dari D7)           - ANDAIAN
+TILE_PER_M2 = 10.5  # genting tanah liat / konkrit tipikal per m²                - ANDAIAN
+GLASS_MOD = 1.200   # modul bingkai kaca Aras 2 (ikut pelan)                     - ANDAIAN
+
+_tp = math.tan(math.radians(PITCH))
+RIDGE_U = WP + (H / 2) * _tp                        # bawah bumbung di perabung
+ROOF_DZ = RTH / math.cos(math.radians(PITCH))       # tebal menegak
+RIDGE = RIDGE_U + ROOF_DZ                           # aras perabung (atas)
+EAVE_U = WP - OVH * _tp                             # bawah hujung cucur
+EAVE_T = EAVE_U + ROOF_DZ                           # atas hujung cucur
+_ta = math.tan(math.radians(AJ_PITCH))
+AJ_EAVE = AJ_TOP - (AJ_D + EAVE) * _ta              # bawah cucur anjung
+AJ_BEAM = AJ_TOP - AJ_D * _ta                       # bawah bumbung di garis tiang
+
+# jenis bukaan: (lebar, tinggi, ambang dari FFL, keterangan)
+OPEN_TYPES = {
+    "D1": (DW, 2.100, 0.0, "Pintu utama – bingkai aluminium + kaca (ikut pelan D1)"),
+    "D7": (DW, 2.100, 0.0, "Pintu belakang ke anjung – kayu/aluminium (ikut pelan D7)"),
+    "T1": (1.500, 1.500, 0.900, "Tingkap kafe – aluminium, kaca jernih, gelangsar"),
+    "T2": (1.200, 0.600, 1.800, "Tingkap tinggi – kaca frosted (privasi rawatan)"),
+    "T3": (0.600, 0.450, 1.950, "Tingkap ventilasi – louvre kaca frosted (tandas/stor)"),
+}
+# bukaan Aras 1: (sisi, kod, pusat di sepanjang dinding dalam koord. bangunan)
+# sisi: 'H' hadapan (y=0, D1) | 'B' belakang (y=H) | 'KI' kiri (x=0, kafe) | 'KA' kanan (x=W, anjung)
+_cub = [A2 + ft(4) + i * ft(8) for i in range(3)]
+OPENINGS = (
+    [("H", "D1", A0 + ft(1.5) + DW / 2), ("H", "T1", A0 + ft(8.5)), ("H", "T2", A0 + ft(15.5)),
+     ("H", "T2", A1 - ft(2))] + [("H", "T2", c) for c in _cub] + [("H", "T3", (A4 + A5) / 2)]
+    + [("B", "T1", A0 + 2.600), ("B", "T1", A0 + 5.300)] + [("B", "T2", c) for c in _cub]
+    + [("B", "T3", (A4 + A5) / 2)]
+    + [("KI", "T1", C0 + 2.900), ("KI", "T1", C0 + 6.400), ("KI", "T1", C0 + 9.900)]
+    + [("KA", "T3", (C0 + C1) / 2), ("KA", "T2", (ST_R[1] + ST_R[3]) / 2),
+       ("KA", "D7", C2 + ft(7) + 0.300 + DW / 2), ("KA", "T3", (C4 + TM) / 2), ("KA", "T3", (TM + TI + C5) / 2)]
+)
+# zon kaca frosted Aras 2 (koord. sepanjang dinding) - privasi ruang rawatan/tandas/stor
+FROST = {"H": [(B1, W)], "B": [(B1, W)], "KI": [], "KA": [(0, C1 + TI / 2), (C3 + TI / 2, H)]}
+FACES = {
+    "H": ("PANDANGAN HADAPAN", "sisi pintu masuk D1 (y = 0)", W),
+    "B": ("PANDANGAN BELAKANG", "sisi belakang (y = H)", W),
+    "KI": ("PANDANGAN SISI KIRI", "sisi kafe (x = 0)", H),
+    "KA": ("PANDANGAN SISI KANAN", "sisi servis & anjung belakang (x = W)", H),
+}
+
+
+def face_u(face, c):
+    """Koordinat sepanjang dinding -> u pada lukisan (kiri ke kanan bila dipandang dari luar)."""
+    if face == "B":
+        return W - c
+    if face == "KI":
+        return H - c
+    return c
+
+
+def elev_schedule():
+    """Kiraan fasad, bukaan & bumbung (semua ANDAIAN kecuali panjang dinding (T))."""
+    faces = {}
+    for f, (t, sub, L) in FACES.items():
+        ops = [(code, c) for (ff, code, c) in OPENINGS if ff == f]
+        a_ops = sum(OPEN_TYPES[code][0] * OPEN_TYPES[code][1] for code, _ in ops)
+        a1 = L * FFL2                           # tanah -> FFL2 (termasuk kaki dinding & rasuk)
+        glass_h = WP - HEAD2 - (FFL2 + KERB)
+        a2 = L * (WP - FFL2)
+        glass = L * glass_h
+        frost = sum((min(b, L) - max(a, 0)) * glass_h for a, b in FROST[f])
+        gable = (H * (RIDGE_U - WP) / 2) if f in ("KI", "KA") else 0.0
+        faces[f] = dict(L=L, a1=a1, ops=a_ops, net1=a1 - a_ops, a2=a2, glass=glass, frost=frost,
+                        clear=glass - frost, band2=a2 - glass, gable=gable, total=a1 + a2 + gable,
+                        n=len(ops))
+    counts = {}
+    for (f, code, c) in OPENINGS:
+        counts.setdefault(code, {k: 0 for k in FACES})
+        counts[code][f] += 1
+    slope = (H / 2 + OVH) / math.cos(math.radians(PITCH))
+    rlen = W + 2 * OVH
+    roof = dict(slope=slope, length=rlen, area=2 * slope * rlen, ridge=rlen,
+                fascia=2 * rlen, barge=4 * slope, gutter=2 * rlen + H,
+                tiles=2 * slope * rlen * TILE_PER_M2,
+                aj_slope=(AJ_D + EAVE) / math.cos(math.radians(AJ_PITCH)),
+                aj_area=(AJ_D + EAVE) / math.cos(math.radians(AJ_PITCH)) * H,
+                plan_area=(W + 2 * OVH) * (H + 2 * OVH))
+    roof["aj_tiles"] = roof["aj_area"] * TILE_PER_M2
+    levels = [("ARAS TANAH", 0.0), ("ARAS LANTAI 1 (FFL)", FFL1), ("ARAS LANTAI 2 (FFL)", FFL2),
+              ("ARAS ALANG BUMBUNG", WP), ("ARAS PERABUNG", RIDGE)]
+    return faces, counts, roof, levels
+
+
 if __name__ == "__main__":
     rows, s, _ = schedule()
     print(f"Bangunan {f_len(W)} x {f_len(H)}  GFA {f_area(s['gfa'])} setingkat")

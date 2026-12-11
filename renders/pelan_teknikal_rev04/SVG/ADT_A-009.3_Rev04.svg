@@ -1,0 +1,711 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="841.0mm" height="594.0mm" viewBox="0 0 841.0 594.0">
+<rect x="0" y="0" width="841.0" height="594.0" fill="#ffffff"/>
+<rect x="20.000" y="10.000" width="811.000" height="574.000" stroke="#000000" stroke-width="0.700" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="22.000" y="12.000" width="807.000" height="570.000" stroke="#000000" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="656.000" y1="12.000" x2="656.000" y2="582.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="660.000" y="19.000" font-family="Liberation Sans, Arial, sans-serif" font-size="3.40" text-anchor="start" fill="#000000" font-weight="bold">PETUNJUK / LEGEND</text>
+<rect x="660.000" y="25.000" width="12.000" height="3.200" stroke="#000000" stroke-width="0.250" fill="#e7b595" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="25.800" x2="672.000" y2="25.800" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="26.600" x2="672.000" y2="26.600" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="27.400" x2="672.000" y2="27.400" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="27.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Bumbung genting (pelana 30°) – ANDAIAN</text>
+<rect x="660.000" y="29.800" width="12.000" height="3.200" stroke="#000000" stroke-width="0.250" fill="#f5f2ea" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="32.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Dinding plaster &amp; cat</text>
+<rect x="660.000" y="34.600" width="12.000" height="3.200" stroke="#000000" stroke-width="0.250" fill="#d5eaf7" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="37.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Kaca jernih berbingkai</text>
+<rect x="660.000" y="39.400" width="12.000" height="3.200" stroke="#000000" stroke-width="0.250" fill="#bfcfdb" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="39.900" x2="660.500" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="40.800" x2="661.400" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="41.700" x2="662.300" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.000" y1="42.600" x2="663.200" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="660.900" y1="42.600" x2="664.100" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="661.800" y1="42.600" x2="665.000" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="662.700" y1="42.600" x2="665.900" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="663.600" y1="42.600" x2="666.800" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="664.500" y1="42.600" x2="667.700" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="665.400" y1="42.600" x2="668.600" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="666.300" y1="42.600" x2="669.500" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="667.200" y1="42.600" x2="670.400" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="668.100" y1="42.600" x2="671.300" y2="39.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="669.000" y1="42.600" x2="672.000" y2="39.600" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="669.900" y1="42.600" x2="672.000" y2="40.500" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="670.800" y1="42.600" x2="672.000" y2="41.400" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="671.700" y1="42.600" x2="672.000" y2="42.300" stroke="#3b8cc4" stroke-width="0.100" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="42.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Kaca frosted (privasi)</text>
+<rect x="660.000" y="44.200" width="12.000" height="3.200" stroke="#000000" stroke-width="0.250" fill="#d6cfbf" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="46.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Kaki dinding / anak tangga / lantai anjung</text>
+<line x1="660.000" y1="50.600" x2="672.000" y2="50.600" stroke="#14286e" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="659.100" y1="51.500" x2="660.900" y2="49.700" stroke="#14286e" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="671.100" y1="51.500" x2="672.900" y2="49.700" stroke="#14286e" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="675.000" y="51.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Dimensi: meter (kaki) – biru gelap</text>
+<text x="666.000" y="56.600" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="middle" fill="#d0021b" font-weight="bold">TBC</text>
+<text x="675.000" y="56.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">TBC – To Be Confirmed / Perlu Pengesahan</text>
+<text x="666.000" y="61.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="middle" fill="#000000" font-weight="bold">(T)</text>
+<text x="675.000" y="61.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">Ukuran TERBITAN: dari lakaran + modul 8'×10'</text>
+<line x1="656.000" y1="65.400" x2="829.000" y2="65.400" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="660.000" y="72.400" font-family="Liberation Sans, Arial, sans-serif" font-size="3.40" text-anchor="start" fill="#000000" font-weight="bold">NOTA / NOTES</text>
+<text x="660.000" y="77.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#d0021b">1. Tiada lukisan pandangan sisi dalam bahan sumber. Semua ketinggian, tingkap, bumbung &amp; kemasan ialah ANDAIAN penyedia (arahan pemilik</text>
+<text x="663.200" y="81.150" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#d0021b">11.12.2026: kiraan mengikut penyedia) – TBC.</text>
+<text x="660.000" y="85.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">2. Aras: tanah ±0.000; lantai Aras 1 +0.450; lantai Aras 2 +3.750 (lantai ke lantai 3.300); alang bumbung +6.750; perabung +10.703.</text>
+<text x="660.000" y="89.450" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">3. Bumbung utama genting pelana 30°, perabung sepanjang bangunan, cucur atap 0.900 semua sisi. Anjung belakang: sengkuap 20°.</text>
+<text x="660.000" y="93.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">4. Aras 1 konkrit/bata berplaster; Aras 2 dinding kaca berbingkai (Proposal). Kaca frosted di ruang rawatan, tandas &amp; stor untuk privasi.</text>
+<text x="660.000" y="97.750" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#000000">5. Panjang dinding (T) ikut pelan A-002; tingkap diletak ikut fungsi ruang dalam pelan (tiada dalam lakaran).</text>
+<text x="660.000" y="101.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.45" text-anchor="start" fill="#d0021b">6. Tingkap/pintu kecemasan, ventilasi &amp; pencahayaan perlu disemak ikut UBBL – TBC.</text>
+<line x1="656.000" y1="107.050" x2="829.000" y2="107.050" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="656.000" y1="571.000" x2="829.000" y2="571.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="571.000" x2="742.500" y2="582.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="574.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DATE / TARIKH</text>
+<text x="658.500" y="579.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">11.12.2026</text>
+<text x="745.000" y="574.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">SHEET / HELAIAN</text>
+<text x="745.000" y="579.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">15 / 17</text>
+<line x1="656.000" y1="560.000" x2="829.000" y2="560.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="560.000" x2="742.500" y2="571.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="563.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">REVISION / SEMAKAN</text>
+<text x="658.500" y="568.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">Rev. 04</text>
+<text x="745.000" y="563.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">UNIT</text>
+<text x="745.000" y="568.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">Meter (Feet)</text>
+<line x1="656.000" y1="549.000" x2="829.000" y2="549.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="742.500" y1="549.000" x2="742.500" y2="560.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="552.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">SCALE / SKALA</text>
+<text x="658.500" y="557.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="start" fill="#000000" font-weight="bold">1:50 @ A1  |  1:100 @ A3</text>
+<text x="745.000" y="552.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWN / LUKIS</text>
+<text x="745.000" y="557.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.30" text-anchor="start" fill="#000000" font-weight="bold">ADT – Konsep</text>
+<line x1="656.000" y1="537.000" x2="829.000" y2="537.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="657.500" y="538.500" width="170.000" height="9.000" stroke="#d0021b" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="742.500" y="542.000" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#d0021b">DRAWING STATUS / STATUS LUKISAN</text>
+<text x="742.500" y="546.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.70" text-anchor="middle" fill="#d0021b" font-weight="bold">PRELIMINARY DRAWING – FOR REVIEW  ·  BUKAN UNTUK PEMBINAAN</text>
+<line x1="656.000" y1="515.000" x2="829.000" y2="515.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="519.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWING NUMBER / NO. LUKISAN</text>
+<text x="742.500" y="532.500" font-family="Liberation Sans, Arial, sans-serif" font-size="12.50" text-anchor="middle" fill="#000000" font-weight="bold">A-009.3</text>
+<line x1="656.000" y1="500.000" x2="829.000" y2="500.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="504.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">DRAWING TITLE / TAJUK LUKISAN</text>
+<text x="660.000" y="510.500" font-family="Liberation Sans, Arial, sans-serif" font-size="4.60" text-anchor="start" fill="#000000" font-weight="bold">PANDANGAN SISI KIRI – ARAS 1 &amp; ARAS 2</text>
+<line x1="656.000" y1="489.000" x2="829.000" y2="489.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="492.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">PREPARED FOR / DISEDIAKAN UNTUK</text>
+<text x="660.000" y="497.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Pak Su Den</text>
+<line x1="656.000" y1="478.000" x2="829.000" y2="478.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="481.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">CLIENT / KLIEN</text>
+<text x="660.000" y="486.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Mohd Abiddin Bin Ahmad (Pak Su Den)</text>
+<line x1="656.000" y1="467.000" x2="829.000" y2="467.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="470.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">LOCATION / LOKASI</text>
+<text x="660.000" y="475.800" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">Batu Pahat, Johor (alamat &amp; no. lot: TBC)</text>
+<line x1="656.000" y1="443.000" x2="829.000" y2="443.000" stroke="#000000" stroke-width="0.500" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="447.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000">PROJECT TITLE / TAJUK PROJEK</text>
+<text x="660.000" y="456.000" font-family="Liberation Sans, Arial, sans-serif" font-size="6.20" text-anchor="start" fill="#000000" font-weight="bold">ANJUNG DANGAU TERAPI</text>
+<text x="660.000" y="462.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000">Pusat Terapi &amp; Urutan Tradisional – Bangunan 2 Tingkat</text>
+<line x1="656.000" y1="413.800" x2="829.000" y2="413.800" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="658.500" y="417.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">REVISION / SEMAKAN</text>
+<text x="658.500" y="422.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">REV.</text>
+<text x="669.000" y="422.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">TARIKH</text>
+<text x="689.000" y="422.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#000000" font-weight="bold">PERKARA</text>
+<text x="658.500" y="427.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">01</text>
+<text x="669.000" y="427.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="427.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Pratonton pertama untuk semakan</text>
+<text x="658.500" y="431.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">02</text>
+<text x="669.000" y="431.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="431.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tambah anjung belakang berbumbung Aras 1</text>
+<text x="658.500" y="435.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">03</text>
+<text x="669.000" y="435.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">10.12.2026</text>
+<text x="689.000" y="435.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tapak: bangunan serong 30° &amp; ke dalam lot</text>
+<text x="658.500" y="440.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">04</text>
+<text x="669.000" y="440.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">11.12.2026</text>
+<text x="689.000" y="440.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Tambah pandangan sisi 4 sisi + kiraan</text>
+<polygon points="164.080,342.000 513.920,342.000 513.920,335.000 164.080,335.000" stroke="none" stroke-width="0.000" fill="#f2f2f2" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.080" y1="336.000" x2="165.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.080" y1="337.200" x2="166.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.080" y1="338.400" x2="167.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.080" y1="339.600" x2="168.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.080" y1="340.800" x2="169.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.080" y1="342.000" x2="171.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="165.280" y1="342.000" x2="172.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="166.480" y1="342.000" x2="173.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="167.680" y1="342.000" x2="174.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="168.880" y1="342.000" x2="175.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="170.080" y1="342.000" x2="177.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="171.280" y1="342.000" x2="178.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="172.480" y1="342.000" x2="179.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="173.680" y1="342.000" x2="180.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="174.880" y1="342.000" x2="181.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="176.080" y1="342.000" x2="183.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="177.280" y1="342.000" x2="184.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="178.480" y1="342.000" x2="185.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="179.680" y1="342.000" x2="186.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="180.880" y1="342.000" x2="187.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="182.080" y1="342.000" x2="189.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="183.280" y1="342.000" x2="190.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="184.480" y1="342.000" x2="191.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="185.680" y1="342.000" x2="192.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="186.880" y1="342.000" x2="193.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="188.080" y1="342.000" x2="195.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="189.280" y1="342.000" x2="196.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="190.480" y1="342.000" x2="197.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="191.680" y1="342.000" x2="198.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="192.880" y1="342.000" x2="199.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="194.080" y1="342.000" x2="201.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="195.280" y1="342.000" x2="202.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="196.480" y1="342.000" x2="203.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="197.680" y1="342.000" x2="204.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="198.880" y1="342.000" x2="205.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="200.080" y1="342.000" x2="207.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="201.280" y1="342.000" x2="208.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="202.480" y1="342.000" x2="209.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="203.680" y1="342.000" x2="210.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="204.880" y1="342.000" x2="211.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="206.080" y1="342.000" x2="213.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="207.280" y1="342.000" x2="214.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="208.480" y1="342.000" x2="215.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="209.680" y1="342.000" x2="216.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="210.880" y1="342.000" x2="217.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="212.080" y1="342.000" x2="219.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="213.280" y1="342.000" x2="220.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="214.480" y1="342.000" x2="221.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="215.680" y1="342.000" x2="222.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="216.880" y1="342.000" x2="223.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="218.080" y1="342.000" x2="225.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="219.280" y1="342.000" x2="226.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="220.480" y1="342.000" x2="227.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="221.680" y1="342.000" x2="228.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="222.880" y1="342.000" x2="229.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="224.080" y1="342.000" x2="231.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="225.280" y1="342.000" x2="232.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="226.480" y1="342.000" x2="233.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="227.680" y1="342.000" x2="234.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="228.880" y1="342.000" x2="235.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="230.080" y1="342.000" x2="237.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="231.280" y1="342.000" x2="238.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="232.480" y1="342.000" x2="239.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="233.680" y1="342.000" x2="240.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="234.880" y1="342.000" x2="241.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="236.080" y1="342.000" x2="243.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="237.280" y1="342.000" x2="244.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="238.480" y1="342.000" x2="245.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="239.680" y1="342.000" x2="246.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="240.880" y1="342.000" x2="247.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="242.080" y1="342.000" x2="249.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="243.280" y1="342.000" x2="250.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="244.480" y1="342.000" x2="251.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="245.680" y1="342.000" x2="252.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="246.880" y1="342.000" x2="253.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="248.080" y1="342.000" x2="255.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="249.280" y1="342.000" x2="256.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="250.480" y1="342.000" x2="257.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="251.680" y1="342.000" x2="258.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="252.880" y1="342.000" x2="259.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="254.080" y1="342.000" x2="261.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="255.280" y1="342.000" x2="262.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="256.480" y1="342.000" x2="263.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="257.680" y1="342.000" x2="264.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="258.880" y1="342.000" x2="265.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="260.080" y1="342.000" x2="267.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="261.280" y1="342.000" x2="268.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="262.480" y1="342.000" x2="269.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="263.680" y1="342.000" x2="270.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="264.880" y1="342.000" x2="271.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="266.080" y1="342.000" x2="273.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="267.280" y1="342.000" x2="274.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="268.480" y1="342.000" x2="275.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="269.680" y1="342.000" x2="276.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="270.880" y1="342.000" x2="277.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="272.080" y1="342.000" x2="279.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="273.280" y1="342.000" x2="280.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="274.480" y1="342.000" x2="281.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="275.680" y1="342.000" x2="282.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="276.880" y1="342.000" x2="283.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="278.080" y1="342.000" x2="285.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="279.280" y1="342.000" x2="286.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="280.480" y1="342.000" x2="287.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="281.680" y1="342.000" x2="288.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="282.880" y1="342.000" x2="289.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="284.080" y1="342.000" x2="291.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="285.280" y1="342.000" x2="292.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="286.480" y1="342.000" x2="293.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="287.680" y1="342.000" x2="294.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="288.880" y1="342.000" x2="295.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="290.080" y1="342.000" x2="297.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="291.280" y1="342.000" x2="298.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="292.480" y1="342.000" x2="299.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="293.680" y1="342.000" x2="300.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="294.880" y1="342.000" x2="301.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="296.080" y1="342.000" x2="303.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="297.280" y1="342.000" x2="304.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="298.480" y1="342.000" x2="305.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="299.680" y1="342.000" x2="306.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="300.880" y1="342.000" x2="307.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="302.080" y1="342.000" x2="309.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="303.280" y1="342.000" x2="310.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="304.480" y1="342.000" x2="311.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="305.680" y1="342.000" x2="312.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="306.880" y1="342.000" x2="313.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="308.080" y1="342.000" x2="315.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="309.280" y1="342.000" x2="316.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="310.480" y1="342.000" x2="317.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="311.680" y1="342.000" x2="318.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="312.880" y1="342.000" x2="319.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="314.080" y1="342.000" x2="321.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="315.280" y1="342.000" x2="322.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="316.480" y1="342.000" x2="323.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="317.680" y1="342.000" x2="324.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="318.880" y1="342.000" x2="325.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="320.080" y1="342.000" x2="327.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="321.280" y1="342.000" x2="328.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="322.480" y1="342.000" x2="329.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="323.680" y1="342.000" x2="330.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="324.880" y1="342.000" x2="331.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="326.080" y1="342.000" x2="333.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="327.280" y1="342.000" x2="334.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="328.480" y1="342.000" x2="335.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="329.680" y1="342.000" x2="336.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="330.880" y1="342.000" x2="337.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="332.080" y1="342.000" x2="339.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="333.280" y1="342.000" x2="340.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="334.480" y1="342.000" x2="341.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="335.680" y1="342.000" x2="342.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="336.880" y1="342.000" x2="343.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="338.080" y1="342.000" x2="345.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="339.280" y1="342.000" x2="346.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="340.480" y1="342.000" x2="347.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="341.680" y1="342.000" x2="348.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="342.880" y1="342.000" x2="349.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="344.080" y1="342.000" x2="351.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="345.280" y1="342.000" x2="352.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="346.480" y1="342.000" x2="353.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="347.680" y1="342.000" x2="354.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="348.880" y1="342.000" x2="355.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="350.080" y1="342.000" x2="357.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="351.280" y1="342.000" x2="358.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="352.480" y1="342.000" x2="359.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="353.680" y1="342.000" x2="360.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="354.880" y1="342.000" x2="361.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="356.080" y1="342.000" x2="363.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="357.280" y1="342.000" x2="364.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="358.480" y1="342.000" x2="365.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="359.680" y1="342.000" x2="366.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="360.880" y1="342.000" x2="367.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="362.080" y1="342.000" x2="369.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="363.280" y1="342.000" x2="370.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="364.480" y1="342.000" x2="371.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="365.680" y1="342.000" x2="372.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="366.880" y1="342.000" x2="373.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="368.080" y1="342.000" x2="375.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="369.280" y1="342.000" x2="376.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="370.480" y1="342.000" x2="377.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="371.680" y1="342.000" x2="378.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="372.880" y1="342.000" x2="379.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="374.080" y1="342.000" x2="381.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="375.280" y1="342.000" x2="382.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="376.480" y1="342.000" x2="383.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="377.680" y1="342.000" x2="384.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="378.880" y1="342.000" x2="385.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="380.080" y1="342.000" x2="387.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="381.280" y1="342.000" x2="388.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="382.480" y1="342.000" x2="389.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="383.680" y1="342.000" x2="390.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="384.880" y1="342.000" x2="391.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="386.080" y1="342.000" x2="393.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="387.280" y1="342.000" x2="394.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="388.480" y1="342.000" x2="395.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="389.680" y1="342.000" x2="396.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="390.880" y1="342.000" x2="397.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="392.080" y1="342.000" x2="399.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="393.280" y1="342.000" x2="400.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="394.480" y1="342.000" x2="401.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="395.680" y1="342.000" x2="402.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="396.880" y1="342.000" x2="403.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="398.080" y1="342.000" x2="405.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="399.280" y1="342.000" x2="406.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="400.480" y1="342.000" x2="407.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="401.680" y1="342.000" x2="408.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="402.880" y1="342.000" x2="409.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="404.080" y1="342.000" x2="411.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="405.280" y1="342.000" x2="412.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="406.480" y1="342.000" x2="413.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="407.680" y1="342.000" x2="414.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="408.880" y1="342.000" x2="415.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="410.080" y1="342.000" x2="417.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="411.280" y1="342.000" x2="418.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="412.480" y1="342.000" x2="419.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="413.680" y1="342.000" x2="420.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="414.880" y1="342.000" x2="421.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="416.080" y1="342.000" x2="423.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="417.280" y1="342.000" x2="424.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="418.480" y1="342.000" x2="425.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="419.680" y1="342.000" x2="426.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="420.880" y1="342.000" x2="427.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="422.080" y1="342.000" x2="429.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="423.280" y1="342.000" x2="430.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="424.480" y1="342.000" x2="431.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="425.680" y1="342.000" x2="432.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="426.880" y1="342.000" x2="433.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="428.080" y1="342.000" x2="435.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="429.280" y1="342.000" x2="436.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="430.480" y1="342.000" x2="437.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="431.680" y1="342.000" x2="438.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="432.880" y1="342.000" x2="439.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.080" y1="342.000" x2="441.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="435.280" y1="342.000" x2="442.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="436.480" y1="342.000" x2="443.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="437.680" y1="342.000" x2="444.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="438.880" y1="342.000" x2="445.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="440.080" y1="342.000" x2="447.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="441.280" y1="342.000" x2="448.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="442.480" y1="342.000" x2="449.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="443.680" y1="342.000" x2="450.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="444.880" y1="342.000" x2="451.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="446.080" y1="342.000" x2="453.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="447.280" y1="342.000" x2="454.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="448.480" y1="342.000" x2="455.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="449.680" y1="342.000" x2="456.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="450.880" y1="342.000" x2="457.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="452.080" y1="342.000" x2="459.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="453.280" y1="342.000" x2="460.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="454.480" y1="342.000" x2="461.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="455.680" y1="342.000" x2="462.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="456.880" y1="342.000" x2="463.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="458.080" y1="342.000" x2="465.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="459.280" y1="342.000" x2="466.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="460.480" y1="342.000" x2="467.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="461.680" y1="342.000" x2="468.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="462.880" y1="342.000" x2="469.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="464.080" y1="342.000" x2="471.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="465.280" y1="342.000" x2="472.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="466.480" y1="342.000" x2="473.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="467.680" y1="342.000" x2="474.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="468.880" y1="342.000" x2="475.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="470.080" y1="342.000" x2="477.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="471.280" y1="342.000" x2="478.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="472.480" y1="342.000" x2="479.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="473.680" y1="342.000" x2="480.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="474.880" y1="342.000" x2="481.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="476.080" y1="342.000" x2="483.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="477.280" y1="342.000" x2="484.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="478.480" y1="342.000" x2="485.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="479.680" y1="342.000" x2="486.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="480.880" y1="342.000" x2="487.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="482.080" y1="342.000" x2="489.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="483.280" y1="342.000" x2="490.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="484.480" y1="342.000" x2="491.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="485.680" y1="342.000" x2="492.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="486.880" y1="342.000" x2="493.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="488.080" y1="342.000" x2="495.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="489.280" y1="342.000" x2="496.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="490.480" y1="342.000" x2="497.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="491.680" y1="342.000" x2="498.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="492.880" y1="342.000" x2="499.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="494.080" y1="342.000" x2="501.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="495.280" y1="342.000" x2="502.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="496.480" y1="342.000" x2="503.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="497.680" y1="342.000" x2="504.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="498.880" y1="342.000" x2="505.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="500.080" y1="342.000" x2="507.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="501.280" y1="342.000" x2="508.280" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="502.480" y1="342.000" x2="509.480" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="503.680" y1="342.000" x2="510.680" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="504.880" y1="342.000" x2="511.880" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="506.080" y1="342.000" x2="513.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="507.280" y1="342.000" x2="513.920" y2="335.360" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="508.480" y1="342.000" x2="513.920" y2="336.560" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="509.680" y1="342.000" x2="513.920" y2="337.760" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="510.880" y1="342.000" x2="513.920" y2="338.960" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="512.080" y1="342.000" x2="513.920" y2="340.160" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="513.280" y1="342.000" x2="513.920" y2="341.360" stroke="#9a9a9a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="212.080,335.000 465.920,335.000 465.920,266.000 212.080,266.000" stroke="#000000" stroke-width="0.450" fill="#f5f2ea" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="212.080,335.000 465.920,335.000 465.920,326.000 212.080,326.000" stroke="#000000" stroke-width="0.300" fill="#d6cfbf" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="212.080,266.000 465.920,266.000 465.920,260.000 212.080,260.000" stroke="#000000" stroke-width="0.300" fill="#e4dfd3" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="212.080,260.000 465.920,260.000 465.920,254.000 212.080,254.000" stroke="#000000" stroke-width="0.300" fill="#e4dfd3" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="212.080,254.000 465.920,254.000 465.920,206.000 212.080,206.000" stroke="#000000" stroke-width="0.300" fill="#d5eaf7" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="212.080" y1="254.000" x2="212.080" y2="206.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="235.156" y1="254.000" x2="235.156" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="258.233" y1="254.000" x2="258.233" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="281.309" y1="254.000" x2="281.309" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="304.385" y1="254.000" x2="304.385" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="327.462" y1="254.000" x2="327.462" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="350.538" y1="254.000" x2="350.538" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="373.615" y1="254.000" x2="373.615" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="396.691" y1="254.000" x2="396.691" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="419.767" y1="254.000" x2="419.767" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="442.844" y1="254.000" x2="442.844" y2="206.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="465.920" y1="254.000" x2="465.920" y2="206.000" stroke="#000000" stroke-width="0.350" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="212.080" y1="218.000" x2="465.920" y2="218.000" stroke="#000000" stroke-width="0.200" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="212.080,206.000 465.920,206.000 465.920,200.000 212.080,200.000" stroke="#000000" stroke-width="0.300" fill="#e4dfd3" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="388.920,309.000 420.920,309.000 420.920,277.000 388.920,277.000" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="389.920,308.000 419.920,308.000 419.920,278.000 389.920,278.000" stroke="#000000" stroke-width="0.250" fill="#d5eaf7" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="404.920" y1="308.000" x2="404.920" y2="278.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="318.920,309.000 350.920,309.000 350.920,277.000 318.920,277.000" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="319.920,308.000 349.920,308.000 349.920,278.000 319.920,278.000" stroke="#000000" stroke-width="0.250" fill="#d5eaf7" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="334.920" y1="308.000" x2="334.920" y2="278.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="248.920,309.000 280.920,309.000 280.920,277.000 248.920,277.000" stroke="#000000" stroke-width="0.350" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="249.920,308.000 279.920,308.000 279.920,278.000 249.920,278.000" stroke="#000000" stroke-width="0.250" fill="#d5eaf7" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="264.920" y1="308.000" x2="264.920" y2="278.000" stroke="#000000" stroke-width="0.250" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="212.080,200.000 465.920,200.000 339.000,126.723" stroke="#000000" stroke-width="0.300" fill="#f5f2ea" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="218.080" y1="200.000" x2="218.080" y2="196.536" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="224.080" y1="200.000" x2="224.080" y2="193.072" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="230.080" y1="200.000" x2="230.080" y2="189.608" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="236.080" y1="200.000" x2="236.080" y2="186.144" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="242.080" y1="200.000" x2="242.080" y2="182.679" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="248.080" y1="200.000" x2="248.080" y2="179.215" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="254.080" y1="200.000" x2="254.080" y2="175.751" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="260.080" y1="200.000" x2="260.080" y2="172.287" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="266.080" y1="200.000" x2="266.080" y2="168.823" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="272.080" y1="200.000" x2="272.080" y2="165.359" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="278.080" y1="200.000" x2="278.080" y2="161.895" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="284.080" y1="200.000" x2="284.080" y2="158.431" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="290.080" y1="200.000" x2="290.080" y2="154.967" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="296.080" y1="200.000" x2="296.080" y2="151.503" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="302.080" y1="200.000" x2="302.080" y2="148.038" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="308.080" y1="200.000" x2="308.080" y2="144.574" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="314.080" y1="200.000" x2="314.080" y2="141.110" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="320.080" y1="200.000" x2="320.080" y2="137.646" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="326.080" y1="200.000" x2="326.080" y2="134.182" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="332.080" y1="200.000" x2="332.080" y2="130.718" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="338.080" y1="200.000" x2="338.080" y2="127.254" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="344.080" y1="200.000" x2="344.080" y2="129.656" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="350.080" y1="200.000" x2="350.080" y2="133.120" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="356.080" y1="200.000" x2="356.080" y2="136.584" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="362.080" y1="200.000" x2="362.080" y2="140.048" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="368.080" y1="200.000" x2="368.080" y2="143.512" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="374.080" y1="200.000" x2="374.080" y2="146.976" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="380.080" y1="200.000" x2="380.080" y2="150.440" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="386.080" y1="200.000" x2="386.080" y2="153.904" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="392.080" y1="200.000" x2="392.080" y2="157.368" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="398.080" y1="200.000" x2="398.080" y2="160.833" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="404.080" y1="200.000" x2="404.080" y2="164.297" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="410.080" y1="200.000" x2="410.080" y2="167.761" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="416.080" y1="200.000" x2="416.080" y2="171.225" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="422.080" y1="200.000" x2="422.080" y2="174.689" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="428.080" y1="200.000" x2="428.080" y2="178.153" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="434.080" y1="200.000" x2="434.080" y2="181.617" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="440.080" y1="200.000" x2="440.080" y2="185.081" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="446.080" y1="200.000" x2="446.080" y2="188.545" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="452.080" y1="200.000" x2="452.080" y2="192.009" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="458.080" y1="200.000" x2="458.080" y2="195.474" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="464.080" y1="200.000" x2="464.080" y2="198.938" stroke="#7a7a7a" stroke-width="0.120" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="319.000,169.723 359.000,169.723 359.000,151.723 319.000,151.723" stroke="#000000" stroke-width="0.300" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="319.000" y1="166.723" x2="359.000" y2="166.723" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="319.000" y1="163.723" x2="359.000" y2="163.723" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="319.000" y1="160.723" x2="359.000" y2="160.723" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="319.000" y1="157.723" x2="359.000" y2="157.723" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="319.000" y1="154.723" x2="359.000" y2="154.723" stroke="#000000" stroke-width="0.150" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="194.080,210.392 339.000,126.723 483.920,210.392 483.920,204.619 339.000,120.949 194.080,204.619" stroke="#000000" stroke-width="0.400" fill="#e7b595" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="164.080" y1="335.000" x2="513.920" y2="335.000" stroke="#000000" stroke-width="0.800" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="402.520,273.200 404.920,270.800 407.320,273.200 404.920,275.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="404.920" y="273.830" font-family="Liberation Sans, Arial, sans-serif" font-size="1.80" text-anchor="middle" fill="#000000" font-weight="bold">T1</text>
+<polygon points="332.520,273.200 334.920,270.800 337.320,273.200 334.920,275.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="334.920" y="273.830" font-family="Liberation Sans, Arial, sans-serif" font-size="1.80" text-anchor="middle" fill="#000000" font-weight="bold">T1</text>
+<polygon points="262.520,273.200 264.920,270.800 267.320,273.200 264.920,275.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="264.920" y="273.830" font-family="Liberation Sans, Arial, sans-serif" font-size="1.80" text-anchor="middle" fill="#000000" font-weight="bold">T1</text>
+<polygon points="285.232,177.920 291.232,177.920 291.232,174.080 285.232,174.080" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="288.232" y="176.665" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000" font-weight="bold">M3</text>
+<polygon points="391.845,209.426 397.845,209.426 397.845,205.586 391.845,205.586" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="394.845" y="208.171" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000" font-weight="bold">M2</text>
+<polygon points="336.000,318.920 342.000,318.920 342.000,315.080 336.000,315.080" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="339.000" y="317.665" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000" font-weight="bold">M6</text>
+<polygon points="366.461,264.920 372.461,264.920 372.461,261.080 366.461,261.080" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="369.461" y="263.665" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000" font-weight="bold">M7</text>
+<polygon points="323.308,332.420 329.308,332.420 329.308,328.580 323.308,328.580" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="326.308" y="331.165" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000" font-weight="bold">M8</text>
+<polygon points="336.000,231.920 342.000,231.920 342.000,228.080 336.000,228.080" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="339.000" y="230.665" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000" font-weight="bold">M4</text>
+<polygon points="247.156,188.539 253.156,188.539 253.156,184.699 247.156,184.699" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="250.156" y="187.284" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="middle" fill="#000000" font-weight="bold">M1</text>
+<line x1="186.080" y1="335.000" x2="212.080" y2="335.000" stroke="#9a9a9a" stroke-width="0.130" fill="none" stroke-dasharray="2.00 1.00" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="184.280,332.480 187.880,332.480 186.080,335.000" stroke="#000000" stroke-width="0.250" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="183.080" y="333.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="end" fill="#000000" font-weight="bold">±0.000</text>
+<text x="183.080" y="337.400" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="end" fill="#000000">ARAS TANAH</text>
+<line x1="186.080" y1="326.000" x2="212.080" y2="326.000" stroke="#9a9a9a" stroke-width="0.130" fill="none" stroke-dasharray="2.00 1.00" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="184.280,323.480 187.880,323.480 186.080,326.000" stroke="#000000" stroke-width="0.250" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="183.080" y="324.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="end" fill="#000000" font-weight="bold">+0.450</text>
+<text x="183.080" y="328.400" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="end" fill="#000000">ARAS LANTAI 1 (FFL)</text>
+<line x1="186.080" y1="260.000" x2="212.080" y2="260.000" stroke="#9a9a9a" stroke-width="0.130" fill="none" stroke-dasharray="2.00 1.00" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="184.280,257.480 187.880,257.480 186.080,260.000" stroke="#000000" stroke-width="0.250" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="183.080" y="258.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="end" fill="#000000" font-weight="bold">+3.750</text>
+<text x="183.080" y="262.400" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="end" fill="#000000">ARAS LANTAI 2 (FFL)</text>
+<line x1="186.080" y1="200.000" x2="212.080" y2="200.000" stroke="#9a9a9a" stroke-width="0.130" fill="none" stroke-dasharray="2.00 1.00" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="184.280,197.480 187.880,197.480 186.080,200.000" stroke="#000000" stroke-width="0.250" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="183.080" y="198.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="end" fill="#000000" font-weight="bold">+6.750</text>
+<text x="183.080" y="202.400" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="end" fill="#000000">ARAS ALANG BUMBUNG</text>
+<line x1="186.080" y1="120.949" x2="202.080" y2="120.949" stroke="#9a9a9a" stroke-width="0.130" fill="none" stroke-dasharray="2.00 1.00" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="184.280,118.429 187.880,118.429 186.080,120.949" stroke="#000000" stroke-width="0.250" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="183.080" y="119.749" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="end" fill="#000000" font-weight="bold">+10.703</text>
+<text x="183.080" y="123.349" font-family="Liberation Sans, Arial, sans-serif" font-size="1.90" text-anchor="end" fill="#000000">ARAS PERABUNG</text>
+<line x1="212.080" y1="336.200" x2="212.080" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="249.920" y1="336.200" x2="249.920" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="279.920" y1="336.200" x2="279.920" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="319.920" y1="336.200" x2="319.920" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="349.920" y1="336.200" x2="349.920" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="389.920" y1="336.200" x2="389.920" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="419.920" y1="336.200" x2="419.920" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="465.920" y1="336.200" x2="465.920" y2="349.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="210.580" y1="348.000" x2="467.420" y2="348.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="210.780" y1="349.300" x2="213.380" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="248.620" y1="349.300" x2="251.220" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="278.620" y1="349.300" x2="281.220" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="318.620" y1="349.300" x2="321.220" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="348.620" y1="349.300" x2="351.220" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="388.620" y1="349.300" x2="391.220" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="418.620" y1="349.300" x2="421.220" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="464.620" y1="349.300" x2="467.220" y2="346.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="231.000" y="347.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e">1.892 (6.21 ft)</text>
+<text x="264.920" y="347.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e">1.500 (4.92 ft)</text>
+<text x="299.920" y="347.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e">2.000 (6.56 ft)</text>
+<text x="334.920" y="347.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e">1.500 (4.92 ft)</text>
+<text x="369.920" y="347.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e">2.000 (6.56 ft)</text>
+<text x="404.920" y="347.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e">1.500 (4.92 ft)</text>
+<text x="442.920" y="347.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e">2.300 (7.55 ft)</text>
+<text x="469.920" y="348.900" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="start" fill="#14286e" font-style="italic">BUKAAN</text>
+<line x1="194.080" y1="336.200" x2="194.080" y2="360.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="212.080" y1="336.200" x2="212.080" y2="360.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="465.920" y1="336.200" x2="465.920" y2="360.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="483.920" y1="336.200" x2="483.920" y2="360.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="192.580" y1="359.000" x2="485.420" y2="359.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="192.780" y1="360.300" x2="195.380" y2="357.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="210.780" y1="360.300" x2="213.380" y2="357.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="464.620" y1="360.300" x2="467.220" y2="357.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="482.620" y1="360.300" x2="485.220" y2="357.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="203.080" y="358.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#14286e">0.900 (2.95 ft)</text>
+<text x="339.000" y="358.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#14286e">12.692 (41.64 ft)</text>
+<text x="474.920" y="358.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#14286e">0.900 (2.95 ft)</text>
+<line x1="212.080" y1="336.200" x2="212.080" y2="371.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="465.920" y1="336.200" x2="465.920" y2="371.500" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="210.580" y1="370.000" x2="467.420" y2="370.000" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="210.780" y1="371.300" x2="213.380" y2="368.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="464.620" y1="371.300" x2="467.220" y2="368.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="339.000" y="369.100" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="middle" fill="#14286e">12.692 m (41.64 ft) DINDING KE DINDING (T)</text>
+<line x1="485.120" y1="335.000" x2="494.420" y2="335.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="485.120" y1="326.000" x2="494.420" y2="326.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="485.120" y1="260.000" x2="494.420" y2="260.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="485.120" y1="200.000" x2="494.420" y2="200.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="485.120" y1="120.949" x2="494.420" y2="120.949" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="492.920" y1="336.500" x2="492.920" y2="119.449" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="491.620" y1="336.300" x2="494.220" y2="333.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="491.620" y1="327.300" x2="494.220" y2="324.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="491.620" y1="261.300" x2="494.220" y2="258.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="491.620" y1="201.300" x2="494.220" y2="198.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="491.620" y1="122.249" x2="494.220" y2="119.649" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="489.160" y="330.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 489.160 330.500)">0.450 (1.48 ft)</text>
+<text x="492.020" y="293.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 492.020 293.000)">3.300 (10.83 ft)</text>
+<text x="492.020" y="230.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 492.020 230.000)">3.000 (9.84 ft)</text>
+<text x="492.020" y="160.475" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 492.020 160.475)">3.953 (12.97 ft)</text>
+<line x1="467.120" y1="260.000" x2="505.420" y2="260.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="467.120" y1="254.000" x2="505.420" y2="254.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="467.120" y1="206.000" x2="505.420" y2="206.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="467.120" y1="200.000" x2="505.420" y2="200.000" stroke="#14286e" stroke-width="0.130" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="503.920" y1="261.500" x2="503.920" y2="198.500" stroke="#14286e" stroke-width="0.180" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="502.620" y1="261.300" x2="505.220" y2="258.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="502.620" y1="255.300" x2="505.220" y2="252.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="502.620" y1="207.300" x2="505.220" y2="204.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="502.620" y1="201.300" x2="505.220" y2="198.700" stroke="#14286e" stroke-width="0.450" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="500.420" y="257.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 500.420 257.000)">0.300 (0.98 ft)</text>
+<text x="503.020" y="230.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 503.020 230.000)">2.400 (7.87 ft)</text>
+<text x="506.820" y="203.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#14286e" transform="rotate(-90.00 506.820 203.000)">0.300 (0.98 ft)</text>
+<circle cx="45.000" cy="64.400" r="5.000" stroke="#000000" stroke-width="0.400" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="53.000" y="66.000" font-family="Liberation Sans, Arial, sans-serif" font-size="5.00" text-anchor="start" fill="#000000" font-weight="bold">PANDANGAN SISI KIRI (sisi kafe (x = 0))</text>
+<line x1="53.000" y1="67.800" x2="147.787" y2="67.800" stroke="#000000" stroke-width="0.600" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="53.000" y="72.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.80" text-anchor="start" fill="#000000">SKALA 1:50 @ A1 | 1:100 @ A3</text>
+<text x="152.787" y="66.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.60" text-anchor="start" fill="#d0021b" font-style="italic">Ketinggian &amp; bukaan ANDAIAN – lihat nota</text>
+<text x="40.000" y="418.000" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">JADUAL BUKAAN – SISI INI (ANDAIAN)</text>
+<text x="40.000" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Kod</text>
+<text x="53.000" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Bil.</text>
+<text x="65.000" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">L × T (m)</text>
+<text x="98.000" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Ambang</text>
+<text x="132.000" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000" font-weight="bold">Luas m²</text>
+<text x="140.000" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">Keterangan</text>
+<text x="40.000" y="428.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">T1</text>
+<text x="53.000" y="428.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">3</text>
+<text x="65.000" y="428.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">1.500 × 1.500</text>
+<text x="98.000" y="428.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">+1.350</text>
+<text x="132.000" y="428.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">6.75</text>
+<text x="140.000" y="428.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.10" text-anchor="start" fill="#000000">Tingkap kafe</text>
+<text x="40.000" y="433.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="start" fill="#000000" font-weight="bold">Jumlah bukaan Aras 1: 3 unit = 6.75 m² (72.66 ft²)</text>
+<text x="40.000" y="442.000" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">KIRAAN KELUASAN FASAD – SISI INI (ANDAIAN)</text>
+<text x="40.000" y="448.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Panjang dinding (T)</text>
+<text x="190.000" y="448.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">12.692 (41.64 ft)</text>
+<text x="40.000" y="452.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Aras 1 kasar: 12.692 × 3.750</text>
+<text x="190.000" y="452.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">47.60 m² (512.31 ft²)</text>
+<text x="43.000" y="456.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">tolak bukaan Aras 1</text>
+<text x="190.000" y="456.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">6.75 m² (72.66 ft²)</text>
+<text x="43.000" y="461.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Aras 1 dinding padu (bersih)</text>
+<text x="190.000" y="461.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">40.85 m² (439.65 ft²)</text>
+<text x="40.000" y="465.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Aras 2 kasar: 12.692 × 3.000</text>
+<text x="190.000" y="465.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">38.08 m² (409.85 ft²)</text>
+<text x="43.000" y="470.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">kaca jernih (tinggi 2.400)</text>
+<text x="190.000" y="470.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">30.46 m² (327.88 ft²)</text>
+<text x="43.000" y="474.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">kaca frosted</text>
+<text x="190.000" y="474.400" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">0.00 m² (0.00 ft²)</text>
+<text x="43.000" y="478.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">kerb + rasuk atas</text>
+<text x="190.000" y="478.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">7.62 m² (81.97 ft²)</text>
+<text x="40.000" y="483.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tebar layar (segi tiga) 12.692 × 3.664 ÷ 2</text>
+<text x="190.000" y="483.200" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000">23.25 m² (250.27 ft²)</text>
+<text x="40.000" y="487.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000" font-weight="bold">JUMLAH FASAD KASAR SISI INI</text>
+<text x="190.000" y="487.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="end" fill="#000000" font-weight="bold">108.92 m² (1172.43 ft²)</text>
+<text x="240.000" y="418.000" font-family="Liberation Sans, Arial, sans-serif" font-size="3.00" text-anchor="start" fill="#000000" font-weight="bold">KEMASAN / BAHAN (ANDAIAN – TBC)</text>
+<rect x="240.000" y="421.400" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="423.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M1</text>
+<text x="251.000" y="424.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Genting tanah liat/konkrit atas reng &amp; kasau – bumbung pelana 30°</text>
+<rect x="240.000" y="425.900" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="428.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M2</text>
+<text x="251.000" y="428.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Lisplang papan simen/kayu + talang (gutter)</text>
+<rect x="240.000" y="430.400" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="432.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M3</text>
+<text x="251.000" y="433.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tebar layar: papan kayu menegak + louvre ventilasi</text>
+<rect x="240.000" y="434.900" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="437.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M4</text>
+<text x="251.000" y="437.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Kaca jernih berbingkai aluminium – modul 1.200</text>
+<rect x="240.000" y="439.400" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="441.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M5</text>
+<text x="251.000" y="442.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Kaca frosted berbingkai aluminium (privasi rawatan/tandas/stor)</text>
+<rect x="240.000" y="443.900" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="446.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M6</text>
+<text x="251.000" y="446.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Dinding bata, plaster &amp; cat (Aras 1)</text>
+<rect x="240.000" y="448.400" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="450.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M7</text>
+<text x="251.000" y="451.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Jalur rasuk / papak &amp; kerb – plaster &amp; cat</text>
+<rect x="240.000" y="452.900" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="455.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M8</text>
+<text x="251.000" y="455.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Kaki dinding jubin/batu – tinggi 0.450</text>
+<rect x="240.000" y="457.400" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="459.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M9</text>
+<text x="251.000" y="460.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Tiang anjung 150×150 (kayu cengal / konkrit)</text>
+<rect x="240.000" y="461.900" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="464.300" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M10</text>
+<text x="251.000" y="464.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Pagar buluh – Ruang Mandian Aura</text>
+<rect x="240.000" y="466.400" width="8.000" height="3.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="244.000" y="468.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000" font-weight="bold">M11</text>
+<text x="251.000" y="469.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.30" text-anchor="start" fill="#000000">Bumbung sengkuap anjung – genting 20° (min. ±17.5°)</text>
+<polygon points="520.000,520.000 563.922,520.000 563.922,488.270 520.000,488.270" stroke="#000000" stroke-width="0.300" fill="#f2f2f2" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="563.922,520.000 571.542,520.000 571.542,488.270 563.922,488.270" stroke="#000000" stroke-width="0.250" fill="#cfe3dc" stroke-linecap="butt" stroke-linejoin="miter"/>
+<line x1="508.750" y1="504.135" x2="518.000" y2="504.135" stroke="#d0021b" stroke-width="0.600" fill="none" stroke-linecap="butt" stroke-linejoin="miter"/>
+<polygon points="518.000,504.135 514.500,505.885 514.500,502.385" stroke="#d0021b" stroke-width="0.200" fill="#d0021b" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="522.643" y="517.750" font-family="Liberation Sans, Arial, sans-serif" font-size="1.60" text-anchor="middle" fill="#000000" font-weight="bold">D1</text>
+<text x="512.000" y="479.270" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="start" fill="#000000" font-weight="bold">PELAN KUNCI – ARAH PANDANGAN (1:400)</text>
+<rect x="40.000" y="565.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="60.000" y="565.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="80.000" y="565.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="100.000" y="565.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="120.000" y="565.000" width="20.000" height="1.600" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="40.000" y="563.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">0</text>
+<text x="60.000" y="563.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">1</text>
+<text x="80.000" y="563.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">2</text>
+<text x="100.000" y="563.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">3</text>
+<text x="120.000" y="563.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">4</text>
+<text x="140.000" y="563.800" font-family="Liberation Sans, Arial, sans-serif" font-size="2.20" text-anchor="middle" fill="#000000">5</text>
+<text x="143.000" y="566.500" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="start" fill="#000000">m</text>
+<rect x="40.000" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="52.192" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="64.384" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="76.576" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="88.768" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="100.960" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="113.152" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#ffffff" stroke-linecap="butt" stroke-linejoin="miter"/>
+<rect x="125.344" y="569.200" width="12.192" height="1.200" stroke="#000000" stroke-width="0.200" fill="#000000" stroke-linecap="butt" stroke-linejoin="miter"/>
+<text x="40.000" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">0</text>
+<text x="52.192" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">2</text>
+<text x="64.384" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">4</text>
+<text x="76.576" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">6</text>
+<text x="88.768" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">8</text>
+<text x="100.960" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">10</text>
+<text x="113.152" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">12</text>
+<text x="125.344" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">14</text>
+<text x="137.536" y="573.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.00" text-anchor="middle" fill="#000000">16</text>
+<text x="140.536" y="570.600" font-family="Liberation Sans, Arial, sans-serif" font-size="2.40" text-anchor="start" fill="#000000">ft</text>
+<text x="40.000" y="560.000" font-family="Liberation Sans, Arial, sans-serif" font-size="2.90" text-anchor="start" fill="#000000" font-weight="bold">BAR SKALA (sebenar pada A1 1:50)</text>
+</svg>
